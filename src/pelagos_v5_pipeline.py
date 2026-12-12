@@ -84,6 +84,8 @@ def run_v5():
     unidentified = infomar[infomar["is_unid"]].copy().reset_index(drop=True)
 
     ww1 = json.loads((Path(__file__).resolve().parents[1] / "data" / "ww1_irish_losses_enriched.json").read_text())
+    cal_meta = calibrate_on_strict_benchmark(ww1, infomar, null_ll=DEFAULT_NULL_LL)
+    platt_a, platt_b = cal_meta["platt_a"], cal_meta["platt_b"]
     for r in ww1:
         r["era"] = "WW1"
     ww2_raw = json.loads((Path(__file__).resolve().parents[1] / "data" / "ww2_irish_losses_enriched.json").read_text())
