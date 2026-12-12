@@ -35,7 +35,7 @@ def build_patrol_kinematics(losses: list, identified_df: pd.DataFrame) -> dict:
     """
     # Strictly exclude unconfirmed "(Possibly)" / "Probable" / "?" wrecks from patrol anchors
     if "is_confirmed" in identified_df.columns:
-        confirmed_df = identified_df[identified_df["is_confirmed"].fillna(True).astype(bool)]
+        confirmed_df = identified_df[identified_df["is_confirmed"].map(lambda v: True if pd.isna(v) else bool(v))]
     else:
         confirmed_df = identified_df[~identified_df["VESSELNAME"].astype(str).str.contains(r"possib|probab|unconf|\?", case=False, regex=True)]
     id_map = {

@@ -27,7 +27,7 @@ from scipy.optimize import linear_sum_assignment
 
 from enrich_specs import normalize_name
 from physics_core import calc_declination, score_pair_v3
-from bayesian_solver import load_infomar, sinkhorn_marginals
+from bayesian_solver import load_infomar, sinkhorn_marginals, calibrate_on_strict_benchmark, apply_platt, DEFAULT_NULL_LL
 from patrol_constellation import build_patrol_kinematics, kinematic_log_bonus
 from red_team import audit_attribution
 from ww2_enricher_v5 import enrich_ww2_losses
@@ -214,7 +214,9 @@ def run_v5():
                 "dist_nm": l["dist_nm"],
                 "bearing_str": l["bearing_str"],
                 "description": l["description"],
-                "global_posterior": round(float(marginals[i, j]), 3),
+                "sinkhorn_score": round(float(marginals[i, j]), 3),
+                "calibrated_prob": apply_platt(float(marginals[i, j]), platt_a, platt_b),
+                "global_posterior": apply_platt(float(marginals[i, j]), platt_a, platt_b),
                 "_runner_up_ll": runner_up_ll,
                 "_nearby_6nm": nearby_6nm,
                 **sc,
