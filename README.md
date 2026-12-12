@@ -79,3 +79,12 @@ Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geol
   - **SS *Etonian*** (`IE_GSI_shipwk_ID_455`, `+10.67 nm` gain, `log BF = +12.38`): Leyland liner (final victim of `U-61`), dramatic 3D hull standing 10.4 m proud.
   - **SS *Achilles*** (`IE_GSI_shipwk_ID_558`, **record `+23.78 nm` IGRF gain**, `log BF = +12.02`): Intact 63 m engine-aft coaster at 157 m depth.
 - **Additional Verified & Flagged:** Strong matches for **SS *Zent*** (`GSI_523`, `+9.43 nm`, `log BF +13.24`), **SS *Iceland*** (`GSI_352`, Grade `A`), **SS *Iberian*** (`GSI_371`, `log BF +18.33`), and **SS *Trinidad*** (`GSI_187`, `P = 96.0%`); flagged **SS *Amiral Zede*** (`GSI_464`) for a +36 m length mismatch (`160 m` sonar vs `123.8 m` exact).
+
+### Operation Irish Waters — Batch 4 Update (Dec 2026)
+- **Full Dossier:** [`dossiers/irish_waters_batch4.md`](dossiers/irish_waters_batch4.md) | **Visual Plate:** [`visuals/pelagos_irish_batch4_evidence_plate.png`](visuals/pelagos_irish_batch4_evidence_plate.png)
+- **Flagship Discoveries:**
+  - **SS *City of Memphis*** (`IE_GSI_shipwk_ID_472`, USA, 1917): Historic American steamer shelled by `UC-66` (directly helped trigger the U.S. declaration of war on Germany); `+10.18 nm` IGRF gain (`log BF +7.02`), `UC-66` patrol-confirmed `29.8 nm` from *HMS Alyssum*, `116 m` intact upright hull (`-4.0%`).
+  - **SS *Kioto*** (`IE_GSI_shipwk_ID_547`, 1917): Visual breakthrough solves the `106 m` vs `127.7 m` length discrepancy—multibeam reveals she **folded in half into a V-shaped jackknife** (`~64 m + ~64 m = 128 m`) with open rectangular cargo hatches; `+6.53 nm` gain and `U-87` patrol-confirmed `15.1 nm` from *SS Seang Choon*.
+  - **SS *Bedale*** (`IE_GSI_shipwk_ID_406`, 1917): `+7.47 nm` gain (`log BF +10.06`, `P = 85.0%`); 3D upright collier standing 8 m proud with open hatches and blasted aft end.
+  - **SS *Scottish Monarch*** (`IE_GSI_shipwk_ID_456`, 1915): `+5.89 nm` gain; 3D intact hull in oval scour moat with twin boiler peaks and a **vertical standing mast/derrick**.
+- **Additional Verified & Flagged:** Strong matches for **SS *Thornfield*** (`GSI_586`, `+7.68 nm`, `log BF +9.61`), **SS *Harpalus*** (`GSI_590`, `77.0 vs 77.7 m`, `+10.65 nm`), and **SS *Cavour*** (`GSI_446`, 3D upright steamer); visually rejected `GSI_556` as SV *Lindfield* (53 m steamer with red boiler peak vs ~85 m sailing barque).
