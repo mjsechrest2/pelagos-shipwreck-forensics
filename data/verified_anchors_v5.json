@@ -1,0 +1,520 @@
+[
+  {
+    "ship_name": "SS Amstelland",
+    "norm_name": "amstelland",
+    "gsi_num": "488",
+    "lat": 50.941,
+    "lon": -8.566
+  },
+  {
+    "ship_name": "SS Highcliffe",
+    "norm_name": "highcliffe",
+    "gsi_num": "148",
+    "lat": 52.106,
+    "lon": -5.862
+  },
+  {
+    "ship_name": "SS Imataka",
+    "norm_name": "imataka",
+    "gsi_num": "389",
+    "lat": 51.499,
+    "lon": -8.295
+  },
+  {
+    "ship_name": "SS Iolo",
+    "norm_name": "iolo",
+    "gsi_num": "543",
+    "lat": 50.66,
+    "lon": -9.483
+  },
+  {
+    "ship_name": "SS Vedamore",
+    "norm_name": "vedamore",
+    "gsi_num": "551",
+    "lat": 51.254,
+    "lon": -10.143
+  },
+  {
+    "ship_name": "SS Canadian",
+    "norm_name": "canadian",
+    "gsi_num": "122",
+    "lat": 51.587,
+    "lon": -10.806
+  },
+  {
+    "ship_name": "SS Zeta",
+    "norm_name": "zeta",
+    "gsi_num": "336",
+    "lat": 51.841,
+    "lon": -7.584
+  },
+  {
+    "ship_name": "SV Alma",
+    "norm_name": "alma",
+    "gsi_num": "471",
+    "lat": 51.455,
+    "lon": -7.679
+  },
+  {
+    "ship_name": "SV Lucipara",
+    "norm_name": "lucipara",
+    "gsi_num": "173",
+    "lat": 55.687,
+    "lon": -8.454
+  },
+  {
+    "ship_name": "SS California",
+    "norm_name": "california",
+    "gsi_num": "521",
+    "lat": 51.141,
+    "lon": -10.253
+  },
+  {
+    "ship_name": "SS Beemsterdijk",
+    "norm_name": "beemsterdijk",
+    "gsi_num": "146",
+    "lat": 51.354,
+    "lon": -6.445
+  },
+  {
+    "ship_name": "SS Etonian",
+    "norm_name": "etonian",
+    "gsi_num": "455",
+    "lat": 51.179,
+    "lon": -7.982
+  },
+  {
+    "ship_name": "SS Achilles",
+    "norm_name": "achilles",
+    "gsi_num": "558",
+    "lat": 50.186,
+    "lon": -10.713
+  },
+  {
+    "ship_name": "SS Zent",
+    "norm_name": "zent",
+    "gsi_num": "523",
+    "lat": 51.072,
+    "lon": -10.173
+  },
+  {
+    "ship_name": "SS Iceland",
+    "norm_name": "iceland",
+    "gsi_num": "352",
+    "lat": 51.422,
+    "lon": -9.042
+  },
+  {
+    "ship_name": "SS Iberian",
+    "norm_name": "iberian",
+    "gsi_num": "371",
+    "lat": 51.328,
+    "lon": -9.443
+  },
+  {
+    "ship_name": "SS Trinidad",
+    "norm_name": "trinidad",
+    "gsi_num": "187",
+    "lat": 53.08,
+    "lon": -5.624
+  },
+  {
+    "ship_name": "SS City of Memphis",
+    "norm_name": "cityofmemphis",
+    "gsi_num": "472",
+    "lat": 51.026,
+    "lon": -9.019
+  },
+  {
+    "ship_name": "SS Kioto",
+    "norm_name": "kioto",
+    "gsi_num": "547",
+    "lat": 51.08,
+    "lon": -9.766
+  },
+  {
+    "ship_name": "SS Bedale",
+    "norm_name": "bedale",
+    "gsi_num": "406",
+    "lat": 51.795,
+    "lon": -7.04
+  },
+  {
+    "ship_name": "SS Scottish Monarch",
+    "norm_name": "scottishmonarch",
+    "gsi_num": "456",
+    "lat": 51.079,
+    "lon": -7.667
+  },
+  {
+    "ship_name": "SS Thornfield",
+    "norm_name": "thornfield",
+    "gsi_num": "586",
+    "lat": 52.178,
+    "lon": -5.823
+  },
+  {
+    "ship_name": "SS Harpalus",
+    "norm_name": "harpalus",
+    "gsi_num": "590",
+    "lat": 50.876,
+    "lon": -8.853
+  },
+  {
+    "ship_name": "SS Cavour",
+    "norm_name": "cavour",
+    "gsi_num": "446",
+    "lat": 51.301,
+    "lon": -6.967
+  },
+  {
+    "ship_name": "SS Waneta",
+    "norm_name": "waneta",
+    "gsi_num": "453",
+    "lat": 51.137,
+    "lon": -7.863
+  },
+  {
+    "ship_name": "SV Neath (Rickmers)",
+    "norm_name": "neath",
+    "gsi_num": "507",
+    "lat": 50.941,
+    "lon": -9.173
+  },
+  {
+    "ship_name": "SV Ethel",
+    "norm_name": "ethel",
+    "gsi_num": "587",
+    "lat": 52.177,
+    "lon": -5.841
+  },
+  {
+    "ship_name": "FV Juliet",
+    "norm_name": "fvjuliet",
+    "gsi_num": "458",
+    "lat": 51.097,
+    "lon": -8.183
+  },
+  {
+    "ship_name": "FV Bass Rock",
+    "norm_name": "fvbassrock",
+    "gsi_num": "576",
+    "lat": 51.213,
+    "lon": -8.507
+  },
+  {
+    "ship_name": "SS Clan Murray",
+    "norm_name": "clanmurray",
+    "gsi_num": "613",
+    "lat": 50.918,
+    "lon": -10.487
+  },
+  {
+    "ship_name": "SS Van Stirum",
+    "norm_name": "vanstirum",
+    "gsi_num": "397",
+    "lat": 52.05,
+    "lon": -6.446
+  },
+  {
+    "ship_name": "SS Wychwood",
+    "norm_name": "wychwood",
+    "gsi_num": "320",
+    "lat": 52.643,
+    "lon": -5.961
+  },
+  {
+    "ship_name": "SS Counsellor",
+    "norm_name": "counsellor",
+    "gsi_num": "355",
+    "lat": 51.486,
+    "lon": -9.053
+  },
+  {
+    "ship_name": "SS San Andres",
+    "norm_name": "sanandres",
+    "gsi_num": "454",
+    "lat": 51.302,
+    "lon": -7.877
+  },
+  {
+    "ship_name": "SS Aylevarroo",
+    "norm_name": "aylevarroo",
+    "gsi_num": "391",
+    "lat": 51.642,
+    "lon": -7.89
+  },
+  {
+    "ship_name": "FV Exeter",
+    "norm_name": "fvexeter",
+    "gsi_num": "332",
+    "lat": 51.722,
+    "lon": -7.961
+  },
+  {
+    "ship_name": "HMT Corientes",
+    "norm_name": "corientes",
+    "gsi_num": "99",
+    "lat": 55.532,
+    "lon": -7.535
+  },
+  {
+    "ship_name": "SS Paros",
+    "norm_name": "paros",
+    "gsi_num": "195",
+    "lat": 52.636,
+    "lon": -5.844
+  },
+  {
+    "ship_name": "SS Cairngowan WW1 1916-04-20",
+    "norm_name": "cairngowanww119160420",
+    "gsi_num": "559",
+    "lat": 51.262,
+    "lon": -11.155
+  },
+  {
+    "ship_name": "SS Cavina WW1 1917-06-01",
+    "norm_name": "cavinaww119170601",
+    "gsi_num": "612",
+    "lat": 50.895,
+    "lon": -10.604
+  },
+  {
+    "ship_name": "SS African Prince WW1 1917-07-21",
+    "norm_name": "africanprinceww119170721",
+    "gsi_num": "2",
+    "lat": 55.806,
+    "lon": -9.227
+  },
+  {
+    "ship_name": "FV William Humphries WW2 1939-11-21",
+    "norm_name": "fvwilliamhumphriesww219391121",
+    "gsi_num": "24",
+    "lat": 55.803,
+    "lon": -8.364
+  },
+  {
+    "ship_name": "SS Dukat WW1 1917-02-21",
+    "norm_name": "dukatww119170221",
+    "gsi_num": "390",
+    "lat": 51.642,
+    "lon": -7.915
+  },
+  {
+    "ship_name": "SS Missanabie WW1 1918-09-09",
+    "norm_name": "missanabieww119180909",
+    "gsi_num": "442",
+    "lat": 51.271,
+    "lon": -7.3
+  },
+  {
+    "ship_name": "SY Cressida WW1 1918-03-17",
+    "norm_name": "cressidaww119180317",
+    "gsi_num": "518",
+    "lat": 53.376,
+    "lon": -5.379
+  },
+  {
+    "ship_name": "SS Primrose WW2 1941-01-30",
+    "norm_name": "primroseww219410130",
+    "gsi_num": "329",
+    "lat": 51.644,
+    "lon": -8.092
+  },
+  {
+    "ship_name": "SS Bissen WW2 1940-07-07",
+    "norm_name": "bissenww219400707",
+    "gsi_num": "664",
+    "lat": 50.025,
+    "lon": -10.554
+  },
+  {
+    "ship_name": "SS Morwenna WW1 1915-05-26",
+    "norm_name": "morwennaww119150526",
+    "gsi_num": "457",
+    "lat": 51.084,
+    "lon": -7.618
+  },
+  {
+    "ship_name": "FV Caliph WW2 1941-11-02",
+    "norm_name": "fvcaliphww219411102",
+    "gsi_num": "372",
+    "lat": 51.38,
+    "lon": -8.531
+  },
+  {
+    "ship_name": "HMT Senator WW1 1917-05-21",
+    "norm_name": "senatorww119170521",
+    "gsi_num": "169",
+    "lat": 55.37,
+    "lon": -7.991
+  },
+  {
+    "ship_name": "SS Erik Boye WW2 1940-06-15",
+    "norm_name": "erikboyeww219400615",
+    "gsi_num": "538",
+    "lat": 50.634,
+    "lon": -8.651
+  },
+  {
+    "ship_name": "SS Baron Ailsa WW1 1918-05-09",
+    "norm_name": "baronailsaww119180509",
+    "gsi_num": "435",
+    "lat": 51.843,
+    "lon": -6.125
+  },
+  {
+    "ship_name": "MV Randsfjord WW2 #10 1940-06-22",
+    "norm_name": "randsfjordww21019400622",
+    "gsi_num": "452",
+    "lat": 50.7433,
+    "lon": -7.368
+  },
+  {
+    "ship_name": "SS Kassanga WW1 1918-03-20",
+    "norm_name": "kassangaww119180320",
+    "gsi_num": "659",
+    "lat": 52.421,
+    "lon": -5.4531
+  },
+  {
+    "ship_name": "SS Trudvang WW1 1915-06-07",
+    "norm_name": "trudvangww119150607",
+    "gsi_num": "443",
+    "lat": 51.1848,
+    "lon": -7.0337
+  },
+  {
+    "ship_name": "SS Hebburn WW1 1918-09-25",
+    "norm_name": "hebburnww119180925",
+    "gsi_num": "378",
+    "lat": 51.748,
+    "lon": -7.3877
+  },
+  {
+    "ship_name": "HMS Whitaker (K580) WW2 #11 1944-11-01",
+    "norm_name": "whitakerww21119441101",
+    "gsi_num": "98",
+    "lat": 55.5293,
+    "lon": -7.5939
+  },
+  {
+    "ship_name": "HMS Marmora BLIND DIVER VALIDATION #2 1918-07-23",
+    "norm_name": "marmorablinddivervalidation219180723",
+    "gsi_num": "540",
+    "lat": 50.5121,
+    "lon": -8.8132
+  },
+  {
+    "ship_name": "HMT Morococala WW1 1917-11-19",
+    "norm_name": "morococalaww119171119",
+    "gsi_num": "328",
+    "lat": 51.6054,
+    "lon": -8.1998
+  },
+  {
+    "ship_name": "ST Bass Rock WW2 #12 1940-09-24",
+    "norm_name": "stbassrockww21219400924",
+    "gsi_num": "475",
+    "lat": 51.1692,
+    "lon": -8.5616
+  },
+  {
+    "ship_name": "SS Lodes WW1 1917-05-05",
+    "norm_name": "lodesww119170505",
+    "gsi_num": "333",
+    "lat": 51.708,
+    "lon": -7.8284
+  },
+  {
+    "ship_name": "SS Normandiet WW1 1918-04-21",
+    "norm_name": "normandietww119180421",
+    "gsi_num": "595",
+    "lat": 53.7779,
+    "lon": -5.6412
+  },
+  {
+    "ship_name": "HMS Arca / SS Arca WW1 1918-10-02",
+    "norm_name": "arcassarcaww119181002",
+    "gsi_num": "52",
+    "lat": 55.7239,
+    "lon": -7.8343
+  },
+  {
+    "ship_name": "SS Manchester Inventor WW1 1917-01-18",
+    "norm_name": "manchesterinventorww119170118",
+    "gsi_num": "121",
+    "lat": 51.5672,
+    "lon": -10.8291
+  },
+  {
+    "ship_name": "SS Copeland WW1 1917-12-03",
+    "norm_name": "copelandww119171203",
+    "gsi_num": "210",
+    "lat": 52.0756,
+    "lon": -6.2428
+  },
+  {
+    "ship_name": "SV Eug\u00e8ne Pergeline WW1 1917-03-15",
+    "norm_name": "eugnepergelineww119170315",
+    "gsi_num": "546",
+    "lat": 51.0864,
+    "lon": -9.6418
+  },
+  {
+    "ship_name": "SV Mabella WW1 1917-03-01",
+    "norm_name": "mabellaww119170301",
+    "gsi_num": "515",
+    "lat": 51.3011,
+    "lon": -8.707
+  },
+  {
+    "ship_name": "SS Betty WW2 #13 1940-08-14",
+    "norm_name": "bettyww21319400814",
+    "gsi_num": "18",
+    "lat": 55.8468,
+    "lon": -8.2918
+  },
+  {
+    "ship_name": "MV Italia WW2 #14 1940-06-15",
+    "norm_name": "italiaww21419400615",
+    "gsi_num": "506",
+    "lat": 50.6729,
+    "lon": -8.7393
+  },
+  {
+    "ship_name": "SS Brika WW1 1917-03-14",
+    "norm_name": "brikaww119170314",
+    "gsi_num": "436",
+    "lat": 51.796,
+    "lon": -6.4898
+  },
+  {
+    "ship_name": "SS Centurion WW1 1915-05-06",
+    "norm_name": "centurionww119150506",
+    "gsi_num": "413",
+    "lat": 51.6655,
+    "lon": -6.733
+  },
+  {
+    "ship_name": "SS Saint Marcouf WW1 1917-07-29",
+    "norm_name": "saintmarcoufww119170729",
+    "gsi_num": "315",
+    "lat": 52.8133,
+    "lon": -5.8789
+  },
+  {
+    "ship_name": "SS Pilar de Larrinaga WW1 1917-05-04",
+    "norm_name": "pilardelarrinagaww119170504",
+    "gsi_num": "201",
+    "lat": 52.2706,
+    "lon": -6.0671
+  },
+  {
+    "ship_name": "SS Prins Frederik Hendrik WW2 #15 1941-03-08",
+    "norm_name": "prinsfrederikhendrikww21519410308",
+    "gsi_num": "204",
+    "lat": 52.3591,
+    "lon": -5.791
+  }
+]

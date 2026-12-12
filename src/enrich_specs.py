@@ -161,7 +161,7 @@ def parse_uboat_victims_table(wikitext: str) -> dict:
     return victims
 
 def enrich_all_losses():
-    in_path = Path("shipwreck_engine/data/ww1_irish_losses.json")
+    in_path = (Path(__file__).resolve().parents[1] / "data" / "ww1_irish_losses.json")
     losses = json.loads(in_path.read_text())
 
     # 1. Gather unique SM U-boat Wikipedia titles
@@ -203,8 +203,8 @@ def enrich_all_losses():
         length_m = beam_m = None
         grt = l.get("grt") or uboat_grt_map.get(nn)
         if wt:
-            length_m = parse_dimension_m(wt, r"\|\s*Ship length")
-            beam_m = parse_dimension_m(wt, r"\|\s*Ship beam")
+            length_m = parse_dimension_m(wt, r"\|\s*(?:Ship\s+)?length")
+            beam_m = parse_dimension_m(wt, r"\|\s*(?:Ship\s+)?beam")
             g_found = parse_grt(wt)
             if g_found:
                 grt = g_found
@@ -229,7 +229,7 @@ def enrich_all_losses():
         else:
             l["spec_confidence"] = "type_prior"
 
-    out_path = Path("shipwreck_engine/data/ww1_irish_losses_enriched.json")
+    out_path = (Path(__file__).resolve().parents[1] / "data" / "ww1_irish_losses_enriched.json")
     out_path.write_text(json.dumps(losses, indent=2))
     print(f"Fetched {uboat_pages_hit}/{len(uboat_titles)} SM U-boat Wikipedia pages ({len(uboat_grt_map)} victim GRTs parsed)")
     print(f"Enriched {len(losses)} WW1 losses:")

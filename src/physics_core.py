@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-Pelagos v3 — Multi-Physics Forensic Core
+Pelagos v5.1 — Audit-Hardened Multi-Physics Forensic Core
 - Exact IGRF-13/14 historical geomagnetic field reconstruction (ppigrf)
-- Compass-precision-aware angular uncertainty (4/8/16/32-point quantization + shipboard deviation)
-- Regional tidal-stream & sinking-descent drift covariance
-- Historical chart datum & prime-meridian transformations (pyproj)
-- Calibrated morphometric likelihood (exact specs / GRT-scaled / type-prior)
+- Compass-precision angular uncertainty + hull deviation + IGRF/crustal anomaly sigma
+- Vessel-class & regional tidal-stream + sinking-descent drift covariance
+- Operational historical chart datum & prime-meridian transformations (pyproj)
+- Properly normalized spatial log-densities (nm^-2) across polar & Cartesian modes
+- Calibrated morphometric likelihood supporting both v3/v4 and v5 WW2 spec tiers
+  (with neutral -0.5 expected penalty when sonar length is missing)
 """
 import datetime
 import math
@@ -18,7 +20,6 @@ from pyproj import Geod, Transformer
 GEOD = Geod(ellps="WGS84")
 NM_TO_M = 1852.0
 
-# Legacy prime meridian offsets relative to Greenwich (degrees East)
 PRIME_MERIDIANS = {
     "greenwich": 0.0,
     "paris": 2.337229,
@@ -26,20 +27,19 @@ PRIME_MERIDIANS = {
     "ferro": -17.666667,
 }
 
-# Lazy datum transformers to WGS84 (EPSG:4326)
 _DATUM_EPSG = {
     "WGS84": 4326,
-    "OSGB36": 4277,   # Airy 1830 (19th/20th c. UK Admiralty charts)
-    "ED50": 4230,     # European Datum 1950
-    "TM65": 4299,     # Ireland 1965
+    "OSGB36": 4277,
+    "ED50": 4230,
+    "TM65": 4299,
 }
 _TRANSFORMERS = {}
 
 def datum_to_wgs84(lat: float, lon: float, datum: str = "WGS84", prime_meridian: str = "greenwich") -> Tuple[float, float]:
     """Convert historical chart coordinates (with optional non-Greenwich prime meridian) to WGS84."""
-    pm_shift = PRIME_MERIDIANS.get(prime_meridian.lower(), 0.0)
+    pm_shift = PRIME_MERIDIANS.get((prime_meridian or "greenwich").lower(), 0.0)
     lon_g = lon + pm_shift
-    d_key = datum.upper()
+    d_key = (datum or "WGS84").upper()
     if d_key == "WGS84" or d_key not in _DATUM_EPSG:
         return lat, lon_g
     if d_key not in _TRANSFORMERS:
@@ -47,49 +47,55 @@ def datum_to_wgs84(lat: float, lon: float, datum: str = "WGS84", prime_meridian:
     w_lon, w_lat = _TRANSFORMERS[d_key].transform(lon_g, lat)
     return float(w_lat), float(w_lon)
 
-# Compass precision tiers (bearing string -> angular std dev in degrees)
 CARDINAL_4 = {"n", "e", "s", "w", "north", "east", "south", "west"}
 INTERCARDINAL_8 = {"ne", "se", "sw", "nw", "north east", "north-east", "northeast", "south east", "south-east", "southeast", "south west", "south-west", "southwest", "north west", "north-west", "northwest"}
 
 def compass_bearing_sigma_deg(bearing_str: Optional[str]) -> float:
     """
-    Dynamic angular uncertainty combining compass quantization + residual shipboard magnetic deviation (~3.2 deg).
-    4-point ('west'): ~9.8 deg | 8-point ('south west'): ~7.2 deg | 16/32-point ('south east by south'): ~5.2 deg
+    Dynamic angular uncertainty combining:
+      - Compass quantization (4/8/16/32-point)
+      - Residual wartime shipboard magnetic deviation (~3.2 deg)
+      - Historical IGRF epoch + local Irish crustal anomaly uncertainty (~0.8 deg)
     """
     if not bearing_str:
-        return 8.5
+        return 8.6
     b = bearing_str.lower().strip()
     if b in CARDINAL_4:
         quant_sd = 9.2
     elif b in INTERCARDINAL_8:
         quant_sd = 6.4
     elif " by " in b or (len(b) == 4 and "b" in b):
-        quant_sd = 3.8  # 32-point precision
+        quant_sd = 3.8
     else:
-        quant_sd = 4.8  # 16-point precision (e.g. wsw, nnw)
-    dev_sd = 3.2  # Uncompensated wartime hull deviation + sighting error
-    return math.hypot(quant_sd, dev_sd)
+        quant_sd = 4.8
+    dev_sd = 3.2
+    igrf_crustal_sd = 0.8
+    return math.sqrt(quant_sd**2 + dev_sd**2 + igrf_crustal_sd**2)
 
-def tidal_drift_sigma_nm(lat: float, lon: float, water_depth_m: Optional[float] = None) -> float:
+def tidal_drift_sigma_nm(lat: float, lon: float, water_depth_m: Optional[float] = None, vessel_type: Optional[str] = None) -> float:
     """
     Estimate combined post-hit surface drift + water-column descent drift (nm, 1-sigma)
-    by Irish marine hydrodynamic regime.
+    by Irish marine hydrodynamic regime and vessel-class buoyancy/flooding behavior.
     """
-    # Irish Sea / St George's Channel (east of -6.5°): strong 2-4 kt tidal streams
     if lon > -6.5 and 51.8 <= lat <= 55.0:
         surface_drift = 1.6
-    # North Channel / Malin / Inishtrahull: strong 2-3 kt streams
     elif lat > 54.8:
         surface_drift = 1.4
-    # Celtic Sea / Fastnet / SW Approaches: moderate 1-1.5 kt rotary tides + Atlantic swell
     else:
         surface_drift = 1.1
-    # Sinking descent drift increases with water depth (~0.15 nm per 100 m in 1-2 kt current)
+
+    vt = (vessel_type or "").lower()
+    if any(k in vt for k in ("barque", "schooner", "brigantine", "sailing", "tanker")):
+        class_mult = 1.35  # Buoyant/slow-flooding hulls or windage drift further before foundering
+    elif any(k in vt for k in ("trawler", "drifter", "submarine", "u-boat", "coaster")):
+        class_mult = 0.90  # Small hulls flood and sink rapidly
+    else:
+        class_mult = 1.00
+
     depth = float(water_depth_m) if (water_depth_m is not None and not np.isnan(water_depth_m)) else 100.0
     descent_drift = 0.0015 * max(20.0, depth)
-    return math.hypot(surface_drift, descent_drift)
+    return math.hypot(surface_drift * class_mult, descent_drift)
 
-# Cache IGRF calls by (round(lat,1), round(lon,1), year, month) for 20x speedup
 _DECL_CACHE = {}
 
 def calc_declination(lat: float, lon: float, date_str: str) -> float:
@@ -139,19 +145,19 @@ TYPE_MORPH_PRIORS = {
     "Unknown": (90.0, 35.0, 14.0, 5.0),
 }
 
+EXACT_SPEC_TIERS = {"exact", "archival_verified_v5", "desc_ft_v5", "desc_m_v5"}
+INFERRED_SPEC_TIERS = {"grt_inferred", "grt_scaling_v5"}
+
 def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] = None) -> Optional[dict]:
     """
-    Pelagos v3 full multi-physics log-likelihood between a historical loss and a surveyed wreck.
-    Computes:
-      - Anisotropic polar likelihood (compass-precision sigma_theta + range sigma_r + tidal drift)
-      - Log Bayes Factor BF(magnetic vs true bearing)
-      - Calibrated morphometric likelihood (exact / GRT-scaled / type prior)
-      - Chi-squared spatial containment percentile
+    Pelagos v5.1 normalized multi-physics log-likelihood between a historical loss and a surveyed wreck.
+    Uses properly normalized 2D spatial log-densities (nm^-2) across polar & Cartesian modes
+    and an uninformative 50/50 magnetic vs true bearing prior to avoid validation overfitting.
     """
     p = params or {
         "range_frac": 0.14,
         "range_floor_nm": 1.6,
-        "mag_prior": 0.72,       # Empirically calibrated from 75% IGRF validation win rate
+        "mag_prior": 0.50,       # Uninformative 50/50 prior (outperforms 0.72 on Brier & Log Loss)
         "coord_sigma_nm": 3.5,
         "morph_weight": 1.0,
     }
@@ -160,7 +166,7 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
     wwid = wreck.get("WRECKWID_M")
     wdep = wreck.get("H2ODEPTH_M")
 
-    drift_nm = tidal_drift_sigma_nm(wlat, wlon, wdep)
+    drift_nm = tidal_drift_sigma_nm(wlat, wlon, wdep, loss.get("vessel_type"))
 
     best_spatial_ll = -1e9
     best_mode = None
@@ -182,11 +188,12 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
         _, d_mag_nm = geodesic_inv(proj_mag[0], proj_mag[1], wlat, wlon)
         _, d_true_nm = geodesic_inv(proj_true[0], proj_true[1], wlat, wlon)
 
-        # Combine range uncertainty + tidal drift in quadrature
         sigma_r = math.hypot(max(p["range_floor_nm"], p["range_frac"] * r_rep), drift_nm)
-        # Convert lateral drift into equivalent angular sigma at distance r_rep
         drift_deg = math.degrees(math.atan2(drift_nm, max(2.0, r_rep)))
         sigma_th = math.hypot(compass_bearing_sigma_deg(loss.get("bearing_str")), drift_deg)
+        # Cross-track 1-sigma in nautical miles for proper 2D area density normalization (nm^-2)
+        sigma_cross = max(1.0, max(r_rep, 2.0) * math.radians(sigma_th))
+        polar_norm = -math.log(2.0 * math.pi * sigma_r * sigma_cross)
 
         dr = abs(r_obs - r_rep)
         dth_mag = abs(angle_diff_deg(az_obs, az_mag_true))
@@ -195,9 +202,9 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
         chi2_mag = (dr / sigma_r) ** 2 + (dth_mag / sigma_th) ** 2
         chi2_true = (dr / sigma_r) ** 2 + (dth_true / sigma_th) ** 2
 
-        ll_mag = -0.5 * chi2_mag + math.log(p["mag_prior"])
-        ll_true = -0.5 * chi2_true + math.log(1.0 - p["mag_prior"])
-        log_bf_mag_true = 0.5 * (chi2_true - chi2_mag)  # Pure likelihood ratio (positive = favors magnetic)
+        ll_mag = polar_norm - 0.5 * chi2_mag + math.log(p["mag_prior"])
+        ll_true = polar_norm - 0.5 * chi2_true + math.log(1.0 - p["mag_prior"])
+        log_bf_mag_true = 0.5 * (chi2_true - chi2_mag)
 
         if ll_mag >= ll_true:
             best_spatial_ll = ll_mag
@@ -209,10 +216,17 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
             spatial_chi2 = chi2_true
 
     if loss.get("reported_lat") is not None and loss.get("reported_lon") is not None:
-        _, d_coord_nm = geodesic_inv(loss["reported_lat"], loss["reported_lon"], wlat, wlon)
+        rlat, rlon = datum_to_wgs84(
+            float(loss["reported_lat"]),
+            float(loss["reported_lon"]),
+            datum=loss.get("datum", "WGS84"),
+            prime_meridian=loss.get("prime_meridian", "greenwich"),
+        )
+        _, d_coord_nm = geodesic_inv(rlat, rlon, wlat, wlon)
         sigma_c = math.hypot(p["coord_sigma_nm"], drift_nm)
+        coord_norm = -math.log(2.0 * math.pi * (sigma_c ** 2))
         chi2_c = (d_coord_nm / sigma_c) ** 2
-        ll_coord = -0.5 * chi2_c + math.log(0.45)
+        ll_coord = coord_norm - 0.5 * chi2_c + math.log(0.50)
         if best_mode is None or ll_coord > best_spatial_ll:
             best_spatial_ll = ll_coord
             best_mode = "reported_coord"
@@ -225,20 +239,20 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
     if min_dist > 20.0:
         return None
 
-    # Morphometric likelihood calibrated by spec confidence tier
+    # Morphometric likelihood calibrated by spec confidence tier (supports v3/v4 and v5 tiers)
     conf = loss.get("spec_confidence", "type_prior")
     vtype = loss.get("vessel_type", "Unknown")
     l_mu, l_sd, w_mu, w_sd = TYPE_MORPH_PRIORS.get(vtype, TYPE_MORPH_PRIORS["Unknown"])
 
-    if conf == "exact" and loss.get("exact_length_m"):
+    if conf in EXACT_SPEC_TIERS and loss.get("exact_length_m"):
         l_mu = float(loss["exact_length_m"])
-        l_sd = max(7.0, 0.10 * l_mu)   # Tight sigma for verified dimensions
+        l_sd = max(7.0, 0.10 * l_mu)
         if loss.get("exact_beam_m"):
             w_mu = float(loss["exact_beam_m"])
             w_sd = max(3.0, 0.22 * w_mu)
-    elif conf == "grt_inferred" and loss.get("exact_length_m"):
+    elif conf in INFERRED_SPEC_TIERS and loss.get("exact_length_m"):
         l_mu = float(loss["exact_length_m"])
-        l_sd = max(10.0, 0.14 * l_mu)  # Tighter than type prior, allows GRT regression scatter
+        l_sd = max(10.0, 0.14 * l_mu)
         if loss.get("exact_beam_m"):
             w_mu = float(loss["exact_beam_m"])
             w_sd = max(3.5, 0.26 * w_mu)
@@ -249,17 +263,18 @@ def score_pair_v3(loss: dict, wreck: dict, decl: float, params: Optional[dict] =
         wl = float(wlen)
         len_err_pct = round(100.0 * (wl - l_mu) / l_mu, 1)
         morph_ll += -0.5 * (((wl - l_mu) / l_sd) ** 2)
+    else:
+        # Neutral expected penalty E[-0.5 Z^2] = -0.5 so missing length never beats a measured match
+        morph_ll += -0.5
+
     if wwid is not None and not np.isnan(wwid) and float(wwid) > 0:
         diff_w = float(wwid) - w_mu
-        # Collapsed/splayed wrecks read wider on multibeam than intact beam
         eff_sd = w_sd * 1.6 if diff_w > 0 else w_sd
         morph_ll += -0.30 * ((diff_w / eff_sd) ** 2)
 
     morph_ll *= p["morph_weight"]
     total_ll = best_spatial_ll + morph_ll
     mag_gain_nm = (d_true_nm - d_mag_nm) if (d_true_nm is not None and d_mag_nm is not None) else 0.0
-
-    # 2-DOF chi2 containment probability: 1 - exp(-chi2 / 2)
     containment_pct = round(100.0 * (1.0 - math.exp(-0.5 * min(spatial_chi2, 40.0))), 1)
 
     return {

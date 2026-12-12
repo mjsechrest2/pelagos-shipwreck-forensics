@@ -77,12 +77,20 @@ def detect_wrecks_in_grid(
 
         max_relief = float(bpi[comp].max())
 
-        # Scour-moat ring contrast: dilate component by ~12m and measure negative BPI depression
+        # Scour-moat ring contrast measured against outer background seafloor (eliminates boxcar BPI ringing)
         ring_px = max(2, int(round(12.0 / res_m)))
+        outer_px = max(ring_px + 4, int(round(36.0 / res_m)))
         ring = binary_dilation(comp, iterations=ring_px) & (~binary_dilation(comp, iterations=1))
-        scour_vals = bpi[ring]
-        # 10th percentile depression inside scour ring (negative means scour moat present)
-        scour_depth = float(-np.percentile(scour_vals, 10)) if len(scour_vals) > 0 else 0.0
+        outer_bg = binary_dilation(comp, iterations=outer_px) & (~binary_dilation(comp, iterations=ring_px + 1))
+        if ring.any() and outer_bg.any():
+            bg_level = float(np.median(depth_grid[outer_bg]))
+            ring_rel = depth_grid[ring] - bg_level
+            scour_depth = float(max(0.0, -np.percentile(ring_rel, 10)))
+        else:
+            scour_depth = 0.0
+        # Reject natural bedrock ridges that lack any measurable seabed scour moat (< 0.25 m)
+        if scour_depth < 0.25:
+            continue
 
         # Heading (0..180 deg clockwise from North)
         vx, vy = eigvecs[0, 0], eigvecs[1, 0]

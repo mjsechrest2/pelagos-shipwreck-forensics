@@ -146,11 +146,11 @@ def extract_ship_info(raw_ship: str):
         parts = [p.strip() for p in m.group(2).split("|")]
         if prefix == "ship":
             name = " ".join(p for p in parts[:2] if p)
-            if len(parts) >= 3 and re.match(r"^\d{4}$", parts[2]):
+            if len(parts) >= 3 and re.match(r"^\d{4}$", parts[2]) and 1800 <= int(parts[2]) <= 1945:
                 build_year = int(parts[2])
         else:
             name = f"{prefix} {parts[0]}" if parts else prefix
-            if len(parts) >= 2 and re.match(r"^\d{4}$", parts[1]):
+            if len(parts) >= 2 and re.match(r"^\d{4}$", parts[1]) and 1800 <= int(parts[1]) <= 1945:
                 build_year = int(parts[1])
         wiki_title = f"{name} ({build_year})" if build_year else name
         return name.strip(), build_year, wiki_title

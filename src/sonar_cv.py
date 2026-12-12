@@ -20,7 +20,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 }
 
-CACHE_DIR = Path("shipwreck_engine/data/sonar_cache")
+CACHE_DIR = Path(__file__).resolve().parents[1] / "data" / "sonar_cache"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 def analyze_sonar_image(url: Optional[str], wreck_id: str) -> dict:

@@ -14,7 +14,10 @@ from PIL import Image
 
 SAILING_KEYWORDS = ("barque", "schooner", "brigantine", "ketch", "sailing", "bark", "sloop", "yawl")
 
-def find_cached_sonar_image(wreck_id: str, base_data_dir: str = "shipwreck_engine/data") -> str | None:
+def find_cached_sonar_image(wreck_id: str, base_data_dir: str | None = None) -> str | None:
+    if base_data_dir is None:
+        repo_data = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+        base_data_dir = repo_data if os.path.isdir(repo_data) else "shipwreck_engine/data"
     m = re.search(r'(\d+)$', str(wreck_id))
     if not m:
         return None
@@ -26,7 +29,7 @@ def find_cached_sonar_image(wreck_id: str, base_data_dir: str = "shipwreck_engin
         f"{base_data_dir}/dossier_images*/*_{num}_*",
     ]
     for pat in patterns:
-        matches = [p for p in glob.glob(pat) if p.lower().endswith((".jpg", ".jpeg", ".png"))]
+        matches = [p for p in glob.glob(pat) if p.lower().endswith((".jpg", ".jpeg", ".png", ".img"))]
         if matches:
             return matches[0]
     return None

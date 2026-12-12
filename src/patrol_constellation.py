@@ -33,9 +33,14 @@ def build_patrol_kinematics(losses: list, identified_df: pd.DataFrame) -> dict:
         from known INFOMAR wrecks sunk by the SAME U-boat within +/- 6 days!
       - patrol_bias: dict mapping (attacker, patrol_id) -> mean (dlat, dlon) bias vector measured from known victims.
     """
+    # Strictly exclude unconfirmed "(Possibly)" / "Probable" / "?" wrecks from patrol anchors
+    if "is_confirmed" in identified_df.columns:
+        confirmed_df = identified_df[identified_df["is_confirmed"].fillna(True).astype(bool)]
+    else:
+        confirmed_df = identified_df[~identified_df["VESSELNAME"].astype(str).str.contains(r"possib|probab|unconf|\?", case=False, regex=True)]
     id_map = {
         row["norm_name"]: (float(row["LATITUDE"]), float(row["LONGITUDE"]), row["VESSELNAME"])
-        for _, row in identified_df.iterrows() if row["norm_name"]
+        for _, row in confirmed_df.iterrows() if row["norm_name"]
     }
 
     by_uboat = defaultdict(list)
@@ -137,9 +142,9 @@ def kinematic_log_bonus(loss_key: str, wlat: float, wlon: float, patrol_anchors:
 
 if __name__ == "__main__":
     from bayesian_solver import load_infomar
-    infomar = load_infomar("shipwreck_engine/data/infomar_wrecks.json")
+    infomar = load_infomar(str(Path(__file__).resolve().parents[1] / "data" / "infomar_wrecks.json"))
     identified = infomar[~infomar["is_unid"]].copy()
-    losses = json.loads(Path("shipwreck_engine/data/ww1_irish_losses_enriched.json").read_text())
+    losses = json.loads((Path(__file__).resolve().parents[1] / "data" / "ww1_irish_losses_enriched.json").read_text())
     res = build_patrol_kinematics(losses, identified)
     print(f"Found {len(res['patrol_stats'])} active WW1 U-boat patrols bridging KNOWN + UNLOCATED victims!")
     print(f"Unlocated ships constrained by same-patrol known wreck anchors: {len(res['patrol_anchors'])}")

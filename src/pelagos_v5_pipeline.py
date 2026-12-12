@@ -56,7 +56,12 @@ CONFIRMED_ELSEWHERE_SHIPS = {
 }
 
 def load_verified_anchors(website_data_path="artifacts/file_generation/ttl=63d/intermediate/website_data.json"):
-    raw = json.loads(Path(website_data_path).read_text())
+    repo_anchors = Path(__file__).resolve().parents[1] / "data" / "verified_anchors_v5.json"
+    if repo_anchors.exists():
+        return json.loads(repo_anchors.read_text(encoding="utf-8"))
+    if not Path(website_data_path).exists():
+        return []
+    raw = json.loads(Path(website_data_path).read_text(encoding="utf-8"))
     anchors = []
     for r in raw["catalog"]:
         m_num = re.search(r'(\d+)$', r["gsi_id"])
@@ -74,20 +79,20 @@ def load_verified_anchors(website_data_path="artifacts/file_generation/ttl=63d/i
     return anchors
 
 def run_v5():
-    infomar = load_infomar("shipwreck_engine/data/infomar_wrecks.json")
-    identified = infomar[~infomar["is_unid"]].copy()
+    infomar = load_infomar(str(Path(__file__).resolve().parents[1] / "data" / "infomar_wrecks.json"))
+    identified = infomar[infomar["is_confirmed"]].copy()
     unidentified = infomar[infomar["is_unid"]].copy().reset_index(drop=True)
 
-    ww1 = json.loads(Path("shipwreck_engine/data/ww1_irish_losses_enriched.json").read_text())
+    ww1 = json.loads((Path(__file__).resolve().parents[1] / "data" / "ww1_irish_losses_enriched.json").read_text())
     for r in ww1:
         r["era"] = "WW1"
-    ww2_raw = json.loads(Path("shipwreck_engine/data/ww2_irish_losses_enriched.json").read_text())
+    ww2_raw = json.loads((Path(__file__).resolve().parents[1] / "data" / "ww2_irish_losses_enriched.json").read_text())
     ww2, ww2_stats = enrich_ww2_losses(ww2_raw)
     all_losses = ww1 + ww2
 
     # 1. Load & Lock all 42 visually verified Batch 1-8 anchors (+ Vedamore & Canadian)
     anchors = load_verified_anchors()
-    Path("shipwreck_engine/data/verified_anchors_v5.json").write_text(json.dumps(anchors, indent=2))
+    (Path(__file__).resolve().parents[1] / "data" / "verified_anchors_v5.json").write_text(json.dumps(anchors, indent=2))
     locked_ship_norms = {a["norm_name"] for a in anchors}
     locked_gsi_nums = {a["gsi_num"] for a in anchors}
 
@@ -128,7 +133,7 @@ def run_v5():
                 morph_checked_count += 1
 
     n_L, n_W = len(unlocated), len(unid_records)
-    NULL_LL = -6.2
+    NULL_LL = -11.0
     score_grid = np.full((n_L, n_W), -25.0, dtype=float)
     pair_details = {}
     forbidden_blocked = 0
@@ -237,7 +242,7 @@ def run_v5():
         "grade_counts": {g: sum(1 for a in assignments if a["red_team_grade"] == g) for g in ("A+", "A", "B", "C", "FLAGGED")},
         "assignments": assignments,
     }
-    Path("shipwreck_engine/data/pelagos_v5_results.json").write_text(json.dumps(out, indent=2))
+    (Path(__file__).resolve().parents[1] / "data" / "pelagos_v5_results.json").write_text(json.dumps(out, indent=2))
 
     print("=== PELAGOS v5.0 ANCHOR-LOCKED ENGINE BENCHMARK ===")
     print(f"  Locked Ground-Truth Anchors:  {out['anchors_locked']} verified Irish Waters wrecks")
