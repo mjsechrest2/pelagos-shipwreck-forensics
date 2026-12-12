@@ -35,7 +35,24 @@ def run_v4():
     ww2 = json.loads(Path("shipwreck_engine/data/ww2_irish_losses_enriched.json").read_text())
 
     all_losses = ww1 + ww2
-    unlocated = [l for l in all_losses if normalize_name(l["ship_name"]) not in known_names]
+    # Archival & ROV exclusions verified during forensic screening:
+    # - SS Janvold (1918-05-26): UKHO confirmed at 52°51.95'N, 5°19.383'W (15 nm E of GSI_293)
+    # - TSS Aska (1940-09-16): Drifted ashore onto Cara Island, Scotland (4-10 m depth, not GSI_118)
+    # - SS Canadian (1917-04-05): Blind ROV validation confirmed at GSI_122 (UL/MaREI Feb 2019)
+    VERIFIED_OR_EXCLUDED_SHIPS = {
+        normalize_name("SS Janvold"),
+        normalize_name("TSS Aska"),
+        normalize_name("SS Canadian"),
+    }
+    VERIFIED_OR_EXCLUDED_WRECKS = {
+        "IE_GSI_shipwk_ID_122",  # SS Canadian (UL/MaREI ROV confirmed)
+    }
+    unlocated = [
+        l for l in all_losses
+        if normalize_name(l["ship_name"]) not in known_names
+        and normalize_name(l["ship_name"]) not in VERIFIED_OR_EXCLUDED_SHIPS
+    ]
+    unidentified = unidentified[~unidentified["SHIPWK_ID"].isin(VERIFIED_OR_EXCLUDED_WRECKS)].reset_index(drop=True)
 
     # Build U-boat patrol kinematic constraints from already-identified INFOMAR wrecks
     patrol_data = build_patrol_kinematics(all_losses, identified)

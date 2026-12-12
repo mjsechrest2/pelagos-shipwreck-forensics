@@ -65,3 +65,8 @@ python3 src/build_dashboard.py
 
 ## Data Attribution & Ethics
 Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geological Survey Ireland & Marine Institute, open government data). Historical loss records are compiled from public archival registries, Wikipedia shipwreck lists, and maritime heritage databases. All wreck identifications are **forensic hypotheses** pending physical ROV/diver verification and formal review by the National Monuments Service (NMS) / UKHO.
+
+### Operation Irish Waters — Batch 2 Update (Dec 2026)
+- **Full Dossier:** [`dossiers/irish_waters_batch2.md`](dossiers/irish_waters_batch2.md) | **Visual Plate:** [`visuals/pelagos_irish_batch2_evidence_plate.png`](visuals/pelagos_irish_batch2_evidence_plate.png)
+- **New High-Confidence Matches:** **SS *Zeta*** (`IE_GSI_shipwk_ID_336`, Grade `A`, 85.6%, splayed boiler complex), **SV *Alma*** (`IE_GSI_shipwk_ID_471`, Grade `A+`, 99.2%, intact 44 m schooner hull with no boilers), and **SV *Lucipara*** (`IE_GSI_shipwk_ID_173`, `+14.83 nm` IGRF gain, `log BF = +5.18`, U-87 patrol-confirmed 15.5 nm from *Saint Mirren*).
+- **Honest Visual & Archival Red-Team Catches:** Rejected `GSI_478` as SV *Cardonia* after multibeam inspection revealed a high-relief central machinery/boiler cluster; eliminated **TSS *Aska*** (drifted ashore at Cara Island, Scotland) and **SS *Janvold*** (UKHO-confirmed 15 nm east of `GSI_293`). Re-solving Pelagos v4 (`172` global assignments) cleanly left both `GSI_293` and `GSI_118` unassigned above the null threshold.
