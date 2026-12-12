@@ -98,7 +98,12 @@ Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geol
   - **FV *Juliet*** (`IE_GSI_shipwk_ID_458`, WW2, 1941) & **FV *Bass Rock*** (`IE_GSI_MI_shipwk_ID_576`, WW2, 1940): Luftwaffe-bombed trawlers off Kinsale; *Juliet* (`+7.38 nm` gain) shows a 34 m 3D trawler blown cleanly in two amidships.
 - **Red-Team Flags:** Marked `GSI_367` (*SS Westbury*) as heavily sand-buried/unconfirmable visually, and rejected `GSI_120` (30 m) as *MV Canton* (~135 m Swedish motorship).
 
-## Master Forensic Dossier (Batches 1–6)
-- **Complete 14-Page PDF Report:** [`dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf`](dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf)
-- **Batch 6 Dossier & Plate:** [`dossiers/irish_waters_batch6.md`](dossiers/irish_waters_batch6.md) · [`visuals/pelagos_irish_batch6_evidence_plate.png`](visuals/pelagos_irish_batch6_evidence_plate.png)
-- **Totals Verified:** 40 INFOMAR multibeam targets visually inspected → **31 high-confidence attributions** (28 WW1, 3 WW2) + 1 blind ROV validation (*SS Canadian*) + 1 benchmark control (*SS Vedamore*), alongside **5 transparent red-team rejections** (*SS Janvold*, *TSS Aska*, *SV Cardonia*, *SV Lindfield*, *MV Canton*).
+### Operation Irish Waters — Batch 7 Update (Dec 2026)
+- **Full Dossier:** [`dossiers/irish_waters_batch7.md`](dossiers/irish_waters_batch7.md) | **Visual Plate:** [`visuals/pelagos_irish_batch7_evidence_plate.png`](visuals/pelagos_irish_batch7_evidence_plate.png)
+- **New High-Confidence Matches:** **SS *San Andres*** (`IE_GSI_shipwk_ID_454`, 3D hull 8–9 m proud with twin boiler peaks), **SS *Aylevarroo*** (`IE_GSI_shipwk_ID_391`, ultra-HD upright Limerick Steamship coaster, `U-57` patrol-linked), **FV *Exeter*** (`IE_GSI_shipwk_ID_332`, **4th verified WW2 match**, `P = 96.9%`, `log BF = +3.20`, `+1.24 nm` IGRF gain, intact trawler + proud wheelhouse), **HMT *Corientes*** (`IE_GSI_shipwk_ID_99`, `+1.35 nm` gain, `log BF = +3.07`), and **SS *Paros*** (`IE_GSI_shipwk_ID_195`, upright hull in twin scour trenches).
+- **Visual Caveat:** Held back **SS *Yturri Bide*** (`GSI_198`, `P = 71.5%`) from visual confirmation after sonar inspection revealed a heavily sand-buried, low-relief target in sandwaves.
+
+## Master Forensic Dossier (Batches 1–7)
+- **Complete 16-Page PDF Report:** [`dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf`](dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf) (includes plain-English *Reader's Guide to Forensic Metrics* for `P`, `log BF`, and IGRF-14 Gain)
+- **Batch 6 & 7 Dossiers & Plates:** [`dossiers/irish_waters_batch6.md`](dossiers/irish_waters_batch6.md) · [`visuals/pelagos_irish_batch6_evidence_plate.png`](visuals/pelagos_irish_batch6_evidence_plate.png) · [`dossiers/irish_waters_batch7.md`](dossiers/irish_waters_batch7.md) · [`visuals/pelagos_irish_batch7_evidence_plate.png`](visuals/pelagos_irish_batch7_evidence_plate.png)
+- **Totals Verified:** 46 INFOMAR multibeam targets visually inspected → **36 high-confidence attributions** (32 WW1, 4 WW2) + 1 blind ROV validation (*SS Canadian*) + 1 benchmark control (*SS Vedamore*), alongside **5 transparent red-team rejections** (*SS Janvold*, *TSS Aska*, *SV Cardonia*, *SV Lindfield*, *MV Canton*) and sand-buried visual caveats (*SS Westbury*, *SS Yturri Bide*).
