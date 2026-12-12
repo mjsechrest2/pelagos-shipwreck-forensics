@@ -544,5 +544,68 @@
     "gsi_num": "263",
     "lat": 53.481,
     "lon": -5.6816
+  },
+  {
+    "ship_name": "SS Sandsend",
+    "norm_name": "sandsend",
+    "gsi_num": "339",
+    "lat": 51.9623,
+    "lon": -7.3119
+  },
+  {
+    "ship_name": "SS Alu Mendi",
+    "norm_name": "alumendi",
+    "gsi_num": "428",
+    "lat": 52.1002,
+    "lon": -5.8931
+  },
+  {
+    "ship_name": "HMS D6",
+    "norm_name": "d6",
+    "gsi_num": "66",
+    "lat": 55.741,
+    "lon": -7.303
+  },
+  {
+    "ship_name": "FV Barnsley",
+    "norm_name": "barnsley",
+    "gsi_num": "70",
+    "lat": 55.7004,
+    "lon": -7.3161
+  },
+  {
+    "ship_name": "SS Tweed",
+    "norm_name": "tweed",
+    "gsi_num": "469",
+    "lat": 52.1281,
+    "lon": -5.7092
+  },
+  {
+    "ship_name": "SS Eika",
+    "norm_name": "eika",
+    "gsi_num": "663",
+    "lat": 49.9406,
+    "lon": -10.7832
+  },
+  {
+    "ship_name": "SS Amiral Zede",
+    "norm_name": "amiral zede",
+    "gsi_num": "464",
+    "lat": 52.0868,
+    "lon": -6.202
+  },
+  {
+    "ship_name": "SS Afton",
+    "norm_name": "afton",
+    "gsi_num": "151",
+    "lat": 52.3777,
+    "lon": -5.1569
+  },
+  {
+    "ship_name": "SS Olivia",
+    "norm_name": "olivia",
+    "gsi_num": "188",
+    "lat": 52.4679,
+    "lon": -5.2634
   }
 ]
