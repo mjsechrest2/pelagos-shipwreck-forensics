@@ -70,3 +70,12 @@ Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geol
 - **Full Dossier:** [`dossiers/irish_waters_batch2.md`](dossiers/irish_waters_batch2.md) | **Visual Plate:** [`visuals/pelagos_irish_batch2_evidence_plate.png`](visuals/pelagos_irish_batch2_evidence_plate.png)
 - **New High-Confidence Matches:** **SS *Zeta*** (`IE_GSI_shipwk_ID_336`, Grade `A`, 85.6%, splayed boiler complex), **SV *Alma*** (`IE_GSI_shipwk_ID_471`, Grade `A+`, 99.2%, intact 44 m schooner hull with no boilers), and **SV *Lucipara*** (`IE_GSI_shipwk_ID_173`, `+14.83 nm` IGRF gain, `log BF = +5.18`, U-87 patrol-confirmed 15.5 nm from *Saint Mirren*).
 - **Honest Visual & Archival Red-Team Catches:** Rejected `GSI_478` as SV *Cardonia* after multibeam inspection revealed a high-relief central machinery/boiler cluster; eliminated **TSS *Aska*** (drifted ashore at Cara Island, Scotland) and **SS *Janvold*** (UKHO-confirmed 15 nm east of `GSI_293`). Re-solving Pelagos v4 (`172` global assignments) cleanly left both `GSI_293` and `GSI_118` unassigned above the null threshold.
+
+### Operation Irish Waters — Batch 3 Update (Dec 2026)
+- **Full Dossier:** [`dossiers/irish_waters_batch3.md`](dossiers/irish_waters_batch3.md) | **Visual Plate:** [`visuals/pelagos_irish_batch3_evidence_plate.png`](visuals/pelagos_irish_batch3_evidence_plate.png)
+- **Blockbuster Discoveries:**
+  - **SS *California*** (`IE_GSI_shipwk_ID_521`, Grade `A`, `+8.44 nm` IGRF gain, 127 m depth): Anchor Line transatlantic liner torpedoed by `U-85` on the exact same day as *SS Vedamore* (7 Feb 1917); multibeam confirms twin red boiler peaks + severed ~35 m stern at No. 4 hatch matching survivor accounts.
+  - **SS *Beemsterdijk*** (`IE_GSI_shipwk_ID_146`, WW2, `P = 98.6%`, 124.7 m depth): First verified WW2 match — Holland America turbine freighter (`125.0 m` sonar vs `122.1–126.9 m` exact).
+  - **SS *Etonian*** (`IE_GSI_shipwk_ID_455`, `+10.67 nm` gain, `log BF = +12.38`): Leyland liner (final victim of `U-61`), dramatic 3D hull standing 10.4 m proud.
+  - **SS *Achilles*** (`IE_GSI_shipwk_ID_558`, **record `+23.78 nm` IGRF gain**, `log BF = +12.02`): Intact 63 m engine-aft coaster at 157 m depth.
+- **Additional Verified & Flagged:** Strong matches for **SS *Zent*** (`GSI_523`, `+9.43 nm`, `log BF +13.24`), **SS *Iceland*** (`GSI_352`, Grade `A`), **SS *Iberian*** (`GSI_371`, `log BF +18.33`), and **SS *Trinidad*** (`GSI_187`, `P = 96.0%`); flagged **SS *Amiral Zede*** (`GSI_464`) for a +36 m length mismatch (`160 m` sonar vs `123.8 m` exact).
