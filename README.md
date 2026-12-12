@@ -88,3 +88,12 @@ Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geol
   - **SS *Bedale*** (`IE_GSI_shipwk_ID_406`, 1917): `+7.47 nm` gain (`log BF +10.06`, `P = 85.0%`); 3D upright collier standing 8 m proud with open hatches and blasted aft end.
   - **SS *Scottish Monarch*** (`IE_GSI_shipwk_ID_456`, 1915): `+5.89 nm` gain; 3D intact hull in oval scour moat with twin boiler peaks and a **vertical standing mast/derrick**.
 - **Additional Verified & Flagged:** Strong matches for **SS *Thornfield*** (`GSI_586`, `+7.68 nm`, `log BF +9.61`), **SS *Harpalus*** (`GSI_590`, `77.0 vs 77.7 m`, `+10.65 nm`), and **SS *Cavour*** (`GSI_446`, 3D upright steamer); visually rejected `GSI_556` as SV *Lindfield* (53 m steamer with red boiler peak vs ~85 m sailing barque).
+
+### Operation Irish Waters — Batch 5 Update (Dec 2026)
+- **Full Dossier:** [`dossiers/irish_waters_batch5.md`](dossiers/irish_waters_batch5.md) | **Visual Plate:** [`visuals/pelagos_irish_batch5_evidence_plate.png`](visuals/pelagos_irish_batch5_evidence_plate.png)
+- **Flagship Discoveries:**
+  - **SS *Waneta*** (`IE_GSI_shipwk_ID_453`, 1918, `U-101`): `+9.91 nm` IGRF gain (`log BF +5.44`); 3D multibeam confirms unmistakable **engine-aft WW1 oil tanker** profile (all red/orange machinery packed aft, flat tank deck forward).
+  - **SV *Neath*** (ex-*R. C. Rickmers*, `IE_GSI_shipwk_ID_507`, 1917, `U-66`): World's largest 5-masted auxiliary steel barque (5,548 GRT); `+7.41 nm` gain (`log BF +6.70`, `P = 64.1%`), 117.8 m 3D steel hull on its side with zero midships bridge and raised auxiliary engine block aft.
+  - **SV *Ethel*** (`IE_GSI_MI_shipwk_ID_587`, 1918, `U-91`): `+3.80 nm` gain (`log BF +5.65`, `P = 86.3%`); ultra-HD 32.7 m intact schooner in twin scour trough.
+  - **FV *Juliet*** (`IE_GSI_shipwk_ID_458`, WW2, 1941) & **FV *Bass Rock*** (`IE_GSI_MI_shipwk_ID_576`, WW2, 1940): Luftwaffe-bombed trawlers off Kinsale; *Juliet* (`+7.38 nm` gain) shows a 34 m 3D trawler blown cleanly in two amidships.
+- **Red-Team Flags:** Marked `GSI_367` (*SS Westbury*) as heavily sand-buried/unconfirmable visually, and rejected `GSI_120` (30 m) as *MV Canton* (~135 m Swedish motorship).
