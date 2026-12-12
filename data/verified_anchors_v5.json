@@ -607,5 +607,26 @@
     "gsi_num": "188",
     "lat": 52.4679,
     "lon": -5.2634
+  },
+  {
+    "ship_name": "MV Italia",
+    "norm_name": "italia",
+    "gsi_num": "539",
+    "lat": 50.6205,
+    "lon": -8.5651
+  },
+  {
+    "ship_name": "SS Kassanga",
+    "norm_name": "kassanga",
+    "gsi_num": "660",
+    "lat": 52.421,
+    "lon": -5.4055
+  },
+  {
+    "ship_name": "SS Copeland",
+    "norm_name": "copeland",
+    "gsi_num": "207",
+    "lat": 52.0585,
+    "lon": -6.5737
   }
 ]
