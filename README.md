@@ -97,3 +97,8 @@ Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geol
   - **SV *Ethel*** (`IE_GSI_MI_shipwk_ID_587`, 1918, `U-91`): `+3.80 nm` gain (`log BF +5.65`, `P = 86.3%`); ultra-HD 32.7 m intact schooner in twin scour trough.
   - **FV *Juliet*** (`IE_GSI_shipwk_ID_458`, WW2, 1941) & **FV *Bass Rock*** (`IE_GSI_MI_shipwk_ID_576`, WW2, 1940): Luftwaffe-bombed trawlers off Kinsale; *Juliet* (`+7.38 nm` gain) shows a 34 m 3D trawler blown cleanly in two amidships.
 - **Red-Team Flags:** Marked `GSI_367` (*SS Westbury*) as heavily sand-buried/unconfirmable visually, and rejected `GSI_120` (30 m) as *MV Canton* (~135 m Swedish motorship).
+
+## Master Forensic Dossier (Batches 1–6)
+- **Complete 14-Page PDF Report:** [`dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf`](dossiers/Pelagos_v4_Operation_Irish_Waters_Master_Dossier.pdf)
+- **Batch 6 Dossier & Plate:** [`dossiers/irish_waters_batch6.md`](dossiers/irish_waters_batch6.md) · [`visuals/pelagos_irish_batch6_evidence_plate.png`](visuals/pelagos_irish_batch6_evidence_plate.png)
+- **Totals Verified:** 40 INFOMAR multibeam targets visually inspected → **31 high-confidence attributions** (28 WW1, 3 WW2) + 1 blind ROV validation (*SS Canadian*) + 1 benchmark control (*SS Vedamore*), alongside **5 transparent red-team rejections** (*SS Janvold*, *TSS Aska*, *SV Cardonia*, *SV Lindfield*, *MV Canton*).
