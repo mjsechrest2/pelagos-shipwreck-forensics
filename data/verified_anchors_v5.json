@@ -516,5 +516,33 @@
     "gsi_num": "204",
     "lat": 52.3591,
     "lon": -5.791
+  },
+  {
+    "ship_name": "SV Spartan",
+    "norm_name": "spartan",
+    "gsi_num": "665",
+    "lat": 49.959,
+    "lon": -10.3467
+  },
+  {
+    "ship_name": "SS Cairo",
+    "norm_name": "cairo",
+    "gsi_num": "434",
+    "lat": 51.7973,
+    "lon": -6.6497
+  },
+  {
+    "ship_name": "SS Glenby",
+    "norm_name": "glenby",
+    "gsi_num": "322",
+    "lat": 52.2564,
+    "lon": -6.0539
+  },
+  {
+    "ship_name": "SS The Marquis",
+    "norm_name": "themarquis",
+    "gsi_num": "263",
+    "lat": 53.481,
+    "lon": -5.6816
   }
 ]
