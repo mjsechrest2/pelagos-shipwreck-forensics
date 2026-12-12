@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+requests>=2.31
+pyproj>=3.6
+pillow>=10.0
+ppigrf>=1.0

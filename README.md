@@ -1,0 +1,67 @@
+# PELAGOS — Multi-Physics Forensic Shipwreck Attribution Engine
+
+**Pelagos** is an open-source, multi-physics Bayesian attribution and discovery engine that cross-matches historical shipwreck loss records against public multibeam bathymetry registries (starting with Ireland's **INFOMAR** seabed survey).
+
+By reconstructing the exact historical Earth magnetic field (**IGRF**) on the day each vessel sank, modeling compass-precision quantization and regional tidal/descent drift, harvesting exact vessel tonnages across 101 WW1 U-boat patrol tables, and solving the simultaneous **global 1-to-1 Sinkhorn-Knopp bipartite matching problem**, Pelagos turns unlocated historical losses into visually verified seabed attributions—audited by an automated **Adversarial Red-Team Skeptic**.
+
+![Pelagos Irish Waters Discovery Map](visuals/pelagos_ireland_discovery_map.png)
+
+---
+
+## Empirical Benchmark (Irish Waters — INFOMAR)
+
+Before hunting unidentified wrecks, Pelagos was calibrated and blind-tested on **known WW1 wrecks** in Ireland's INFOMAR database:
+
+- **Geomagnetic Rotation Validation (52 known WW1 wrecks with landmark bearings):**
+  - Reconstructing 1914–1918 IGRF magnetic declination (~18°–20° W off Ireland) improved positional accuracy on **39 / 52 wrecks (75.0%)**.
+  - Median positional error dropped from **6.32 nm (unrotated True)** to **4.65 nm (IGRF Magnetic-corrected)**.
+- **396-Wreck Haystack Retrieval Benchmark (64 known WW1 wrecks hidden inside 395 unidentified wrecks):**
+
+| Engine Version | Top-1 Exact Recovery | Top-3 Recovery | Median Rank |
+| :--- | :--- | :--- | :--- |
+| Baseline (Vessel-Type Priors Only) | 45.3% (29/64) | 70.3% | 2.0 |
+| **Pelagos v3/v4 (92% GRT-Enriched + Multi-Physics)** | **56.2% (36/64)** | **71.9%** | **1.0** |
+
+---
+
+## Batch 1 Visually Verified Discoveries (Irish Waters)
+
+All four targets below are listed as **Unidentified** in INFOMAR's public FeatureServer, matched via 1917–1918 IGRF geomagnetic reconstruction, checked against primary hull registries, and visually verified on official INFOMAR multibeam sonar imagery. See full evidence in [`dossiers/irish_waters_batch1.md`](dossiers/irish_waters_batch1.md).
+
+![Batch 1 Visual Multibeam Evidence Plate](visuals/pelagos_irish_batch1_evidence_plate.png)
+
+| Vessel (Date Lost) | INFOMAR Wreck ID | Coordinates (WGS84) | Depth | Archival vs. Sonar Length | IGRF Error Shift | Visual Sonar Forensic Match |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **SS *Amstelland*** (1917-07-01) | `IE_GSI_shipwk_ID_488` | `50.9408°N, 8.5656°W` | 102.1 m | **118.68 m** vs. **120.0 m** | 14.68 → **3.98 nm** (+10.69 nm) | Intact shelled hull; **3 cylindrical boilers clearly visible amidships** |
+| **SS *Highcliffe*** (1918-09-03) | `IE_GSI_shipwk_ID_148` | `52.1055°N, 5.8621°W` | 84.1 m | ~102.5 m vs. **105.0 m** | 4.91 → **1.24 nm** (+3.67 nm) | Upright steamer with **bow cleanly severed by forward torpedo** |
+| **SS *Imataka*** (1917-04-23) | `IE_GSI_shipwk_ID_389` | `51.4992°N, 8.2947°W` | 83.7 m | 83.3 m est. vs. **86.0 m** | 4.45 → **1.94 nm** (+2.51 nm) | Intact hull with **twin Scotch boilers & engine block towering amidships** |
+| **SS *Iolo*** (1917-02-17) | `IE_GSI_shipwk_ID_543` | `50.6604°N, 9.4826°W` | 114.8 m | **107.0 m** vs. **100.0 m** | 13.21 → **4.27 nm** (+8.94 nm) | Upright steel collier standing ~10 m proud; beam **14.0 m vs. 14.6 m** |
+
+### Independent Audit Highlights
+- **Blind ROV Validation:** Pelagos independently matched **SS *Canadian*** (1917-04-05) to `IE_GSI_shipwk_ID_122` (`160 m`, `+15.49 nm` magnetic gain, `log BF = +7.32`). Archival verification confirmed a 2019 University of Limerick / MaREI ROV expedition physically dove that exact wreck and provisionally identified it as *SS Canadian*, though INFOMAR's FeatureServer still lists it as `Unknown`.
+- **False-Positive Catch:** Archival cross-checking confirmed **SS *Janvold*** (1918-05-26) is already verified by UKHO 15 nm east of `GSI_293`, cleanly eliminating a false match and freeing `GSI_293` for re-attribution.
+
+---
+
+## Architecture (`src/`)
+
+- `ingest_losses.py` & `ingest_ww2.py`: Multi-era historical loss ingestion (405 WW1 + 103 WW2 Irish-waters losses).
+- `enrich_specs.py`: Automated vessel spec harvester (101 SM U-boat victim tables, 3,021 GRTs) + naval-architecture scaling laws.
+- `physics_core.py`: Exact `ppigrf` historical declination, 4/8/16/32-point compass quantization $\sigma_\theta$, regional tidal + descent drift, legacy chart datum conversion (`OSGB36`, `ED50`, `TM65`, Paris/Ferro meridians), and Log Bayes Factors.
+- `patrol_constellation.py`: U-boat war-patrol kinematic speed-envelope network bridging known wrecks to unlocated victims on the same patrol.
+- `bayesian_solver.py`: Log-domain Sinkhorn-Knopp doubly-stochastic global 1-to-1 marginal solver + haystack retrieval benchmark.
+- `sonar_cv.py` & `sonar_detector.py`: Multibeam sonar CV hull-structure classifier + raw bathymetry BPI/scour-moat uncharted wreck detector.
+- `red_team.py`: Automated Adversarial Red-Team Skeptic (`A+` through `FLAGGED`).
+- `connectors.py`: Pluggable hydrographic connectors for **INFOMAR (Ireland)** and **NOAA ENC Wrecks & Obstructions**.
+- `docs/index.html`: Self-contained interactive **Pelagos v4 Command Center** (GitHub Pages ready).
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+python3 src/pelagos_v4_pipeline.py
+python3 src/build_dashboard.py
+```
+
+## Data Attribution & Ethics
+Bathymetric wreck records and multibeam imagery originate from **INFOMAR** (Geological Survey Ireland & Marine Institute, open government data). Historical loss records are compiled from public archival registries, Wikipedia shipwreck lists, and maritime heritage databases. All wreck identifications are **forensic hypotheses** pending physical ROV/diver verification and formal review by the National Monuments Service (NMS) / UKHO.

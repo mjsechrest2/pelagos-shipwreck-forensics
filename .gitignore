@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+sonar_cache/
+dossier_images/
+*.img
