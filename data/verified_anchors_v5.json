@@ -628,5 +628,33 @@
     "gsi_num": "207",
     "lat": 52.0585,
     "lon": -6.5737
+  },
+  {
+    "ship_name": "SV Cooroy",
+    "norm_name": "cooroy",
+    "gsi_num": "468",
+    "lat": 51.488,
+    "lon": -7.862
+  },
+  {
+    "ship_name": "SS Leo",
+    "norm_name": "leo",
+    "gsi_num": "447",
+    "lat": 51.1709,
+    "lon": -7.1582
+  },
+  {
+    "ship_name": "SS Morwenna",
+    "norm_name": "morwenna",
+    "gsi_num": "592",
+    "lat": 50.5005,
+    "lon": -8.6505
+  },
+  {
+    "ship_name": "SV Superb",
+    "norm_name": "superb",
+    "gsi_num": "236",
+    "lat": 51.3227,
+    "lon": -11.0761
   }
 ]
