@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos v12.0 \u2014 Operation Dutch, Belgian & German Bight (UKHO)",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.40187,
+          51.35502
+        ]
+      },
+      "properties": {
+        "rank": 1,
+        "theater": "Dutch, Belgian & German Bight (UKHO)",
+        "wreck_id": "UKHO_15507",
+        "ship_name": "SS Viiu",
+        "era": "WW2",
+        "date": "1940-05-11",
+        "attacker": "U-9",
+        "grt": 1908,
+        "depth_m": 25.0,
+        "sonar_dim": "76.0 m (250 ft, HMS Myrmidon 1967, lies 045/225\u00b0, pronounced NW/NE scour, SW 20.9 m Belgian 102)",
+        "archival_dim": "1,908 GRT Estonian cargo steamer (est. ~79\u201380 m LOA)",
+        "posterior": 0.523,
+        "margin_ll": 2.84,
+        "min_dist_nm": 0.63,
+        "notes": "Estonian cargo steamer (1,908 GRT, carrying rescued survivors of mined British collier SS Henry Woodall) torpedoed at 00:50 on 11 May 1940 by Wolfgang L\u00fcth's U-9 off West Hinder buoy (51\u00b021'N, 02\u00b025'E; 15 lost, 5 rescued by HMT Arctic Hunter). Unnamed UKHO_15507 lies 0.63 nm from U-9's logged fix and 1.35 nm west of consecutive UKHO_15506 (same-night U-9 victim SS Tringa), matching ~250 ft / 76 m hull length with +2.84 LL separation and zero other unnamed wrecks within 3 nm."
+      }
+    }
+  ]
+}
