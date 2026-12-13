@@ -782,5 +782,33 @@
     "gsi_num": "191",
     "lat": 52.4845,
     "lon": -5.749
+  },
+  {
+    "ship_name": "SV Thistlebank",
+    "norm_name": "thistlebank",
+    "gsi_num": "549",
+    "lat": 51.0183,
+    "lon": -9.8382
+  },
+  {
+    "ship_name": "SS Evdoxia",
+    "norm_name": "evdoxia",
+    "gsi_num": "564",
+    "lat": 51.0574,
+    "lon": -10.732
+  },
+  {
+    "ship_name": "SS Magog",
+    "norm_name": "magog",
+    "gsi_num": "610",
+    "lat": 50.9834,
+    "lon": -11.1662
+  },
+  {
+    "ship_name": "SS Indrani",
+    "norm_name": "indrani",
+    "gsi_num": "571",
+    "lat": 51.8792,
+    "lon": -6.7809
   }
 ]
