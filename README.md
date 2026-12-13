@@ -1,12 +1,12 @@
-# Pelagos v12.0 — Multi-Theater Maritime Forensic Shipwreck Registry
+# Pelagos v15.0 — Multi-Theater Maritime Forensic Shipwreck Registry
 
-**[Explore the Live 8-Theater Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)**
+**[Explore the Live 11-Theater Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)**
 
-**Research by Michael Sechrest** · **240 Strictly Unique Verified Wrecks · 600 Red-Team Rejections · 0 Collisions**
+**Research by Michael Sechrest** · **241 Strictly Unique Verified Wrecks · 635 Red-Team Rejections · 0 Collisions**
 
-Pelagos is an open-source maritime forensic shipwreck attribution engine combining **INFOMAR** and **UKHO ADMIRALTY** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
+Pelagos is an open-source maritime forensic shipwreck attribution engine combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 
-## 8-Theater Exhausted & Audited Registry (Pelagos v12.0)
+## 11-Theater Exhausted & Audited Registry (Pelagos v15.0)
 
 | # | Theater | Hydrographic Source | Verified Wrecks | Red-Team Rejections | Live Dossier |
 |---|---|---|---:|---:|---|
@@ -18,20 +18,21 @@ Pelagos is an open-source maritime forensic shipwreck attribution engine combini
 | 6 | **Irish Sea (`v10.0`)** | UKHO ADMIRALTY | 1 | 106 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/irish_sea.html) |
 | 7 | **Bay of Biscay & French Atlantic (`v11.0`)** | UKHO ADMIRALTY | 2 | 11 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/bay_of_biscay.html) |
 | 8 | **Dutch, Belgian & German Bight (`v12.0`)** | UKHO ADMIRALTY | 1 | 54 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/dutch_german_bight.html) |
-| | **Combined 8-Theater Total** | **INFOMAR + UKHO** | **240** | **600** | **0 Collisions** |
+| 9 | **Skagerrak, Kattegat & Norwegian Coast (`v13.0`)** | UKHO ADMIRALTY | 1 | 20 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/skagerrak_norway.html) |
+| 10 | **Iberian Approaches & Strait of Gibraltar (`v14.0`)** | UKHO ADMIRALTY | 0 *(honest null; 1 blind validation)* | 6 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/iberian_gibraltar.html) |
+| 11 | **US East Coast "Torpedo Alley" (`v15.0`)** | NOAA AWOIS | 0 *(honest null; 2 blind validations)* | 9 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/us_east_coast.html) |
+| | **Combined 11-Theater Total** | **INFOMAR + UKHO + NOAA** | **241 Strictly Unique** | **635** | **0 Collisions** |
 
-### Independent Blind Physical Validations
-- **SS *Canadian*** (`GSI_122`, ROV-confirmed 2023)
-- **HMS *Marmora*** (`GSI_540`, diver-confirmed late 2024 at `P = 99.0%`)
-- **French Destroyer *Siroco* (T62)** (`UKHO_15469`, blindly recovered to **15 meters** from an unnamed UKHO freighter record; excluded from the novel count as already diver-identified via Wrecksite #43)
+## Latest Expansion Highlights (`v13.0` – `v15.0`)
 
-## Repository Layout
-- `docs/index.html` — Live GitHub Pages interactive showcase (Leaflet bathymetry map, IGRF-14 shift vectors, searchable catalog, INFOMAR multibeam evidence plates, and 8-theater navigation)
-- `docs/*.html` — Exhausted per-theater attribution dossiers and complete Red-Team falsification logs
-- `docs/data/` — Downloadable GeoJSON, CSV, and publication-ready PDF dossiers for every theater
-- `src/` — Core Pelagos forensic pipeline (`pelagos_v5_pipeline.py`, `sonar_morphology_v5.py`, `ww2_enricher_v5.py`, `connectors.py`, `sonar_detector.py`)
+- **Theater 9 — Operation Skagerrak, Kattegat & Norwegian Coast (`v13.0`):** Verified **`UKHO_33660 → SS Cygnus`** (1,334 GRT Norwegian steamer sunk 3 July 1940 by *HMS Snapper*, `320 m` depth in the Norwegian Trench, `75.0 m` hull + `75 × 100 m` cargo debris field vs. Lloyd's Register `238.9 × 36.4 ft`, `2.29 nm`, `P = 0.853`, `+3.99 LL`, `0` competing wrecks within `8.0 nm`), alongside `20` red-team rejections (`SK-R1`–`SK-R20`).
+- **Theater 10 — Operation Iberian Approaches & Strait of Gibraltar (`v14.0`):** Honest null result (`0` novel attributions, `6` red-team rejections `IB-R1`–`IB-R6`) including a blind validation (`IB-R4`) of **SS *Mardinian*** (torpedoed 19 May 1917 by *U-34*) at `1.25 nm` on unnamed `UKHO_66849`, excluded because Spanish divers already identify it as *"El Cacahué"*.
+- **Theater 11 — Operation US East Coast "Torpedo Alley" (`v15.0`):** Screened `6,796` NOAA AWOIS records (`1,382` named, `4,920` live unnamed, `135` prime + `349` deep offshore unnamed) against `373` WW1/WW2 East Coast losses (`195` unresolved). Honest null result (`0` novel attributions, `9` red-team rejections `US-R1`–`US-R9`) with **two blind diver validations**: **USS *S-49* (SS-160)** at `0.92 nm` on `AWOIS_2648` (`US-R1`) and **SS *Bosiljka*** at `0.27 nm` on `AWOIS_14771` (`US-R2`).
 
-## Scientific & Reproducibility Standards (v5.1 – v12.0)
-- **Normalized Spatial Densities & Empirical Platt Calibration:** 2D area-density normalization (`nm^-2`), uninformative 50/50 magnetic prior, neutral missing-length handling, and logistic Platt calibration fitted on 49 strictly confirmed INFOMAR WW1 wrecks (`57.1%` Top-1 in a 444-wreck haystack; Brier score reduced from `0.2459` to `0.2076`).
-- **Strict 1-to-1 Global Uniqueness & Zero-Collision Auditing:** Every release is audited across all theaters for `0` duplicate vessel names, `0` duplicate hydrographic IDs, and `0` cross-theater spatial collisions (`<= 0.5 nm`).
-- **Scientific Status:** All novel attributions are **Candidate Identifications** pending physical ROV or diver artifact confirmation.
+## Integrity Guarantee
+
+Every release passes an automated cross-theater zero-collision audit enforcing:
+- **0** duplicate hydrographic wreck IDs
+- **0** duplicate normalized vessel names
+- **0** cross-theater spatial collisions (`≤ 0.5 nm`)
+- **0** broken local links across all portal pages, PDFs, GeoJSONs, and CSVs

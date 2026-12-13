@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos v13.0 \u2014 Operation Skagerrak, Kattegat & Norwegian Coast (UKHO)",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.19683,
+          58.3367
+        ]
+      },
+      "properties": {
+        "rank": 1,
+        "theater": "Skagerrak, Kattegat & Norwegian Coast (UKHO)",
+        "wreck_id": "UKHO_33660",
+        "ship_name": "SS Cygnus",
+        "era": "WW2",
+        "date": "1940-07-03",
+        "attacker": "HMS Snapper",
+        "grt": 1334,
+        "depth_m": 320.0,
+        "sonar_dim": "75.0 x 8.0 m (Norwegian Wreck Records 1985; cargo field spread 75 x 100 m at 320 m depth)",
+        "archival_dim": "72.8 m BP x 11.1 m (Lloyd's Register 238.9 x 36.4 ft; ~75 m LOA, 1,334 GRT)",
+        "posterior": 0.853,
+        "margin_ll": 3.99,
+        "min_dist_nm": 2.29,
+        "notes": "Norwegian steel cargo steamer (1,334 GRT, built 1921 by Scheepswerf Merwede, Papendrecht, for Det Bergenske Dampskibsselskap, Bergen; 238.9 x 36.4 ft = 72.8 m BP / ~75 m LOA) torpedoed and sunk on 3 July 1940 off Egersund (58\u00b018'N, 05\u00b013'E) by Royal Navy submarine HMS Snapper (Lt. W. D. A. 'Bill' King). Unnamed deepwater UKHO_33660 lies in 320 m depth in the Norwegian Trench (58\u00b020.202'N, 05\u00b011.810'E), 2.29 nm from HMS Snapper's logged fix with a 75.0 m hull and 75 x 100 m cargo debris field, +3.99 LL separation, and zero other wrecks (known or unnamed) within 8.0 nm."
+      }
+    }
+  ]
+}
