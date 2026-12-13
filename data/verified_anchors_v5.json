@@ -810,5 +810,33 @@
     "gsi_num": "571",
     "lat": 51.8792,
     "lon": -6.7809
+  },
+  {
+    "ship_name": "SS Tamele",
+    "norm_name": "tamele",
+    "gsi_num": "560",
+    "lat": 51.2261,
+    "lon": -11.211
+  },
+  {
+    "ship_name": "SS Trafford",
+    "norm_name": "trafford",
+    "gsi_num": "394",
+    "lat": 52.0067,
+    "lon": -6.6282
+  },
+  {
+    "ship_name": "ST Gladys",
+    "norm_name": "gladys",
+    "gsi_num": "41",
+    "lat": 55.7322,
+    "lon": -8.2812
+  },
+  {
+    "ship_name": "ST Star of the Sea",
+    "norm_name": "star of the sea",
+    "gsi_num": "28",
+    "lat": 55.7905,
+    "lon": -8.1845
   }
 ]
