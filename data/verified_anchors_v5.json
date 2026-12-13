@@ -621,5 +621,33 @@
     "gsi_num": "236",
     "lat": 51.3227,
     "lon": -11.0761
+  },
+  {
+    "ship_name": "SS Humber Arm",
+    "norm_name": "humberarm",
+    "gsi_num": "541",
+    "lat": 50.5413,
+    "lon": -9.4911
+  },
+  {
+    "ship_name": "SS Havna",
+    "norm_name": "havna",
+    "gsi_num": "149",
+    "lat": 52.1285,
+    "lon": -5.8466
+  },
+  {
+    "ship_name": "SS Boscawen",
+    "norm_name": "boscawen",
+    "gsi_num": "293",
+    "lat": 53.0025,
+    "lon": -5.6506
+  },
+  {
+    "ship_name": "SS Dunsley",
+    "norm_name": "dunsley",
+    "gsi_num": "534",
+    "lat": 50.7288,
+    "lon": -8.3464
   }
 ]
