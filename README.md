@@ -1,12 +1,12 @@
-# Pelagos v15.0 — Multi-Theater Maritime Forensic Shipwreck Registry
+# Pelagos v16.0 — Multi-Theater Maritime Forensic Shipwreck Registry
 
-**[Explore the Live 11-Theater Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)**
+**[Explore the Live 12-Theater Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)**
 
-**Research by Michael Sechrest** · **241 Strictly Unique Verified Wrecks · 635 Red-Team Rejections · 0 Collisions**
+**Research by Michael Sechrest** · **242 Strictly Unique Verified Wrecks · 645 Red-Team Rejections · 0 Collisions**
 
 Pelagos is an open-source maritime forensic shipwreck attribution engine combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 
-## 11-Theater Exhausted & Audited Registry (Pelagos v15.0)
+## 12-Theater Exhausted & Audited Registry (Pelagos v16.0)
 
 | # | Theater | Hydrographic Source | Verified Wrecks | Red-Team Rejections | Live Dossier |
 |---|---|---|---:|---:|---|
@@ -21,10 +21,12 @@ Pelagos is an open-source maritime forensic shipwreck attribution engine combini
 | 9 | **Skagerrak, Kattegat & Norwegian Coast (`v13.0`)** | UKHO ADMIRALTY | 1 | 20 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/skagerrak_norway.html) |
 | 10 | **Iberian Approaches & Strait of Gibraltar (`v14.0`)** | UKHO ADMIRALTY | 0 *(honest null; 1 blind validation)* | 6 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/iberian_gibraltar.html) |
 | 11 | **US East Coast "Torpedo Alley" (`v15.0`)** | NOAA AWOIS | 0 *(honest null; 2 blind validations)* | 9 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/us_east_coast.html) |
-| | **Combined 11-Theater Total** | **INFOMAR + UKHO + NOAA** | **241 Strictly Unique** | **635** | **0 Collisions** |
+| 12 | **Central & Eastern Mediterranean (`v16.0`)** | UKHO ADMIRALTY | 1 *(+ 1 blind validation)* | 10 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/central_eastern_med.html) |
+| | **Combined 12-Theater Total** | **INFOMAR + UKHO + NOAA** | **242 Strictly Unique** | **645** | **0 Collisions** |
 
-## Latest Expansion Highlights (`v13.0` – `v15.0`)
+## Latest Expansion Highlights (`v13.0` – `v16.0`)
 
+- **Theater 12 — Operation Central & Eastern Mediterranean (`v16.0`):** Screened `5,155` UKHO records (`1,271` known, `3,884` unnamed live, `59` prime unidentified) against `2,582` WW1/WW2 Mediterranean losses (`2,327` unresolved). Verified **`UKHO_103888 → German Siebel ferry SF 220`** (Luftwaffe *Siebelfähre 41* catamaran landing craft mined 28 February 1943 between Sicily and Tunis, lying at `292 m` depth, discovered by side-scan sonar in 2024 with a diagnostic `23.5 × 13.7 m` = `1.72:1` catamaran footprint vs. registered `24.3 × 13.9 m` = `1.75:1`, `4.38 nm` WNW of the German naval log fix, `0` other unnamed wrecks within `10 nm`), alongside `10` documented red-team rejections (`MED-R1`–`MED-R10`, including `1` blind diver validation of *SS Caffaro* on `UKHO_63209`).
 - **Theater 9 — Operation Skagerrak, Kattegat & Norwegian Coast (`v13.0`):** Verified **`UKHO_33660 → SS Cygnus`** (1,334 GRT Norwegian steamer sunk 3 July 1940 by *HMS Snapper*, `320 m` depth in the Norwegian Trench, `75.0 m` hull + `75 × 100 m` cargo debris field vs. Lloyd's Register `238.9 × 36.4 ft`, `2.29 nm`, `P = 0.853`, `+3.99 LL`, `0` competing wrecks within `8.0 nm`), alongside `20` red-team rejections (`SK-R1`–`SK-R20`).
 - **Theater 10 — Operation Iberian Approaches & Strait of Gibraltar (`v14.0`):** Honest null result (`0` novel attributions, `6` red-team rejections `IB-R1`–`IB-R6`) including a blind validation (`IB-R4`) of **SS *Mardinian*** (torpedoed 19 May 1917 by *U-34*) at `1.25 nm` on unnamed `UKHO_66849`, excluded because Spanish divers already identify it as *"El Cacahué"*.
 - **Theater 11 — Operation US East Coast "Torpedo Alley" (`v15.0`):** Screened `6,796` NOAA AWOIS records (`1,382` named, `4,920` live unnamed, `135` prime + `349` deep offshore unnamed) against `373` WW1/WW2 East Coast losses (`195` unresolved). Honest null result (`0` novel attributions, `9` red-team rejections `US-R1`–`US-R9`) with **two blind diver validations**: **USS *S-49* (SS-160)** at `0.92 nm` on `AWOIS_2648` (`US-R1`) and **SS *Bosiljka*** at `0.27 nm` on `AWOIS_14771` (`US-R2`).

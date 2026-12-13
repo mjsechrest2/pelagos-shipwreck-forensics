@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos_v16_Central_Eastern_Med_Verified_Wrecks",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.74275,
+          37.6714
+        ]
+      },
+      "properties": {
+        "rank": 1,
+        "theater": "Central & Eastern Mediterranean",
+        "theater_code": "MED",
+        "wreck_id": "UKHO_103888",
+        "ukho_num": "103888",
+        "ship_name": "German Siebel ferry SF 220",
+        "era": "WW2",
+        "date_lost": "1943-02-28",
+        "nationality": "Germany (Luftwaffe)",
+        "vessel_type": "Siebelf\u00e4hre 41 catamaran landing craft",
+        "cause": "Mined (21:00, en route Marsala\u2013Tunis; 1 killed, 11 wounded)",
+        "archival_lat": 37.65833,
+        "archival_lon": 10.83333,
+        "depth_m": 292.0,
+        "sonar_len_m": 23.5,
+        "sonar_beam_m": 13.7,
+        "sonar_height_m": 2.77,
+        "archival_len_m": 24.3,
+        "archival_beam_m": 13.9,
+        "offset_nm": 4.38,
+        "bearing_deg": 280.4,
+        "igrf14_decl_deg": -4.48,
+        "tier": "Tier 2 (High-Confidence)",
+        "survey_year": 2024,
+        "sources": [
+          "https://historisches-marinearchiv.de/projekte/landungsfahrzeuge/siebelfaehre/ausgabe.php?where_value=197",
+          "https://de.wikipedia.org/wiki/Siebelf%C3%A4hre",
+          "https://en.wikipedia.org/wiki/List_of_shipwrecks_in_February_1943"
+        ],
+        "forensic_basis": "Luftwaffe Siebelf\u00e4hre 41 catamaran landing craft (commissioned 1942; Gr\u00f6ner Bd. 7 / Historisches Marinearchiv: 24.3 \u00d7 13.9 m, 1.75:1 catamaran aspect ratio) mined and sunk at 21:00 on 28 February 1943 en route from Marsala to Tunis (KTB Seetransportstelle Tunis / Mar. Kdo. Italien Lage Mittelmeer Nr. 122: 37\u00b039.5'N, 10\u00b050.0'E; 1 killed, 11 wounded). Unnamed deepwater contact UKHO_103888 (37\u00b040.284'N, 10\u00b044.565'E), discovered for the first time by side-scan sonar in 2024 (amended 2024-05-10) at 292 m depth, measures 23.5 \u00d7 13.7 m \u00d7 2.77 m height (-3.3% length, -1.4% beam, 1.72:1 catamaran aspect ratio) \u2014 a geometric footprint incompatible with conventional monohulls (L/W ~ 4.5\u20137.0) and matching a Siebelf\u00e4hre 41 pontoon deck. Lies 4.38 nm WNW (280.4\u00b0; IGRF-14 declination -4.48\u00b0) of SF 220's logged fix with zero other unnamed UKHO wrecks within 10 nm and 3.2\u00d7 closer than the nearest alternative Siebel ferry losses (SF 87 / SF 210, sunk by air attack 13.9 nm east at 37\u00b042'N, 11\u00b002'E on 23 Feb 1943)."
+      }
+    }
+  ]
+}
