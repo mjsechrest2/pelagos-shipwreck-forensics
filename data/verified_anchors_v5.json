@@ -838,5 +838,57 @@
     "gsi_num": "28",
     "lat": 55.7905,
     "lon": -8.1845
+  },
+  {
+    "gsi_id": "GSI_563",
+    "ship_name": "SS Bulgarian",
+    "era": "WW1",
+    "date": "1917-01-20",
+    "lat": 51.1053,
+    "lon": -10.9146,
+    "depth_m": 167.2,
+    "len_m": 84.0,
+    "attacker": "U-84",
+    "grade": "A-",
+    "batch": 29
+  },
+  {
+    "gsi_id": "GSI_520",
+    "ship_name": "SS Welbury",
+    "era": "WW1",
+    "date": "1915-07-01",
+    "lat": 51.2096,
+    "lon": -10.6744,
+    "depth_m": 150.6,
+    "len_m": 104.0,
+    "attacker": "U-24",
+    "grade": "A",
+    "batch": 29
+  },
+  {
+    "gsi_id": "GSI_437",
+    "ship_name": "SV Kangaroo",
+    "era": "WW1",
+    "date": "1917-06-18",
+    "lat": 51.8343,
+    "lon": -6.4204,
+    "depth_m": 65.1,
+    "len_m": 29.0,
+    "attacker": "UC-51",
+    "grade": "A-",
+    "batch": 29
+  },
+  {
+    "gsi_id": "GSI_343",
+    "ship_name": "SS Garmoyle",
+    "era": "WW1",
+    "date": "1917-07-10",
+    "lat": 51.8213,
+    "lon": -7.3711,
+    "depth_m": 65.0,
+    "len_m": 81.0,
+    "attacker": "U-57",
+    "grade": "A-",
+    "batch": 29
   }
 ]
