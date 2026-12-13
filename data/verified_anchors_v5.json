@@ -196,13 +196,6 @@
     "lon": -8.183
   },
   {
-    "ship_name": "FV Bass Rock",
-    "norm_name": "fvbassrock",
-    "gsi_num": "576",
-    "lat": 51.213,
-    "lon": -8.507
-  },
-  {
     "ship_name": "SS Clan Murray",
     "norm_name": "clanmurray",
     "gsi_num": "613",
@@ -609,27 +602,6 @@
     "lon": -5.2634
   },
   {
-    "ship_name": "MV Italia",
-    "norm_name": "italia",
-    "gsi_num": "539",
-    "lat": 50.6205,
-    "lon": -8.5651
-  },
-  {
-    "ship_name": "SS Kassanga",
-    "norm_name": "kassanga",
-    "gsi_num": "660",
-    "lat": 52.421,
-    "lon": -5.4055
-  },
-  {
-    "ship_name": "SS Copeland",
-    "norm_name": "copeland",
-    "gsi_num": "207",
-    "lat": 52.0585,
-    "lon": -6.5737
-  },
-  {
     "ship_name": "SV Cooroy",
     "norm_name": "cooroy",
     "gsi_num": "468",
@@ -642,13 +614,6 @@
     "gsi_num": "447",
     "lat": 51.1709,
     "lon": -7.1582
-  },
-  {
-    "ship_name": "SS Morwenna",
-    "norm_name": "morwenna",
-    "gsi_num": "592",
-    "lat": 50.5005,
-    "lon": -8.6505
   },
   {
     "ship_name": "SV Superb",
