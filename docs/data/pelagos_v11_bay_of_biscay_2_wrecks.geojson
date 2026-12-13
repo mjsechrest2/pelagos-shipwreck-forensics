@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos_v11_Operation_Bay_of_Biscay",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5464,
+          48.32473
+        ]
+      },
+      "properties": {
+        "wreck_id": "UKHO_25236",
+        "ship_name": "SS Santanderino",
+        "era": "WW1",
+        "date": "1916-04-08",
+        "attacker": "U-66",
+        "grt": 3346,
+        "vessel_type": "cargo ship",
+        "depth_m": 114.0,
+        "length_m": 100.0,
+        "width_m": null,
+        "height_m": 3.0,
+        "archival_loa_m": 96.1,
+        "archival_beam_m": null,
+        "posterior": 0.537,
+        "margin_ll": 0.97,
+        "min_dist_nm": 0.54,
+        "best_mode": "reported_coord",
+        "mag_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "landmark": "Ushant (Ouessant) \u2014 18 nmi SW",
+        "verdict_note": "Spanish steel cargo steamer (3,346 GRT, built 1890 by D. & W. Henderson & Co., Glasgow, for M. M. de Arrotegui, Bilbao; Liverpool to Havana) torpedoed and sunk by SM U-66 (Kptlt. Thorwald von Bothmer) at 48\u00b020'N 05\u00b033'W (18 nmi SW of Ouessant) with 4 lives lost. UKHO_25236 (48\u00b019.484'N 05\u00b032.784'W, 114 m depth, broken 100.0 m hull standing 3 m high, lying 040/220\u00b0) lies 0.54 nm from the reported sinking coordinate, matches the 3,346 GRT allometric length (96.1 m, +4.1%), is unnamed in both UKHO and SHOM (French Chart 7066 / INT 1800), and has zero rival ~100 m unresolved losses within 8 nm.",
+        "sonar_dim": "100.0 m LOA \u00b7 H 3.0 m",
+        "archival_dim": "96.1 m (est. from GRT)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4427,
+          47.03792
+        ]
+      },
+      "properties": {
+        "wreck_id": "UKHO_26522",
+        "ship_name": "SS Frimaire",
+        "era": "WW1",
+        "date": "1917-03-15",
+        "attacker": "UC-21",
+        "grt": 1778,
+        "vessel_type": "cargo ship",
+        "depth_m": 15.0,
+        "length_m": 85.0,
+        "width_m": 25.0,
+        "height_m": null,
+        "archival_loa_m": 83.06,
+        "archival_beam_m": 12.19,
+        "posterior": 0.862,
+        "margin_ll": 1.84,
+        "min_dist_nm": 0.82,
+        "best_mode": "reported_coord",
+        "mag_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "landmark": "Belle-\u00cele / \u00cele du Pilier",
+        "verdict_note": "British steel cargo steamer (1,778 GRT, ex-Corso, built 1900 by Sir Raylton Dixon & Co. Ltd., Middlesbrough, 83.06 m x 12.19 m, Plisson Steam Navigation Co. Ltd., London) torpedoed and sunk by SM UC-21 (Oblt.z.S. Reinhold Saltzwedel) at 47\u00b003'N 02\u00b026'W (21 nmi SSE of Belle-\u00cele, St. Nazaire to Bayonne in ballast) with 12 lives lost. UKHO_26522 (47\u00b002.45'N 02\u00b026.42'W, 19 m general depth, 14.5 m least depth, 85.0 m well-broken wreck, UNKNOWN WK in French Wreck Records 1990) matches registered length to +2.3% (85.0 m vs 83.06 m) at 0.82 nm offset; recovered via <=5.0 nm exact-coordinate diagnostic after all three nearby rivals were independently eliminated (SS Cairnstrath = UKHO_26496, SS Marne = UKHO_26658, SS Blaamanden = 65 m / 954 GRT known dived wreck at 25 m depth).",
+        "sonar_dim": "85.0 \u00d7 25.0 m",
+        "archival_dim": "83.06 \u00d7 12.19 m"
+      }
+    }
+  ]
+}
