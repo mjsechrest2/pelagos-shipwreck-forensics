@@ -1,0 +1,325 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos v7.0 Operation Channel & Dover Strait \u2014 11 Verified UKHO Wrecks",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5467,
+          49.7174
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_24278",
+        "ship_name": "HMS Computator",
+        "era": "WW2",
+        "date": "1945-01-21",
+        "attacker": "Collision (HMS Vanoc)",
+        "grt": 286,
+        "lat": 49.7174,
+        "lon": -0.5467,
+        "depth_m": 34.0,
+        "sonar_dim": "40.0 \u00d7 10.0 m (h=5.7 m, French Survey 14590407)",
+        "archival_dim": "Castle-class minesweeping trawler (~41 \u00d7 7.2 m, 1919)",
+        "posterior": 0.698,
+        "margin_ll": 0.09,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "2.92 nm from 49\u00b042'N, 0\u00b037'W in Seine Bay; depth (34 m) and upright 40 m hull match archival Castle-class trawler loss."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5941,
+          50.2147
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_20293",
+        "ship_name": "SS Netta",
+        "era": "WW1",
+        "date": "1916-09-03",
+        "attacker": "SM UB-18",
+        "grt": 370,
+        "lat": 50.2147,
+        "lon": 0.5941,
+        "depth_m": 34.0,
+        "sonar_dim": "40.0 m (h=5.0 m, GPO DCS3 survey K6503/5)",
+        "archival_dim": "370 GRT British steam coaster (~42\u201344 m, Montrose 1909)",
+        "posterior": 0.567,
+        "margin_ll": 0.0,
+        "igrf_gain_nm": 8.56,
+        "log_bf": 2.81,
+        "notes": "+8.56 nm IGRF-14 geomagnetic gain (2.37 nm fix from Cap d'Antifer bearing); UKHO file cites 'SUNK 20M N OF ST VALERY EN CAUX (BMVS)'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5967,
+          50.2455
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_20719",
+        "ship_name": "SV Ezel",
+        "era": "WW1",
+        "date": "1917-09-08",
+        "attacker": "SM UC-51",
+        "grt": null,
+        "lat": 50.2455,
+        "lon": 0.5967,
+        "depth_m": 48.0,
+        "sonar_dim": "30.0 m / 100 ft (h=4.3 m / 14 ft)",
+        "archival_dim": "British wooden schooner (1873, ~30\u201336 m)",
+        "posterior": 0.536,
+        "margin_ll": 2.56,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "1.74 nm from 50\u00b013'N, 0\u00b036'E; UC-51 bridged (0d, 16.1 nm from Laura); exact 30 m schooner dimensions."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3092,
+          50.1429
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_21308",
+        "ship_name": "SS Elorn",
+        "era": "WW1",
+        "date": "1917-03-01",
+        "attacker": "SM UC-65",
+        "grt": null,
+        "lat": 50.1429,
+        "lon": 1.3092,
+        "depth_m": 15.0,
+        "sonar_dim": "35.0 m + 15.0 m broken hull (50 m total, small mag, French 1998 survey)",
+        "archival_dim": "French steam coaster (~48 m)",
+        "posterior": 0.73,
+        "margin_ll": 2.05,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "4.26 nm from 50\u00b011'N, 1\u00b024'E (6 nm NNE Le Tr\u00e9port); UC-65 bridged; two-part 50 m hull matches shelled coaster."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795,
+          50.0466
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_19742",
+        "ship_name": "SS Emlynverne",
+        "era": "WW1",
+        "date": "1916-11-25",
+        "attacker": "SM UB-18",
+        "grt": 544,
+        "lat": 50.0466,
+        "lon": -0.5795,
+        "depth_m": 49.0,
+        "sonar_dim": "54.9 \u00d7 9.1 m (h=1.6 m, French magnetometer & E/S survey)",
+        "archival_dim": "544 GRT British steam coaster (~52\u201354 \u00d7 8.8 m, built 1894)",
+        "posterior": 0.598,
+        "margin_ll": 0.0,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Channel Re-Attribution #1 (formerly U-741 error / tentative 'Pearl'); UKHO cites WW1SL 41 nm S 0.25 E of Nab; UB-18 bridged; exact 54.9 \u00d7 9.1 m hull match."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.8795,
+          50.4592
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_20325",
+        "ship_name": "SS Madali",
+        "era": "WW2",
+        "date": "1943-09-27",
+        "attacker": "Allied MTBs 202/204/231 & MGB 4",
+        "grt": 3014,
+        "lat": 50.4592,
+        "lon": 0.8795,
+        "depth_m": 32.0,
+        "sonar_dim": "90.0 \u00d7 10.0 m (dived cargo vessel broken in 4 sections, FR 21600170)",
+        "archival_dim": "3,014 GRT German-controlled French freighter (~95 m)",
+        "posterior": 0.61,
+        "margin_ll": -1.24,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "9.08 nm from MTB night attack fix off Berck-sur-Mer (50\u00b022'N, 1\u00b004'E); French diver confirmation of 90 m cargo vessel broken into 4 sections."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9922,
+          51.4206
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_13929",
+        "ship_name": "SS Amor",
+        "era": "WW2",
+        "date": "1940-03-11",
+        "attacker": "Mine",
+        "grt": 2325,
+        "lat": 51.4206,
+        "lon": 1.9922,
+        "depth_m": 39.0,
+        "sonar_dim": "83.0\u201392.0 \u00d7 10.0\u201314.0 m (h=8.5 m, strong mag, OSAE HI 1159 MBES)",
+        "archival_dim": "2,325 GRT Dutch KNSM steamer (95.4 \u00d7 12.9 m, 1911; MaSS 'Not found')",
+        "posterior": 0.49,
+        "margin_ll": 0.0,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "6.06 nm from 51\u00b024'N, 2\u00b009'E (Westhinder); intact cargo ship with bow damage and strong magnetic anomaly; listed 'Not found' in Dutch MaSS registry."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.389,
+          50.3947
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_20308",
+        "ship_name": "SV Princess May",
+        "era": "WW1",
+        "date": "1916-10-21",
+        "attacker": "SM UB-29",
+        "grt": null,
+        "lat": 50.3947,
+        "lon": 0.389,
+        "depth_m": 41.0,
+        "sonar_dim": "22.0 \u00d7 11.0 m (h=1.9 m)",
+        "archival_dim": "British ketch (~22\u201326 m)",
+        "posterior": 0.505,
+        "margin_ll": 0.31,
+        "igrf_gain_nm": 3.43,
+        "log_bf": 0.95,
+        "notes": "+3.43 nm IGRF-14 geomagnetic gain (3.89 nm fix from 25 nm S Beachy Head bearing); UKHO cites Naval Staff Monographs Vol. 17 (50\u00b023'N, 0\u00b030'E) & Lloyd's War Losses."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7719,
+          50.2457
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_63228",
+        "ship_name": "SS Orminster",
+        "era": "WW2",
+        "date": "1944-08-25",
+        "attacker": "U-480",
+        "grt": 5712,
+        "lat": 50.2457,
+        "lon": -0.7719,
+        "depth_m": 52.0,
+        "sonar_dim": "118.0 \u00d7 30.0 m (h=4.5 m, strong mag, well broken up, HI 952)",
+        "archival_dim": "5,712 GRT British steamer (130 \u00d7 15.9 m, 1914; Convoy FTM 74)",
+        "posterior": 0.452,
+        "margin_ll": -1.91,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Torpedoed by Alberich-coated 'stealth' U-480 en route Juno Beach\u2013Isle of Wight; U-480 bridged (3d, 2.5 nm from HMS Loyalty); Wrecksite lists location Unknown."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9931,
+          49.9407
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_23685",
+        "ship_name": "SS Victor De Chavarri",
+        "era": "WW1",
+        "date": "1918-01-22",
+        "attacker": "SM U-90",
+        "grt": 2957,
+        "lat": 49.9407,
+        "lon": -1.9931,
+        "depth_m": 73.0,
+        "sonar_dim": "100.0 m (French Wreck Records, +5.3% vs prior)",
+        "archival_dim": "2,957 GRT Spanish cargo steamer (~95 m, Newcastle\u2013Bilbao coal)",
+        "posterior": 0.584,
+        "margin_ll": -0.35,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Torpedoed by U-90 (Walter Remy) 7.5 nm NW of Cherbourg; U-90 bridged (3d, 14.0 nm from SS Normandy); replaces rejected undersize UKHO_23844."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1837,
+          50.0574
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_19589",
+        "ship_name": "SS Tela",
+        "era": "WW1",
+        "date": "1917-05-02",
+        "attacker": "SM UB-18",
+        "grt": null,
+        "lat": 50.0574,
+        "lon": -1.1837,
+        "depth_m": 68.0,
+        "sonar_dim": "80.0 m (h=10.0 m, French chart 6857)",
+        "archival_dim": "British cargo ship (~80\u201395 m)",
+        "posterior": 0.475,
+        "margin_ll": -1.81,
+        "igrf_gain_nm": 3.93,
+        "log_bf": 2.18,
+        "notes": "+3.93 nm IGRF-14 geomagnetic gain (log BF +2.18, 9.27 nm fix from 16 nm NE Cape Barfleur bearing); 80 m hull standing 10 m proud."
+      }
+    }
+  ]
+}
