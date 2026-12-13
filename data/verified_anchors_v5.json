@@ -726,5 +726,33 @@
     "gsi_num": "572",
     "lat": 51.8881,
     "lon": -6.7217
+  },
+  {
+    "ship_name": "SS Falaba",
+    "norm_name": "falaba",
+    "gsi_num": "228",
+    "lat": 51.6342,
+    "lon": -6.8667
+  },
+  {
+    "ship_name": "SS Dalbeattie",
+    "norm_name": "dalbeattie",
+    "gsi_num": "552",
+    "lat": 50.7584,
+    "lon": -9.7791
+  },
+  {
+    "ship_name": "SS Trafalgar",
+    "norm_name": "trafalgar",
+    "gsi_num": "611",
+    "lat": 50.9243,
+    "lon": -10.7782
+  },
+  {
+    "ship_name": "SS Artist",
+    "norm_name": "artist",
+    "gsi_num": "221",
+    "lat": 51.8958,
+    "lon": -7.0979
   }
 ]
