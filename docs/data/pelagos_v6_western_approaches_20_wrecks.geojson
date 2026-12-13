@@ -1,0 +1,546 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos_v6_2_Operation_Western_Approaches",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.39912,
+          50.59798
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_94585",
+        "ship_name": "SS Brandon",
+        "era": "WW2",
+        "date": "1939-12-08",
+        "attacker": "U-48",
+        "grt": 6668,
+        "depth_m": 109.0,
+        "sonar_dim": "116.5 x 23.3 m (h=7.6 m)",
+        "archival_dim": "125.6 x 17.1 m",
+        "posterior": 0.812,
+        "margin_ll": 3.36,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Convoy OB-48 straggler; UKHO/INFOMAR CE17_01 multibeam confirms 116.5 m hull (-7.2% vs 125.6 m archival) broken in three parts with detached bow."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.06923,
+          51.38715
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_11473",
+        "ship_name": "MV Vancouver City",
+        "era": "WW2",
+        "date": "1939-09-14",
+        "attacker": "U-28",
+        "grt": 4955,
+        "depth_m": 83.0,
+        "sonar_dim": "135.0 x 28.5 m (h=7.3 m)",
+        "archival_dim": "126.7 x 16.8 m",
+        "posterior": 0.774,
+        "margin_ll": 5.34,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Reardon Smith Doxford motorship carrying sugar; 0.76 nm fix (+6.6% vs 126.7 m archival); UKHO wartime log H034/39 literally records 14.9.39 sinking at 51\u00b023'N, 07\u00b003'W."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.87598,
+          51.41435
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_11895",
+        "ship_name": "SV Inverlogie",
+        "era": "WW1",
+        "date": "1917-03-09",
+        "attacker": "U-70",
+        "grt": 2347,
+        "depth_m": 86.0,
+        "sonar_dim": "75.0 x 16.0 m (h=7.0 m)",
+        "archival_dim": "steel barque",
+        "posterior": 0.6,
+        "margin_ll": 2.24,
+        "igrf_gain_nm": 3.12,
+        "log_bf": 1.39,
+        "notes": "1893 steel barque sunk by U-70 (Otto W\u00fcnsche) 15 nm SW Smalls; +3.12 nm IGRF-14 geomagnetic gain (log BF +1.39) onto HMS Hecate/Herald 75 m seabed wreck."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.11027,
+          51.48753
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_11696",
+        "ship_name": "SS Charleston",
+        "era": "WW1",
+        "date": "1917-12-12",
+        "attacker": "UB-65",
+        "grt": null,
+        "depth_m": 114.0,
+        "sonar_dim": "75.0 x 10.7 m (h=4.5 m)",
+        "archival_dim": "collier (~76 m)",
+        "posterior": 0.595,
+        "margin_ll": -0.63,
+        "igrf_gain_nm": 6.3,
+        "log_bf": 2.85,
+        "notes": "+6.30 nm IGRF-14 gain (log BF +2.85), bridged to UB-65 (2 days before Irish Waters anchor SS Nor), and UKHO WW1SL log cites '25M SW FROM SMALLS, OR 512530N 060815W'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73467,
+          48.849
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_25753",
+        "ship_name": "SS Bjerk\u00f8",
+        "era": "WW1",
+        "date": "1917-07-05",
+        "attacker": "UB-18",
+        "grt": 1871,
+        "depth_m": 60.0,
+        "sonar_dim": "84.7 \u00d7 12.5 m",
+        "archival_dim": "84.3 \u00d7 12.5 m (276.6 \u00d7 40.9 ft)",
+        "posterior": 0.866,
+        "margin_ll": 4.32,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Norwegian cargo steamer (built 1912 Sir Raylton Dixon); +0.5% length / 0.0% beam match (84.7\u00d712.5 m vs 84.3\u00d712.5 m archival). Resolves garbled 1919/1977 French chart entry 'BZERLZO / BJERIZO'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.86038,
+          51.33272
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_11688",
+        "ship_name": "SS Colemere",
+        "era": "WW1",
+        "date": "1917-12-22",
+        "attacker": "U-105",
+        "grt": 2120,
+        "depth_m": 86.0,
+        "sonar_dim": "80.0 m (h=7.0 m)",
+        "archival_dim": "92.5 \u00d7 13.6 m (303.6 ft)",
+        "posterior": 0.669,
+        "margin_ll": 10.0,
+        "igrf_gain_nm": 8.02,
+        "log_bf": 3.75,
+        "notes": "WA Re-Attribution #1 (freed from wooden UKHO_11823): Lever Brothers West Africa freighter (+8.02 nm IGRF-14, log BF +3.75, +10.0 LL, bridged to U-105 2d from SS Canova); UKHO 30.3.45 log explicitly notes site 'GAVE OFF PALM OIL'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68128,
+          50.9655
+        ]
+      },
+      "properties": {
+        "batch": 2,
+        "wreck_id": "UKHO_17290",
+        "ship_name": "SV William",
+        "era": "WW1",
+        "date": "1917-09-11",
+        "attacker": "UC-51",
+        "grt": null,
+        "depth_m": 84.0,
+        "sonar_dim": "40.0 m complete (h=15.0 m)",
+        "archival_dim": "schooner (~36 m)",
+        "posterior": 0.646,
+        "margin_ll": 2.74,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "2.27 nm fix NNW Crackington Haven, bridged to UC-51; HMS Fawn (1980) confirms 40 m complete hull with small magnetic anomaly consistent with wooden/composite sailing schooner."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2348,
+          49.1323
+        ]
+      },
+      "properties": {
+        "batch": 3,
+        "wreck_id": "UKHO_21975",
+        "ship_name": "SS Echunga",
+        "era": "WW1",
+        "date": "1917-09-05",
+        "attacker": "U-52",
+        "grt": 6285,
+        "depth_m": 96.0,
+        "sonar_dim": "118.9 \u00d7 17.1 m (0.0% beam / \u22128.5% len)",
+        "archival_dim": "130.0 \u00d7 17.1 m (tanker, 1907)",
+        "posterior": 0.96,
+        "margin_ll": 8.4,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Cross-Agency Resolution & Re-Attribution: UKHO unidentified log literally cites 'SANK 40M N BY E FROM USHANT (WW1SL)', matching SS Echunga's exact loss record, exact 17.1 m beam, and SHOM coordinates (49.1324\u00b0N, 5.2348\u00b0W). Consecutive U-52 patrol kill paired with SS Peerless (4\u20135 Sept 1917)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2192,
+          49.1506
+        ]
+      },
+      "properties": {
+        "batch": 3,
+        "wreck_id": "UKHO_21495",
+        "ship_name": "SS Peerless",
+        "era": "WW1",
+        "date": "1917-09-04",
+        "attacker": "U-52",
+        "grt": 3112,
+        "depth_m": 127.0,
+        "sonar_dim": "92.99 \u00d7 25.44 m, h=7.56 m (2024 MBES)",
+        "archival_dim": "~99.0 m est. (3,112 GRT cargo steamer, 1898)",
+        "posterior": 0.422,
+        "margin_ll": 0.28,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "2024 MBES Verification (HI1837-H525-21495, A-2-Sea Solutions): Upright, partially intact hull with distinguishable wheelhouse just 2.71 nm from U-52's reported 49\u00b011'N, 7\u00b016'W loss fix (en route Lisbon to Manchester with iron ore and cork)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0731,
+          48.9953
+        ]
+      },
+      "properties": {
+        "batch": 3,
+        "wreck_id": "UKHO_25036",
+        "ship_name": "SS Manistee",
+        "era": "WW1",
+        "date": "1917-06-26",
+        "attacker": "U-62",
+        "grt": 3869,
+        "depth_m": 115.0,
+        "sonar_dim": "107.0 \u00d7 14.0 m (+0.9% len)",
+        "archival_dim": "~106.0 m est. (3,869 GRT Elders & Fyffes steamer, 1904)",
+        "posterior": 0.94,
+        "margin_ll": 6.2,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "WA Re-Attribution #2: Red-team audit rejected solver's SS Rowena (20.3 nm away) and verified UKHO's 'POSSIBLY THE MANISTEE' note against WW1 SS Manistee (1904, sunk by U-62 at 48\u00b057'N, 08\u00b008'W \u2014 3.6 nm from seabed hull; distinct from WW2 1941 HMS Manistee)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8482,
+          51.3019
+        ]
+      },
+      "properties": {
+        "batch": 3,
+        "wreck_id": "UKHO_12262",
+        "ship_name": "SV Rupee",
+        "era": "WW1",
+        "date": "1917-10-04",
+        "attacker": "U-96",
+        "grt": 39,
+        "depth_m": 57.0,
+        "sonar_dim": "20.0 m (broken in two parts, HMS Fawn HI 41/77)",
+        "archival_dim": "~19\u201320 m (39 GRT Brixham fishing smack)",
+        "posterior": 0.55,
+        "margin_ll": 0.33,
+        "igrf_gain_nm": 2.79,
+        "log_bf": 1.6,
+        "notes": "IGRF-14 + Kinematic Bridge: Shelled and sunk by U-96 10 nm N of Lundy Island (4 crew lost). 4.48 nm fix with +2.79 nm IGRF-14 magnetic improvement (log BF +1.60), kinematically bridged to U-96 (2d, 87.3 nm from SS Bedale)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.49235,
+          51.01335
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_11390",
+        "ship_name": "SV Marion Lightbody",
+        "era": "WW1",
+        "date": "1915-07-08",
+        "attacker": "U-20",
+        "grt": 2242,
+        "depth_m": 108.0,
+        "sonar_dim": "91.7 \u00d7 19.7 m, h=7.3 m (2019 MBES, +4.2% len)",
+        "archival_dim": "88.0 \u00d7 13.0 m (4-masted steel ship, 1888)",
+        "posterior": 0.854,
+        "margin_ll": 21.05,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "U-20 Kinematic Bridge (1d, 51.3 nm from SS Leo; one month after RMS Lusitania): Russian Empire 4-masted steel full-rigged ship (Valpara\u00edso to Queenstown with barley); 2019 MBES confirms 91.7 m hull (+4.2% vs 88.0 m archival)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.97689,
+          50.85408
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_16163",
+        "ship_name": "SV Pera",
+        "era": "WW1",
+        "date": "1917-03-13",
+        "attacker": "U-70",
+        "grt": 1758,
+        "depth_m": 99.0,
+        "sonar_dim": "75.0 \u00d7 28.0 m, h=2.1 m (\u22124.1% len)",
+        "archival_dim": "78.23 \u00d7 12.08 m (3-masted steel ship, 1890)",
+        "posterior": 0.543,
+        "margin_ll": 4.0,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Finnish steel full-rigged ship (Mariehamn; Rosario to Swansea with maize) scuttled by U-70 (Otto W\u00fcnsche) in St. George's Channel; HMS Roebuck survey confirms 75.0 m hull (\u22124.1% vs 78.23 m archival) just 1.57 nm from reported fix."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2,
+          49.76917
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_21795",
+        "ship_name": "SS Indian City",
+        "era": "WW1",
+        "date": "1915-03-12",
+        "attacker": "U-29",
+        "grt": 4645,
+        "depth_m": 92.0,
+        "sonar_dim": "102.1 \u00d7 11.9 m (\u22123.7% len)",
+        "archival_dim": "~106.0 m est. (4,645 GRT Doxford steamer, 1915)",
+        "posterior": 0.549,
+        "margin_ll": 0.16,
+        "igrf_gain_nm": 3.0,
+        "log_bf": 0.88,
+        "notes": "Reardon Smith steamer sunk by U-29 (Otto Weddigen) carrying cotton & spelter (Galveston to Le Havre); 1.49 nm fix, +3.00 nm IGRF-14 gain, and UKHO WW1SL log literally cites 'SUNK 12.5M SE BY S FROM BISHOP ROCK'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69917,
+          49.86667
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_23061",
+        "ship_name": "SS Auguste Conseil",
+        "era": "WW1",
+        "date": "1915-03-11",
+        "attacker": "U-29",
+        "grt": 2952,
+        "depth_m": 71.0,
+        "sonar_dim": "82.0 \u00d7 17.0 m, h=4.8 m (\u221210.9% len)",
+        "archival_dim": "~92.0 m est. (2,952 GRT French cargo steamer)",
+        "posterior": 0.475,
+        "margin_ll": 0.19,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Paired U-29 Patrol Kill (1 day before SS Indian City): French coal carrier (Cardiff to Le Havre) torpedoed 22 nm S of Start Point; 2.42 nm from reported fix."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.88444,
+          49.39694
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_22999",
+        "ship_name": "SS J. N. Madvig",
+        "era": "WW1",
+        "date": "1916-09-13",
+        "attacker": "UB-18",
+        "grt": 1762,
+        "depth_m": 86.0,
+        "sonar_dim": "89.0 m, h=8.0 m (+5.9% len)",
+        "archival_dim": "~84.0 m est. (1,762 GRT Danish steamer, 1884)",
+        "posterior": 0.516,
+        "margin_ll": -0.4,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Danish cargo steamer (Tyne to Civitavecchia with coal) sunk by UB-18 (Otto Steinbrinck); French hydrographic survey confirms 89 m hull standing 8 m proud, 4.02 nm from reported fix."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.88778,
+          49.61667
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_21742",
+        "ship_name": "FV Hirose",
+        "era": "WW1",
+        "date": "1915-06-02",
+        "attacker": "U-34",
+        "grt": 274,
+        "depth_m": 115.0,
+        "sonar_dim": "48.0 \u00d7 20.0 m, h=8.9 m (+12.1% len)",
+        "archival_dim": "~42.8 m est. (274 GRT steam trawler)",
+        "posterior": 0.584,
+        "margin_ll": -0.78,
+        "igrf_gain_nm": 8.72,
+        "log_bf": 3.53,
+        "notes": "Strong IGRF-14 Rotation (+8.72 nm, log BF +3.53): British steam trawler scuttled by U-34 32 nm W of Isles of Scilly; 1989 Syledis/Hyperfix survey confirms 48 m hull standing 8.9 m proud."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.45139,
+          49.73333
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_22251",
+        "ship_name": "SS The President",
+        "era": "WW1",
+        "date": "1915-04-10",
+        "attacker": "U-24",
+        "grt": 647,
+        "depth_m": 86.0,
+        "sonar_dim": "56.9 \u00d7 15.5 m, h=8.4 m (0.0% len)",
+        "archival_dim": "~56.9 m est. (647 GRT British coaster)",
+        "posterior": 0.442,
+        "margin_ll": 0.65,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "British coaster carrying coal tar pitch (Clyde to Saint-Malo) scuttled by U-24 14 nm S by W of The Lizard; 0.0% length error and UKHO DODS log literally cites 'SANK ABOUT 17 MILES SW OF THE LIZARD'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.49522,
+          50.3451
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_79855",
+        "ship_name": "FV Rion",
+        "era": "WW1",
+        "date": "1917-12-01",
+        "attacker": "UB-35",
+        "grt": 39,
+        "depth_m": 41.0,
+        "sonar_dim": "26.0\u201327.8 \u00d7 5.0\u20136.4 m, intact upright (2013 MBES)",
+        "archival_dim": "~20\u201324 m (39 GRT British fishing smack)",
+        "posterior": 0.427,
+        "margin_ll": 2.53,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "UB-35 Kinematic Bridge (2d, 16.3 nm from SS Wreathier): Captured and scuttled by explosives 8 nm NE of Start Point; 2013 MBES confirms intact, upright fishing vessel 1.75 nm from fix."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.92917,
+          49.6332
+        ]
+      },
+      "properties": {
+        "batch": 4,
+        "wreck_id": "UKHO_22958",
+        "ship_name": "HMD Carberry King",
+        "era": "WW1",
+        "date": "1917-05-03",
+        "attacker": "UC-75",
+        "grt": null,
+        "depth_m": 86.0,
+        "sonar_dim": "26.0 m, h=1.1 m (\u22123.7% len, HMS Bulldog)",
+        "archival_dim": "~27.0 m est. (WW1 steam drifter)",
+        "posterior": 0.633,
+        "margin_ll": -1.19,
+        "igrf_gain_nm": 2.99,
+        "log_bf": 2.26,
+        "notes": "IGRF-14 Magnetic Rotation (+2.99 nm, log BF +2.26): Drifter scuttled by UC-75 14 nm S of The Lizard; HMS Bulldog (HI 497) confirms 26.0 m broken hull (\u22123.7% vs drifter prior)."
+      }
+    }
+  ]
+}
