@@ -448,7 +448,7 @@
     "lon": -6.2428
   },
   {
-    "ship_name": "SV Eug\u00e8ne Pergeline WW1 1917-03-15",
+    "ship_name": "SV Eugène Pergeline WW1 1917-03-15",
     "norm_name": "eugnepergelineww119170315",
     "gsi_num": "546",
     "lat": 51.0864,
@@ -1258,5 +1258,35 @@
     "attacker": "U-60",
     "grade": "A-",
     "batch": 35
+  },
+  {
+    "gsi_id": "GSI_555",
+    "gsi_num": "555",
+    "ship_name": "SV Teie",
+    "norm_name": "teie",
+    "era": "WW1",
+    "date": "1917-05-28",
+    "lat": 50.4444,
+    "lon": -9.8775,
+    "depth_m": 129.2,
+    "len_m": 57.6,
+    "attacker": "UC-45",
+    "grade": "B+",
+    "batch": 36
+  },
+  {
+    "gsi_id": "GSI_97",
+    "gsi_num": "97",
+    "ship_name": "SS Pindos",
+    "norm_name": "pindos",
+    "era": "WW2",
+    "date": "1940-08-04",
+    "lat": 55.4594,
+    "lon": -8.8855,
+    "depth_m": 92.7,
+    "len_m": 70.0,
+    "attacker": "U-58",
+    "grade": "A-",
+    "batch": 36
   }
 ]
