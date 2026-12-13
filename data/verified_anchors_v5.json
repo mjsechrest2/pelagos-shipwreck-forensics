@@ -754,5 +754,33 @@
     "gsi_num": "221",
     "lat": 51.8958,
     "lon": -7.0979
+  },
+  {
+    "ship_name": "ST Sulby",
+    "norm_name": "sulby",
+    "gsi_num": "13",
+    "lat": 55.8957,
+    "lon": -8.5821
+  },
+  {
+    "ship_name": "ST Sea Sweeper",
+    "norm_name": "sea sweeper",
+    "gsi_num": "72",
+    "lat": 55.5781,
+    "lon": -8.4008
+  },
+  {
+    "ship_name": "SS Ladoga",
+    "norm_name": "ladoga",
+    "gsi_num": "197",
+    "lat": 52.6048,
+    "lon": -5.5701
+  },
+  {
+    "ship_name": "SS Boltonhall",
+    "norm_name": "boltonhall",
+    "gsi_num": "191",
+    "lat": 52.4845,
+    "lon": -5.749
   }
 ]
