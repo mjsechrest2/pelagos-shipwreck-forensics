@@ -942,5 +942,57 @@
     "attacker": "U-105",
     "grade": "A",
     "batch": 30
+  },
+  {
+    "gsi_id": "GSI_675",
+    "ship_name": "SS Chic",
+    "era": "WW1",
+    "date": "1916-04-13",
+    "lat": 50.920722149,
+    "lon": -9.872538896,
+    "depth_m": 120.0,
+    "len_m": 96.0,
+    "attacker": "U-22",
+    "grade": "A",
+    "batch": 31
+  },
+  {
+    "gsi_id": "GSI_598",
+    "ship_name": "SS Gertie",
+    "era": "WW2",
+    "date": "1941-12-08",
+    "lat": 52.29527055,
+    "lon": -6.307449886,
+    "depth_m": 13.6,
+    "len_m": 44.0,
+    "attacker": "Mine",
+    "grade": "A",
+    "batch": 31
+  },
+  {
+    "gsi_id": "GSI_181",
+    "ship_name": "ST Delphine",
+    "era": "WW2",
+    "date": "1939-11-20",
+    "lat": 55.60265,
+    "lon": -7.93569,
+    "depth_m": 79.6,
+    "len_m": 36.0,
+    "attacker": "U-33",
+    "grade": "A",
+    "batch": 31
+  },
+  {
+    "gsi_id": "GSI_614",
+    "ship_name": "SV Lindfield",
+    "era": "WW1",
+    "date": "1916-03-17",
+    "lat": 50.790940018,
+    "lon": -10.839676716,
+    "depth_m": 167.8,
+    "len_m": 62.0,
+    "attacker": "U-70",
+    "grade": "B+",
+    "batch": 31
   }
 ]
