@@ -670,5 +670,33 @@
     "gsi_num": "570",
     "lat": 51.892,
     "lon": -6.5202
+  },
+  {
+    "ship_name": "SS Meadowfield",
+    "norm_name": "meadowfield",
+    "gsi_num": "417",
+    "lat": 51.5257,
+    "lon": -6.8914
+  },
+  {
+    "ship_name": "SS Ellesmere",
+    "norm_name": "ellesmere",
+    "gsi_num": "480",
+    "lat": 51.3395,
+    "lon": -6.6712
+  },
+  {
+    "ship_name": "SS Gold Coast",
+    "norm_name": "gold coast",
+    "gsi_num": "379",
+    "lat": 51.7229,
+    "lon": -7.535
+  },
+  {
+    "ship_name": "SS Ardglass",
+    "norm_name": "ardglass",
+    "gsi_num": "205",
+    "lat": 52.3459,
+    "lon": -5.7824
   }
 ]
