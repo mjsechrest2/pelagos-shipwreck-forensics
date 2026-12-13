@@ -890,5 +890,57 @@
     "attacker": "U-57",
     "grade": "A-",
     "batch": 29
+  },
+  {
+    "gsi_id": "GSI_536",
+    "ship_name": "SS Nestlea",
+    "era": "WW2",
+    "date": "1940-11-18",
+    "lat": 50.512400256,
+    "lon": -9.700183578,
+    "depth_m": 110.2,
+    "len_m": 93.0,
+    "attacker": "Fw 200 I./KG 40",
+    "grade": "A",
+    "batch": 30
+  },
+  {
+    "gsi_id": "GSI_431",
+    "ship_name": "SS Bonny",
+    "era": "WW1",
+    "date": "1915-08-17",
+    "lat": 51.923978722,
+    "lon": -6.259860949,
+    "depth_m": 72.5,
+    "len_m": 102.5,
+    "attacker": "U-38",
+    "grade": "A",
+    "batch": 30
+  },
+  {
+    "gsi_id": "GSI_230",
+    "ship_name": "SS Polyxena",
+    "era": "WW1",
+    "date": "1917-06-12",
+    "lat": 51.47751,
+    "lon": -11.00126,
+    "depth_m": 178.1,
+    "len_m": 121.0,
+    "attacker": "U-95",
+    "grade": "A-",
+    "batch": 30
+  },
+  {
+    "gsi_id": "GSI_463",
+    "ship_name": "SV Christiana Davis",
+    "era": "WW1",
+    "date": "1918-04-29",
+    "lat": 52.091572561,
+    "lon": -6.224542161,
+    "depth_m": 64.4,
+    "len_m": 32.0,
+    "attacker": "U-105",
+    "grade": "A",
+    "batch": 30
   }
 ]
