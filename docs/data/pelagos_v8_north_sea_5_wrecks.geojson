@@ -1,0 +1,151 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos v8.0 Operation North Sea & East Coast UK \u2014 Batch 1 (5 Verified UKHO Wrecks)",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4864,
+          58.0174
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_100402",
+        "ship_name": "FV Persimon",
+        "era": "WW1",
+        "date": "1915-06-05",
+        "attacker": "SM U-19",
+        "grt": 255,
+        "lat": 58.0174,
+        "lon": -0.4864,
+        "depth_m": 116.0,
+        "sonar_dim": "40.0 \u00d7 9.0 m (h=6.0 m, 2022 MV Fugro Venturer H102 MBES)",
+        "archival_dim": "255 GRT Grimsby trawler GY126 (38.6 \u00d7 6.7 m, Cochrane 1911)",
+        "posterior": 0.797,
+        "margin_ll": 0.71,
+        "igrf_gain_nm": 9.69,
+        "log_bf": 3.81,
+        "notes": "+9.69 nm IGRF-14 geomagnetic gain (3.12 nm fix from 50 nm ENE Peterhead bearing); +3.6% length agreement; paired consecutive-day U-19 kill with FV Explorer."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1664,
+          58.3482
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_1673",
+        "ship_name": "FV Explorer",
+        "era": "WW1",
+        "date": "1915-06-04",
+        "attacker": "SM U-19",
+        "grt": 156,
+        "lat": 58.3482,
+        "lon": -0.1664,
+        "depth_m": 137.0,
+        "sonar_dim": "36.5 m / 120 ft (h=12 m, EG&G Texaco HiFix survey)",
+        "archival_dim": "156 GRT British trawler (~35.8 m)",
+        "posterior": 0.93,
+        "margin_ll": 0.27,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Shelled by U-19 73 nm NEbN of Buchan Ness; +2.0% length match; paired same-patrol U-19 kill one day before FV Persimon."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9557,
+          57.3899
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_2524",
+        "ship_name": "SS Scotia",
+        "era": "WW2",
+        "date": "1939-12-08",
+        "attacker": "U-23",
+        "grt": 2400,
+        "lat": 57.3899,
+        "lon": 1.9557,
+        "depth_m": 90.0,
+        "sonar_dim": "85.0 \u00d7 15.0 m (h=8.0 m, BP Exploration Pulse/8 survey)",
+        "archival_dim": "2,400 GRT Danish cargo steamer (~86.4 m, in ballast)",
+        "posterior": 0.858,
+        "margin_ll": -0.03,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Torpedoed by Kptlt. Otto Kretschmer (U-23) in the North Sea (57\u00b031'N, 2\u00b017'E); \u22121.6% length agreement on 85 m hull."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.8046,
+          57.7807
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_2433",
+        "ship_name": "SS Mercia",
+        "era": "WW1",
+        "date": "1918-02-21",
+        "attacker": "SM UB-86",
+        "grt": null,
+        "lat": 57.7807,
+        "lon": 0.8046,
+        "depth_m": 130.0,
+        "sonar_dim": "67.0 \u00d7 13.0 m (h=4.5 m, metal wreck, Gardline 2004 / BP Aberdeen)",
+        "archival_dim": "WW1 cargo steamer (~67\u201385 m)",
+        "posterior": 0.92,
+        "margin_ll": 2.57,
+        "igrf_gain_nm": 11.24,
+        "log_bf": 6.91,
+        "notes": "+11.24 nm IGRF-14 geomagnetic gain (log BF +6.91, 6.83 nm fix from 85 nm E Peterhead bearing); confirmed metal wreck."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0611,
+          55.2642
+        ]
+      },
+      "properties": {
+        "batch": 1,
+        "wreck_id": "UKHO_108841",
+        "ship_name": "SS Ministre de Smet de Naeyer",
+        "era": "WW1",
+        "date": "1918-04-06",
+        "attacker": "Mine",
+        "grt": null,
+        "lat": 55.2642,
+        "lon": 2.0611,
+        "depth_m": 31.0,
+        "sonar_dim": "70.6 \u00d7 17.1 m (h=5.2 m, Aug 2026 MBES discovery)",
+        "archival_dim": "Belgian cargo steamer (~70\u201385 m)",
+        "posterior": 0.927,
+        "margin_ll": -0.08,
+        "igrf_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "notes": "Mined 45 nm north of Dogger Bank Lightship with 12 lost; matches newly charted Aug 2026 MBES wreck (70.6 \u00d7 17.1 m)."
+      }
+    }
+  ]
+}
