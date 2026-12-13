@@ -649,5 +649,26 @@
     "gsi_num": "534",
     "lat": 50.7288,
     "lon": -8.3464
+  },
+  {
+    "ship_name": "SS Cresswell",
+    "norm_name": "cresswell",
+    "gsi_num": "519",
+    "lat": 53.3773,
+    "lon": -5.4239
+  },
+  {
+    "ship_name": "SS Pearlmoor",
+    "norm_name": "pearlmoor",
+    "gsi_num": "166",
+    "lat": 55.3556,
+    "lon": -9.4849
+  },
+  {
+    "ship_name": "SV Violet",
+    "norm_name": "violet",
+    "gsi_num": "570",
+    "lat": 51.892,
+    "lon": -6.5202
   }
 ]
