@@ -990,31 +990,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.227,
-          55.806
-        ]
-      },
-      "properties": {
-        "layer": "Cataloged Wreck",
-        "gsi_id": "GSI_2",
-        "vessel": "SS African Prince WW1 1917-07-21",
-        "era": "WW1",
-        "depth_m": 137.248,
-        "len_m": 123.0,
-        "attacker": "U-66",
-        "posterior": 0.422,
-        "grade": "C",
-        "mag_gain_nm": 11.17,
-        "log_bf": 7.25,
-        "proof_summary": "+11.17 nm log BF +7.25",
-        "infomar_image_url": "https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_GSI2_3D_2_5m_600.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.364,
           55.803
         ]
