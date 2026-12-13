@@ -1098,5 +1098,57 @@
     "attacker": "UB-38",
     "grade": "A-",
     "batch": 33
+  },
+  {
+    "gsi_id": "GSI_554",
+    "ship_name": "SS Pontiac",
+    "era": "WW1",
+    "date": "1917-04-21",
+    "lat": 50.47858,
+    "lon": -9.87663,
+    "depth_m": 127.6,
+    "len_m": 59.5,
+    "attacker": "U-53",
+    "grade": "A+",
+    "batch": 34
+  },
+  {
+    "gsi_id": "GSI_383",
+    "ship_name": "SS Petsamo",
+    "era": "WW2",
+    "date": "1940-07-10",
+    "lat": 51.26026,
+    "lon": -9.26034,
+    "depth_m": 99.5,
+    "len_m": 82.6,
+    "attacker": "U-34",
+    "grade": "A",
+    "batch": 34
+  },
+  {
+    "gsi_id": "GSI_291",
+    "ship_name": "SS Halberdier",
+    "era": "WW1",
+    "date": "1918-01-06",
+    "lat": 52.76395,
+    "lon": -5.81053,
+    "depth_m": 69.5,
+    "len_m": 50.8,
+    "attacker": "U-61",
+    "grade": "A",
+    "batch": 34
+  },
+  {
+    "gsi_id": "GSI_192",
+    "ship_name": "SS Spenser",
+    "era": "WW1",
+    "date": "1918-01-06",
+    "lat": 52.52553,
+    "lon": -5.7433,
+    "depth_m": 69.4,
+    "len_m": 82.0,
+    "attacker": "U-61",
+    "grade": "B+",
+    "batch": 34
   }
 ]
