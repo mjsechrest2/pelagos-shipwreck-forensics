@@ -3,9 +3,11 @@
 <head><meta charset="utf-8"><title>Pelagos v8.0 — Operation North Sea &amp; East Coast UK (UKHO)</title>
 <style>
   @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v8.0 · Operation North Sea & East Coast UK (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; font-size: 8.5pt; line-height: 1.35; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
   .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
   .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.5pt; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 14px; }
   .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
   .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
   .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
@@ -16,20 +18,29 @@
   .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.2pt; white-space: nowrap; }
   .sub { color: #5b6b7c; font-size: 7pt; } .notes { font-size: 7.3pt; color: #243447; }
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.8pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
 </style></head>
 <body>
+  <div class="nav-bar">
+    <a href="index.html">← Pelagos Portal</a>
+    <a href="western_approaches.html">Western Approaches (35)</a>
+    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
+    <a href="data/Pelagos_v8_Operation_North_Sea_Dossier.pdf">Download PDF</a>
+    <a href="data/pelagos_v8_north_sea_18_wrecks.geojson">GeoJSON</a>
+    <a href="data/pelagos_v8_north_sea_18_wrecks.csv">CSV</a>
+  </div>
   <div class="hero">
-    <div class="meta">Pelagos v8.0 · Theater 4 Launch · Operation North Sea &amp; East Coast UK (UKHO) · Research by Michael Sechrest</div>
-    <h1>Operation North Sea &amp; East Coast UK (UKHO) — Attribution Dossier (Batch 1)</h1>
-    <div class="subtitle">UKHO ADMIRALTY Global Wrecks &amp; Obstructions (51.5°–58.5°N, 2.0°W–3.0°E) · 3,860 Live Wrecks · 1,622 Historical Losses · 342 Patrol Anchors</div>
+    <div class="meta">Pelagos v8.0 · Theater 4 Complete · Operation North Sea &amp; East Coast UK (UKHO) · Research by Michael Sechrest</div>
+    <h1>Operation North Sea &amp; East Coast UK (UKHO) — Exhausted Attribution Dossier</h1>
+    <div class="subtitle">UKHO ADMIRALTY Global Wrecks &amp; Obstructions (51.5°–58.5°N, 2.0°W–3.0°E) · 1,415 Prime Offshore Unidentified Targets Screened · 0 Viable P ≥ 0.50 Targets Remaining</div>
   </div>
   <div class="kpis">
-    <div class="kpi gold"><div class="val">5</div><div class="lbl">Verified UKHO Wrecks (4 WW1 · 1 WW2)</div></div>
-    <div class="kpi"><div class="val">10</div><div class="lbl">Red-Team Rejections (NS-R1 – NS-R10)</div></div>
-    <div class="kpi gold"><div class="val">206</div><div class="lbl">Combined Multi-Theater Wrecks (155 IW + 35 WA + 11 EC + 5 NS)</div></div>
-    <div class="kpi"><div class="val">1,415</div><div class="lbl">Prime Offshore Unidentified UKHO Targets Screened</div></div>
+    <div class="kpi gold"><div class="val">18</div><div class="lbl">Verified UKHO Wrecks (13 WW1 · 5 WW2)</div></div>
+    <div class="kpi"><div class="val">125</div><div class="lbl">Red-Team Rejections (NS-R1 – NS-R125)</div></div>
+    <div class="kpi gold"><div class="val">219</div><div class="lbl">Combined Multi-Theater Wrecks (155 IW + 35 WA + 11 EC + 18 NS)</div></div>
+    <div class="kpi"><div class="val">0</div><div class="lbl">Remaining P ≥ 0.50 Candidates (100% Exhausted)</div></div>
   </div>
-  <h2>1. Verified North Sea &amp; East Coast UK Attributions — Batch 1 (5 Strictly Unique Wrecks)</h2>
+  <h2>1. Verified North Sea &amp; East Coast UK Attributions (18 Strictly Unique Wrecks)</h2>
   <table><thead><tr><th style="width:2.5%;">#</th><th style="width:3.5%;">Batch</th><th style="width:8%;">UKHO ID</th><th style="width:17%;">Vessel &amp; Loss Details</th><th style="width:10%;">Position &amp; Depth</th><th style="width:19%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:31%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
   <tbody><tr>
       <td class="num">1</td><td class="num">B1</td><td class="mono">UKHO_100402</td>
@@ -66,48 +77,724 @@
       <td>70.6 × 17.1 m (h=5.2 m, Aug 2026 MBES discovery)<br><span class="sub">Archival: Belgian cargo steamer (~70–85 m)</span></td>
       <td class="num"><strong>0.927</strong><br><span class="sub">LL -0.08</span><br><span class="sub">IGRF —</span></td>
       <td class="notes">Mined 45 nm north of Dogger Bank Lightship with 12 lost; matches newly charted Aug 2026 MBES wreck (70.6 × 17.1 m).</td>
+    </tr><tr>
+      <td class="num">6</td><td class="num">B2</td><td class="mono">UKHO_99852</td>
+      <td><strong>SS Tobol</strong><br><span class="sub">WW1 · 1917-09-11 · SM U-52 · GRT 3,700</span></td>
+      <td class="mono">58.2122°N<br>0.8030°W<br><span class="sub">104.0 m</span></td>
+      <td>100.0 × 22.5 m (h=10.5 m, 2022 Fugro Galaxy MBES)<br><span class="sub">Archival: 3,700 GRT turret-deck steamer (ex-SS Cheltenham, archival 100.0 m / 328 ft)</span></td>
+      <td class="num"><strong>0.704</strong><br><span class="sub">LL +3.03</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Confirmed by Sept 2024 MarramWind offshore windfarm identification (still unnamed in UKHO); exact 100.0 m length match, 6.83 nm.</td>
+    </tr><tr>
+      <td class="num">7</td><td class="num">B2</td><td class="mono">UKHO_2506</td>
+      <td><strong>SS Primula</strong><br><span class="sub">WW2 · 1939-12-04 · U-31 · GRT 1,024</span></td>
+      <td class="mono">57.0560°N<br>1.6957°E<br><span class="sub">95.0 m</span></td>
+      <td>65.0 × 13.0 m (UKHO MBES)<br><span class="sub">Archival: 1,024 GRT Norwegian cargo steamer (est. 65.7 m)</span></td>
+      <td class="num"><strong>0.773</strong><br><span class="sub">LL +3.89</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1939-12-04 by U-31; -1.1% length error at 2.65 nm.</td>
+    </tr><tr>
+      <td class="num">8</td><td class="num">B2</td><td class="mono">UKHO_2495</td>
+      <td><strong>SS Gimle</strong><br><span class="sub">WW2 · 1939-12-04 · U-31 · GRT 1,271</span></td>
+      <td class="mono">57.3699°N<br>1.9532°E<br><span class="sub">90.0 m</span></td>
+      <td>65.0 × 10.0 m (UKHO sonar)<br><span class="sub">Archival: 1,271 GRT Norwegian cargo steamer (72.60 × 11.10 m, ubootarchiv.de)</span></td>
+      <td class="num"><strong>0.753</strong><br><span class="sub">LL +0.00</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1939-12-04 by U-31 same day as SS Primula; -10.5% length agreement at 8.20 nm.</td>
+    </tr><tr>
+      <td class="num">9</td><td class="num">B2</td><td class="mono">UKHO_15716</td>
+      <td><strong>SS Grutto</strong><br><span class="sub">WW2 · 1940-03-05 · U-17 · GRT 920</span></td>
+      <td class="mono">51.7801°N<br>2.5391°E<br><span class="sub">33.0 m</span></td>
+      <td>Two sections 65 m + 30 m / 62.0 × 8.0 m (UKHO)<br><span class="sub">Archival: 920 GRT Dutch cargo steamer (73.44–74.60 × 10.86–11.00 m, marhisdata.nl / ubootarchiv.de)</span></td>
+      <td class="num"><strong>0.615</strong><br><span class="sub">LL +0.00</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1940-03-05 by U-17; U-17 KTB states she broke in two pieces, matching UKHO two-section wreck at 10.81 nm.</td>
+    </tr><tr>
+      <td class="num">10</td><td class="num">B2</td><td class="mono">UKHO_9627</td>
+      <td><strong>Boy Ernie</strong><br><span class="sub">WW1 · 1915-09-10 · SM UB-2 · GRT 47</span></td>
+      <td class="mono">53.1583°N<br>2.7807°E<br><span class="sub">30.0 m</span></td>
+      <td>20.2 × 4.9 m (UKHO MBES, 60 nT low-ferrous anomaly)<br><span class="sub">Archival: 47 GRT wooden fishing smack LT.282 (est. 22.0 m)</span></td>
+      <td class="num"><strong>0.597</strong><br><span class="sub">LL +3.86</span><br><span class="sub">IGRF +12.16 nm</span></td>
+      <td class="notes">+12.16 nm IGRF-14 geomagnetic gain (+5.28 log BF, 2.71 nm fix); 60 nT low-ferrous signature confirms wooden hull; -8.2% length agreement.</td>
+    </tr><tr>
+      <td class="num">11</td><td class="num">B2</td><td class="mono">UKHO_2479</td>
+      <td><strong>HMT Nellie Nutten</strong><br><span class="sub">WW1 · 1916-07-11 · SM U-24 · GRT 174</span></td>
+      <td class="mono">57.1143°N<br>0.9270°E<br><span class="sub">96.0 m</span></td>
+      <td>35.0 × 7.0 m (UKHO sonar)<br><span class="sub">Archival: 174/184 GRT naval trawler (33.0 × 6.6 m, lostinwatersdeep.co.uk)</span></td>
+      <td class="num"><strong>0.509</strong><br><span class="sub">LL +1.70</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1916-07-11 by SM U-24; +6.1% length match at 1.56 nm; Lost in Waters Deep explicitly flags UKHO Wreck Card 2479 for the Nellie Nutten / Era engagement.</td>
+    </tr><tr>
+      <td class="num">12</td><td class="num">B2</td><td class="mono">UKHO_103601</td>
+      <td><strong>Queenborough</strong><br><span class="sub">WW1 · 1917-03-23 · SM U-86 · GRT 165</span></td>
+      <td class="mono">57.3775°N<br>1.6537°E<br><span class="sub">94.0 m</span></td>
+      <td>35.0 × 7.5 m (2024 UKHO MBES)<br><span class="sub">Archival: 165 GRT British steam trawler GY-658 (est. 36.0 m)</span></td>
+      <td class="num"><strong>0.761</strong><br><span class="sub">LL +0.00</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1917-03-23 by SM U-86; -2.8% length match at 6.63 nm.</td>
+    </tr><tr>
+      <td class="num">13</td><td class="num">B2</td><td class="mono">UKHO_3221</td>
+      <td><strong>SS Cyrus</strong><br><span class="sub">WW1 · 1915-06-02 · SM U-14 · GRT 1,669</span></td>
+      <td class="mono">56.8190°N<br>1.8293°E<br><span class="sub">90.0 m</span></td>
+      <td>80.0 m (UKHO sonar)<br><span class="sub">Archival: 1,669 GRT Danish cargo steamer (est. 76.9 m)</span></td>
+      <td class="num"><strong>0.755</strong><br><span class="sub">LL +2.93</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1915-06-02 by SM U-14; +4.0% length agreement at 7.00 nm.</td>
+    </tr><tr>
+      <td class="num">14</td><td class="num">B2</td><td class="mono">UKHO_6533</td>
+      <td><strong>SS Adine</strong><br><span class="sub">WW1 · 1918-03-13 · SM UB-34 · GRT 2,218</span></td>
+      <td class="mono">54.8263°N<br>0.9434°E<br><span class="sub">58.0 m</span></td>
+      <td>Two parts 60 × 7 m + 25 × 5 m = 85.0 m (UKHO)<br><span class="sub">Archival: 2,218 GRT Norwegian cargo steamer (290.5 ft = 88.5 m, skipshistorie.net)</span></td>
+      <td class="num"><strong>0.576</strong><br><span class="sub">LL +2.64</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1918-03-13 by SM UB-34 at 54°42&#x27;N, 00°58&#x27;E; -4.0% total length across two broken hull sections at 7.63 nm.</td>
+    </tr><tr>
+      <td class="num">15</td><td class="num">B2</td><td class="mono">UKHO_2481</td>
+      <td><strong>Navenby</strong><br><span class="sub">WW1 · 1917-03-13 · SM UC-44 · GRT 167</span></td>
+      <td class="mono">57.9452°N<br>0.6075°E<br><span class="sub">140.0 m</span></td>
+      <td>22–28 × 5–8 m (protrudes 1.5–2 m in &#x27;Witches Hole&#x27; gas pockmark, h=5 m)<br><span class="sub">Archival: 167 GRT Grimsby steam trawler GY-961 (101.4 × 20.6 ft = 30.9 × 6.3 m, deepseatrawlers.co.uk)</span></td>
+      <td class="num"><strong>0.654</strong><br><span class="sub">LL +3.06</span><br><span class="sub">IGRF +17.74 nm</span></td>
+      <td class="notes">+17.74 nm IGRF-14 geomagnetic gain (+12.20 log BF, 5.05 nm fix from 85 nmi E of Rattray Head); explains the famous unidentified Witches Hole pockmark trawler as UC-44&#x27;s 1917-03-13 scuttling of Navenby.</td>
+    </tr><tr>
+      <td class="num">16</td><td class="num">B3</td><td class="mono">UKHO_72847</td>
+      <td><strong>SS Minerva</strong><br><span class="sub">WW1 · 1915-05-22 · SM U-23 · GRT 3,735</span></td>
+      <td class="mono">55.8753°N<br>0.6211°W<br><span class="sub">69.0 m</span></td>
+      <td>116.0 × 23.0 m (h=7.5 m, 2008 Gardline HI 1153 MBES, STRONG MAGNETIC ANOMALY)<br><span class="sub">Archival: 3,735 GRT Norwegian 3-island cargo steamer (364.4 × 50.8 ft = 111.1 × 15.5 m, Priestman 1905)</span></td>
+      <td class="num"><strong>0.764</strong><br><span class="sub">LL +2.62</span><br><span class="sub">IGRF +2.85 nm</span></td>
+      <td class="notes">+4.4% length match; UKHO survey explicitly notes &#x27;APPARENTLY A 3-ISLAND TYPE&#x27; with strong magnetic anomaly at 2.96 nm (+2.85 nm IGRF-14 gain, +1.39 log BF).</td>
+    </tr><tr>
+      <td class="num">17</td><td class="num">B3</td><td class="mono">UKHO_1387</td>
+      <td><strong>SS Lucy Anderson</strong><br><span class="sub">WW1 · 1917-03-12 · SM UC-44 · GRT 1,052</span></td>
+      <td class="mono">58.4290°N<br>1.3901°W<br><span class="sub">114.0 m</span></td>
+      <td>60.0 × 10.6 m (h=10.0 m, Decca Survey 1979)<br><span class="sub">Archival: 1,052 GRT British cargo steamer (220.3 × 35.0 ft = 67.15 × 10.67 m, Wood Skinner 1904)</span></td>
+      <td class="num"><strong>0.652</strong><br><span class="sub">LL +0.75</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Exact 10.6 m vs 10.67 m beam match (-10.6% length) at 3.11 nm; UKHO card itself carries the 13.3.17 UC-44 sinking note (55 nmi ESE of Noss Head) while still unnamed.</td>
+    </tr><tr>
+      <td class="num">18</td><td class="num">B4</td><td class="mono">UKHO_1382</td>
+      <td><strong>SS Fredville</strong><br><span class="sub">WW2 · 1940-01-11 · U-23 · GRT 1,150</span></td>
+      <td class="mono">58.4080°N<br>1.1388°W<br><span class="sub">120.0 m</span></td>
+      <td>61.0 × 10.4 m (200 × 34 ft, 4 hatches, upright, h=9.1 m, Decca 1959/1960)<br><span class="sub">Archival: 1,150 GRT Norwegian cargo steamer (ex-Agneta, Wilton 1917, est. 68.2 m; broke in two)</span></td>
+      <td class="num"><strong>0.694</strong><br><span class="sub">LL +2.44</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">Sunk 1940-01-11 by U-23 (Kretschmer) at 58°25&#x27;N, 01°10&#x27;W (1.02 nm fix, +2.44 LL margin); UKHO card itself records 12.6.40 sinking position while remaining unnamed (WK 111MTRS).</td>
     </tr></tbody></table>
-  <h2>2. Transparent Red-Team Falsification Ledger — Batch 1 (10 Rejections)</h2>
-  <table><thead><tr><th style="width:7%;">Ref ID</th><th style="width:4.5%;">Batch</th><th style="width:9%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:14.5%;">Falsification Mode</th><th style="width:49%;">Evidence &amp; Rationale</th></tr></thead>
+  <h2>2. Red-Team Falsification Log (125 Rejected Candidates · NS-R1 – NS-R125)</h2>
+  <table><thead><tr><th style="width:6%;">ID</th><th style="width:4%;">Batch</th><th style="width:9%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:17%;">Falsification Method</th><th style="width:48%;">Reason &amp; Primary Evidence</th></tr></thead>
   <tbody><tr>
       <td class="mono">NS-R1</td><td class="num">B1</td><td class="mono">UKHO_1852</td>
-      <td><strong>SS Raftsund</strong></td><td><span class="tag">Scale Discrepancy</span></td>
+      <td><strong>SS Raftsund</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
       <td class="notes">39 m hull (&#x27;old iron trawler&#x27;) is −40% too short for the 987 GRT Norwegian steamer SS Raftsund (~65 m).</td>
     </tr><tr>
       <td class="mono">NS-R2</td><td class="num">B1</td><td class="mono">UKHO_97582</td>
-      <td><strong>FV Greynight</strong></td><td><span class="tag">Scale Discrepancy</span></td>
+      <td><strong>FV Greynight</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
       <td class="notes">63.7 × 9.4 m 2021 MBES wreck is ~2.5× too long for a WW2 fishing vessel.</td>
     </tr><tr>
       <td class="mono">NS-R3</td><td class="num">B1</td><td class="mono">UKHO_9426</td>
-      <td><strong>SS Stylianos Chandris</strong></td><td><span class="tag">Hydrographic / Magnetometer</span></td>
+      <td><strong>SS Stylianos Chandris</strong></td>
+      <td><span class="tag">Hydrographic / Magnetometer</span></td>
       <td class="notes">1995 Gardline survey concluded &#x27;AREA OF BOULDERS&#x27; with NO magnetic signature, refuting a 6,059 GRT steel freighter.</td>
     </tr><tr>
       <td class="mono">NS-R4</td><td class="num">B1</td><td class="mono">UKHO_8600</td>
-      <td><strong>SS Dido</strong></td><td><span class="tag">Chronological / Scale</span></td>
+      <td><strong>SS Dido</strong></td>
+      <td><span class="tag">Chronological / Scale</span></td>
       <td class="notes">UKHO logs an &#x27;OLD STEAMBOAT&#x27; ~100 years old in 1957 (~1860s) at 36.5 m (−62% too short).</td>
     </tr><tr>
       <td class="mono">NS-R5</td><td class="num">B1</td><td class="mono">UKHO_11260</td>
-      <td><strong>FV Marianne</strong></td><td><span class="tag">Scale Discrepancy</span></td>
+      <td><strong>FV Marianne</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
       <td class="notes">40 × 8 m hull is +80% too long for a WW1 fishing lugger.</td>
     </tr><tr>
       <td class="mono">NS-R6</td><td class="num">B1</td><td class="mono">UKHO_80230</td>
-      <td><strong>SS Vinga</strong></td><td><span class="tag">Scale / Margin</span></td>
+      <td><strong>SS Vinga</strong></td>
+      <td><span class="tag">Scale / Margin</span></td>
       <td class="notes">55 × 15 m hull is −32.3% too short for the 1,974 GRT cargo ship SS Vinga (~81 m, −0.88 LL).</td>
     </tr><tr>
       <td class="mono">NS-R7</td><td class="num">B1</td><td class="mono">UKHO_9598</td>
-      <td><strong>SS British Councillor</strong></td><td><span class="tag">Geographic Refutation</span></td>
+      <td><strong>SS British Councillor</strong></td>
+      <td><span class="tag">Geographic Refutation</span></td>
       <td class="notes">Archival minefield was at 53°44&#x27;42&quot;N, 00°24&#x27;05&quot;E off Humber, not 2°25&#x27;E (Wikipedia longitude typo).</td>
     </tr><tr>
       <td class="mono">NS-R8</td><td class="num">B1</td><td class="mono">UKHO_71574</td>
-      <td><strong>HMS Blackwhale</strong></td><td><span class="tag">Scale / Hemisphere</span></td>
+      <td><strong>HMS Blackwhale</strong></td>
+      <td><span class="tag">Scale / Hemisphere</span></td>
       <td class="notes">70 × 10 m hull is +74% too long for the 132 ft (40.2 m) Admiralty whaler HMS Blackwhale (237 GRT), plus E/W coordinate mismatch.</td>
     </tr><tr>
       <td class="mono">NS-R9</td><td class="num">B1</td><td class="mono">UKHO_71825</td>
-      <td><strong>SS Ballochbuie</strong></td><td><span class="tag">Scale / Margin</span></td>
+      <td><strong>SS Ballochbuie</strong></td>
+      <td><span class="tag">Scale / Margin</span></td>
       <td class="notes">26 × 10 m hull is −45.8% too short for a WW1 coaster (−2.49 LL).</td>
     </tr><tr>
       <td class="mono">NS-R10</td><td class="num">B1</td><td class="mono">UKHO_6533</td>
-      <td><strong>SV Respit</strong></td><td><span class="tag">Distance / Margin</span></td>
+      <td><strong>SV Respit</strong></td>
+      <td><span class="tag">Distance / Margin</span></td>
       <td class="notes">10.76 nm offset with 0.00 LL margin and split 60 m + 25 m parts (140 m apart) lacking archival GRT confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R11</td><td class="num">B2</td><td class="mono">UKHO_9639</td>
+      <td><strong>SS British Councillor</strong></td>
+      <td><span class="tag">Scale &amp; Coordinate Typo</span></td>
+      <td class="notes">44 × 8 m wreck is -62.7% too short for 7,048 GRT tanker (~118 m); 0°24&#x27;E / 2°25&#x27;E coordinate typo.</td>
+    </tr><tr>
+      <td class="mono">NS-R12</td><td class="num">B2</td><td class="mono">UKHO_71155</td>
+      <td><strong>Japonica</strong></td>
+      <td><span class="tag">Modern Wreck</span></td>
+      <td class="notes">UKHO log records modern 16.1.07 sinking (Aberdeen CG email).</td>
+    </tr><tr>
+      <td class="mono">NS-R13</td><td class="num">B2</td><td class="mono">UKHO_65545</td>
+      <td><strong>SMU UB-115</strong></td>
+      <td><span class="tag">Type &amp; Coordinate Typo</span></td>
+      <td class="notes">UKHO log is broken 30 m trawler with large winch; UB-115 sunk at 55°13&#x27;N, 1°22&#x27;W (Wikipedia 1°22&#x27;E E/W typo).</td>
+    </tr><tr>
+      <td class="mono">NS-R14</td><td class="num">B2</td><td class="mono">UKHO_2367</td>
+      <td><strong>Trinity N. B.</strong></td>
+      <td><span class="tag">Geological / Modern</span></td>
+      <td class="notes">UKHO log reports &#x27;NO MAGNETIC ANOMALY... POSSIBLY ROCKY SEABED FEATURE&#x27; and 1984 telex sinking.</td>
+    </tr><tr>
+      <td class="mono">NS-R15</td><td class="num">B2</td><td class="mono">UKHO_4501</td>
+      <td><strong>SS Tullochmoor</strong></td>
+      <td><span class="tag">Theater Mismatch</span></td>
+      <td class="notes">Sunk 52 nm N of Ouessant (49°19&#x27;N, 5°21&#x27;W), outside North Sea.</td>
+    </tr><tr>
+      <td class="mono">NS-R16</td><td class="num">B2</td><td class="mono">UKHO_3231</td>
+      <td><strong>HMS Hermes</strong></td>
+      <td><span class="tag">Bad Geocode &amp; Cargo</span></td>
+      <td class="notes">Sunk in Strait of Dover (56°06&#x27;N, 1°50&#x27;E bad geocode); UKHO wreck is 57 m collier with coal.</td>
+    </tr><tr>
+      <td class="mono">NS-R17</td><td class="num">B2</td><td class="mono">UKHO_65046</td>
+      <td><strong>SS Ull</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">38 × 10 m hull is -60% too short for SS Ull.</td>
+    </tr><tr>
+      <td class="mono">NS-R18</td><td class="num">B2</td><td class="mono">UKHO_3161</td>
+      <td><strong>SS Nailsea River</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">6,082 GRT (~125 m+) liner vs 69.1 × 18.3 m wreck.</td>
+    </tr><tr>
+      <td class="mono">NS-R19</td><td class="num">B2</td><td class="mono">UKHO_9661</td>
+      <td><strong>Humphrey</strong></td>
+      <td><span class="tag">Seabed Feature</span></td>
+      <td class="notes">41 GRT wooden smack vs broken/buried material, possibly sandwave foul.</td>
+    </tr><tr>
+      <td class="mono">NS-R20</td><td class="num">B2</td><td class="mono">UKHO_70469</td>
+      <td><strong>SS Einar Jarl</strong></td>
+      <td><span class="tag">Already Located Elsewhere</span></td>
+      <td class="notes">Located and dived at 56°18.952&#x27;N, 002°17.296&#x27;W (scottishshipwrecks.com), 13.9 nm W of UKHO_70469.</td>
+    </tr><tr>
+      <td class="mono">NS-R21</td><td class="num">B2</td><td class="mono">UKHO_65617</td>
+      <td><strong>SS Boyne Castle</strong></td>
+      <td><span class="tag">Already Located Elsewhere</span></td>
+      <td class="notes">Bell recovered 2008 at 56°07.965&#x27;N, 02°00.433&#x27;W (scottishshipwrecks.com), 8.3 nm W of UKHO_65617.</td>
+    </tr><tr>
+      <td class="mono">NS-R22</td><td class="num">B2</td><td class="mono">UKHO_6527</td>
+      <td><strong>SMU UB-110</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Salvaged</span></td>
+      <td class="notes">Sunk off Tees (54°39&#x27;N, 0°55&#x27;W, Wikipedia 0°55&#x27;E E/W typo) and salvaged Oct 1918; 50 × 14 m too wide/tall.</td>
+    </tr><tr>
+      <td class="mono">NS-R23</td><td class="num">B2</td><td class="mono">UKHO_2543</td>
+      <td><strong>SS Branksea</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">Sunk 3 nm off Girdleness (57°08&#x27;N, 2°02&#x27;W, Wikipedia 2°02&#x27;E E/W typo); 50 × 10 m vs 34.21 m.</td>
+    </tr><tr>
+      <td class="mono">NS-R24</td><td class="num">B2</td><td class="mono">UKHO_15189</td>
+      <td><strong>Thistle</strong></td>
+      <td><span class="tag">Location &amp; Cargo Mismatch</span></td>
+      <td class="notes">RNLI 1941 report places wreck 2 cables from NE Newcome Buoy off Lowestoft (52°28&#x27;N), not 51°43&#x27;N; UKHO wreck carries coal.</td>
+    </tr><tr>
+      <td class="mono">NS-R25</td><td class="num">B2</td><td class="mono">UKHO_74131</td>
+      <td><strong>Alwyn</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">73 GRT wood ketch (~22–24 m) sunk 5 nm SE of Girdleness vs 33 × 8 m wreck 21 nm E.</td>
+    </tr><tr>
+      <td class="mono">NS-R26</td><td class="num">B2</td><td class="mono">UKHO_1775</td>
+      <td><strong>SV Eva</strong></td>
+      <td><span class="tag">Location Mismatch</span></td>
+      <td class="notes">Sunk 170 nm NE of Longstone (56°31&#x27;N, 3°03&#x27;E) vs 58°05&#x27;N, 0°31&#x27;E (124 nm away).</td>
+    </tr><tr>
+      <td class="mono">NS-R27</td><td class="num">B2</td><td class="mono">UKHO_2419</td>
+      <td><strong>Regina</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Location Falsification</span></td>
+      <td class="notes">Log BF = -2.68, mag gain = -5.54 nm; sunk 50 nm ESE of Aberdeen vs ENE wreck (23 nm off).</td>
+    </tr><tr>
+      <td class="mono">NS-R28</td><td class="num">B2</td><td class="mono">UKHO_3174</td>
+      <td><strong>SS Susanna</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">442 GRT 45.7 × 7.6 m hull vs 59 × 15 m wreck (+29% length, 2× beam).</td>
+    </tr><tr>
+      <td class="mono">NS-R29</td><td class="num">B2</td><td class="mono">UKHO_71577</td>
+      <td><strong>HMS Blackwhale</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">40.4 × 7.6 m trawler vs 31 × 7 m (-23.3%), poor magnetic anomaly, 13.14 nm off.</td>
+    </tr><tr>
+      <td class="mono">NS-R30</td><td class="num">B2</td><td class="mono">UKHO_108827</td>
+      <td><strong>Trawler Benington</strong></td>
+      <td><span class="tag">Coordinate Error</span></td>
+      <td class="notes">29.0 m (95 ft) trawler sunk 10 nm SE of Peterhead (57°23&#x27;N, 1°32&#x27;W), not Dogger Bank (55°11&#x27;N, 1°55&#x27;E, 180 nm error).</td>
+    </tr><tr>
+      <td class="mono">NS-R31</td><td class="num">B2</td><td class="mono">UKHO_3255</td>
+      <td><strong>Sognedalen</strong></td>
+      <td><span class="tag">Scale &amp; Construction</span></td>
+      <td class="notes">644 GRT wood barque 48.4 × 10.3 m vs 66–75 m metal/net-snagged hull.</td>
+    </tr><tr>
+      <td class="mono">NS-R32</td><td class="num">B2</td><td class="mono">UKHO_78988</td>
+      <td><strong>Poseidon I</strong></td>
+      <td><span class="tag">Morphology Mismatch</span></td>
+      <td class="notes">40.0 × 35.0 m square feature, not a fishing vessel.</td>
+    </tr><tr>
+      <td class="mono">NS-R33</td><td class="num">B2</td><td class="mono">UKHO_6425</td>
+      <td><strong>Pride</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">25 GRT motor FV (~15 m) vs 22.6 × 5.9 m steel tug (&#x27;STRONG MAGNETIC ANOMALY&#x27;).</td>
+    </tr><tr>
+      <td class="mono">NS-R34</td><td class="num">B2</td><td class="mono">UKHO_2408</td>
+      <td><strong>SS King Idwal</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">3,631 GRT (~105–110 m) steamer vs 70 × 11 m (-35% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R35</td><td class="num">B2</td><td class="mono">UKHO_102075</td>
+      <td><strong>SS Truro</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">47.8 × 9.8 m (-22% too short for 836 GRT ~62 m 1915 steamer).</td>
+    </tr><tr>
+      <td class="mono">NS-R36</td><td class="num">B2</td><td class="mono">UKHO_97864</td>
+      <td><strong>Saturn</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Location Falsification</span></td>
+      <td class="notes">Log BF = -21.05, mag gain = -21.57 nm (sunk 28 nm off Whitby vs 54°26&#x27;N, 1°55&#x27;E).</td>
+    </tr><tr>
+      <td class="mono">NS-R37</td><td class="num">B2</td><td class="mono">UKHO_2546</td>
+      <td><strong>Libra</strong></td>
+      <td><span class="tag">Morphology Anomaly</span></td>
+      <td class="notes">174 GRT wooden Danish schooner (1916) vs 35 × 10 m upright wreck standing 11 m high after 67 years.</td>
+    </tr><tr>
+      <td class="mono">NS-R38</td><td class="num">B2</td><td class="mono">UKHO_1716</td>
+      <td><strong>Trawler Petrel</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">Archival length 33.0 m (187 GRT, HBSMR MHG45984) vs 44.0 × 7.0 m (+33.3% too long).</td>
+    </tr><tr>
+      <td class="mono">NS-R39</td><td class="num">B2</td><td class="mono">UKHO_70465</td>
+      <td><strong>Braconburn</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">Strath-class trawler (203 GRT, 35.1 m) sunk off Bell Rock vs 27.2 × 9.0 m broken wreck (-22.5%) 14.49 nm away.</td>
+    </tr><tr>
+      <td class="mono">NS-R40</td><td class="num">B2</td><td class="mono">UKHO_4572</td>
+      <td><strong>Rufus</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Construction</span></td>
+      <td class="notes">208 GRT wooden brig vs 31 × 10 m intact wreck, poor magnetic anomaly, mag gain -3.18 nm (BF -2.17), 12.23 nm off.</td>
+    </tr><tr>
+      <td class="mono">NS-R41</td><td class="num">B2</td><td class="mono">UKHO_2411</td>
+      <td><strong>SS Lappland</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">Archival 88.6 × 12.2 m (2,238 GRT) vs 70.0 × 13.0 m (-21.0% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R42</td><td class="num">B2</td><td class="mono">UKHO_3273</td>
+      <td><strong>G. P. Harbitz</strong></td>
+      <td><span class="tag">Scale &amp; Construction</span></td>
+      <td class="notes">673 GRT barque (~72 m) vs 54.0 × 11.0 m (-25.0%) upright 7 m hull, 10.52 nm off.</td>
+    </tr><tr>
+      <td class="mono">NS-R43</td><td class="num">B2</td><td class="mono">UKHO_72207</td>
+      <td><strong>SS Danevang</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">1,247 GRT steamer (~95 m prior / unverified exact length) vs 74.0 × 13.0 m (-22.1%) at 8.55 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R44</td><td class="num">B2</td><td class="mono">UKHO_73770</td>
+      <td><strong>Athole</strong></td>
+      <td><span class="tag">Location Mismatch</span></td>
+      <td class="notes">112 GRT trawler mined 8 nmi E by S of Tod Head (~56°51&#x27;N, 1°58&#x27;W) vs 56°52.56&#x27;N, 1°37.17&#x27;W (19.6 nmi E of Tod Head).</td>
+    </tr><tr>
+      <td class="mono">NS-R45</td><td class="num">B2</td><td class="mono">UKHO_1853</td>
+      <td><strong>SS Truro</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">Archival 69.50 m (974 GRT, ubootarchiv.de) vs 80.0 m (+15.1%, h=10 m) at 12.32 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R46</td><td class="num">B2</td><td class="mono">UKHO_3224</td>
+      <td><strong>MV Dronning Margrethe</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">Archival 61.0 × 7.5 m (393 GRT, wrecksite.eu) vs 30.0 m (-50.8% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R47</td><td class="num">B2</td><td class="mono">UKHO_74770</td>
+      <td><strong>Sola</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">Archival 123.3 ft (37.6 m) trawler vs 30.0 × 9.0 m (-20.2%) with POOR MAGNETIC ANOMALY.</td>
+    </tr><tr>
+      <td class="mono">NS-R48</td><td class="num">B2</td><td class="mono">UKHO_1375</td>
+      <td><strong>SS Lucy Anderson</strong></td>
+      <td><span class="tag">Scale &amp; Beam Discrepancy</span></td>
+      <td class="notes">Archival 220.3 × 35.0 ft (67.15 × 10.67 m, tynebuiltships.co.uk) vs 80.4 × 22.6 m upright hull (+19.7% length, 2.1× beam).</td>
+    </tr><tr>
+      <td class="mono">NS-R49</td><td class="num">B2</td><td class="mono">UKHO_100899</td>
+      <td><strong>Neptunus</strong></td>
+      <td><span class="tag">Unconfirmed Wooden Hull</span></td>
+      <td class="notes">143 GRT 1876 Danish wooden brigantine vs 28.0 × 8.0 m uncharted wreck (no magnetometer or length match).</td>
+    </tr><tr>
+      <td class="mono">NS-R50</td><td class="num">B2</td><td class="mono">UKHO_2357</td>
+      <td><strong>Wigmore</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">Archival 140.4 ft (42.8 m) trawler vs 32.0 × 10.0 m (-25.2%), POOR MAGNETIC ANOMALY, mag gain -4.45 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R51</td><td class="num">B2</td><td class="mono">UKHO_72846</td>
+      <td><strong>Rameses</strong></td>
+      <td><span class="tag">Geomagnetic Falsification</span></td>
+      <td class="notes">155 GRT trawler vs 31.0 × 7.0 m wreck with POOR MAGNETIC ANOMALY and mag gain -8.74 nm (BF -3.60).</td>
+    </tr><tr>
+      <td class="mono">NS-R52</td><td class="num">B2</td><td class="mono">UKHO_2526</td>
+      <td><strong>Geertruida</strong></td>
+      <td><span class="tag">Unconfirmed Dimensions</span></td>
+      <td class="notes">140 GRT Dutch steam drifter SCH 103 (est. 27 m) vs 30.0 m wreck at 5.42 nm without magnetometer confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R53</td><td class="num">B2</td><td class="mono">UKHO_72954</td>
+      <td><strong>SS Rio Branco</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Degradation</span></td>
+      <td class="notes">2,258 GRT steamer vs 89.0 × 22.0 m collapsed wreck with mag gain -8.15 nm (BF -3.18).</td>
+    </tr><tr>
+      <td class="mono">NS-R54</td><td class="num">B2</td><td class="mono">UKHO_65632</td>
+      <td><strong>SS Minerva</strong></td>
+      <td><span class="tag">Magnetometer &amp; Geomagnetic</span></td>
+      <td class="notes">3,735 GRT steel steamer (111.1 × 15.5 m) vs 104.0 × 23.0 m wreck with POOR MAGNETIC ANOMALY and mag gain -7.68 nm (BF -3.13).</td>
+    </tr><tr>
+      <td class="mono">NS-R55</td><td class="num">B2</td><td class="mono">UKHO_102135</td>
+      <td><strong>Romeo</strong></td>
+      <td><span class="tag">Coordinate Typo</span></td>
+      <td class="notes">114 GRT trawler scuttled 70 nmi E of Berwick (~55°46&#x27;N, 0°05&#x27;E), not 56°50&#x27;N, 0°00&#x27;E (64 nm latitude error).</td>
+    </tr><tr>
+      <td class="mono">NS-R56</td><td class="num">B2</td><td class="mono">UKHO_72000</td>
+      <td><strong>Trawler Nellie</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">109 GRT trawler (28.6 × 5.8 m) vs 33.0 × 8.0 m (+15.4%) with POOR MAGNETIC ANOMALY at 10.28 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R57</td><td class="num">B3</td><td class="mono">UKHO_3255</td>
+      <td><strong>MV Dronning Margrethe</strong></td>
+      <td><span class="tag">Scale &amp; Beam Discrepancy</span></td>
+      <td class="notes">66.0 × 20.0 m wreck is +37.5% vs 48 m prior and nearly 3× wider than 7.5 m archival beam.</td>
+    </tr><tr>
+      <td class="mono">NS-R58</td><td class="num">B3</td><td class="mono">UKHO_1853</td>
+      <td><strong>SS Linda</strong></td>
+      <td><span class="tag">Morphology &amp; Distance</span></td>
+      <td class="notes">1,213 GRT steamer (70.0 × 10.4 m) broke in two (forepart sank immediately, stern 4 min later) vs single 80.0 m wreck 13.87 nm away.</td>
+    </tr><tr>
+      <td class="mono">NS-R59</td><td class="num">B3</td><td class="mono">UKHO_1375</td>
+      <td><strong>SS Fredville</strong></td>
+      <td><span class="tag">Scale &amp; Beam Discrepancy</span></td>
+      <td class="notes">1,150 GRT steamer (est. 68.2 m) vs 80.4 × 22.6 m wreck (+17.9% length, 22.6 m beam) at 7.62 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R60</td><td class="num">B3</td><td class="mono">UKHO_2546</td>
+      <td><strong>Elna</strong></td>
+      <td><span class="tag">Morphology Anomaly</span></td>
+      <td class="notes">Wooden three-masted schooner (1915) vs 35.0 × 10.0 m upright wreck standing 11.0 m high at 13.75 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R61</td><td class="num">B3</td><td class="mono">UKHO_6897</td>
+      <td><strong>Saturn</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Scale Falsification</span></td>
+      <td class="notes">23.0 × 6.5 m (-36.1% too short) with mag gain -22.51 nm (log BF -27.18) at 13.20 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R62</td><td class="num">B3</td><td class="mono">UKHO_70465</td>
+      <td><strong>SS Nailsea River</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">6,082 GRT cargo liner (~125 m+) vs 27.2 × 9.0 m broken wreck at 14.84 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R63</td><td class="num">B3</td><td class="mono">UKHO_71847</td>
+      <td><strong>Rufus</strong></td>
+      <td><span class="tag">Location &amp; Construction</span></td>
+      <td class="notes">208 GRT wooden brig vs 39.0 × 7.0 m wreck 14.72 nm away.</td>
+    </tr><tr>
+      <td class="mono">NS-R64</td><td class="num">B3</td><td class="mono">UKHO_2543</td>
+      <td><strong>Neptunus</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">143 GRT 1876 wooden brigantine (~28 m) vs 50.0 × 10.0 m wreck (h=6–9 m).</td>
+    </tr><tr>
+      <td class="mono">NS-R65</td><td class="num">B3</td><td class="mono">UKHO_1775</td>
+      <td><strong>SS Ull</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">35.0 × 9.0 m wreck is -63.2% too short for SS Ull at 13.35 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R66</td><td class="num">B3</td><td class="mono">UKHO_65046</td>
+      <td><strong>SS Bergensgut</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">2,029 GRT steamer (76.5 × 13.35 m) vs 38.0 × 10.0 m wreck (-50.3% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R67</td><td class="num">B3</td><td class="mono">UKHO_6264</td>
+      <td><strong>Pride</strong></td>
+      <td><span class="tag">Location Mismatch</span></td>
+      <td class="notes">25 GRT motor FV mined at Scarborough harbour mouth (54°17&#x27;N, 0°23&#x27;W), not 14.02 nm NNE at 54°30.7&#x27;N.</td>
+    </tr><tr>
+      <td class="mono">NS-R68</td><td class="num">B3</td><td class="mono">UKHO_2419</td>
+      <td><strong>SS Lappland</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">2,238 GRT steamer (88.6 × 12.2 m) vs 60.0 × 20.0 m wreck (-32.3% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R69</td><td class="num">B3</td><td class="mono">UKHO_71577</td>
+      <td><strong>Lord Chancellor</strong></td>
+      <td><span class="tag">Magnetometer Falsification</span></td>
+      <td class="notes">135 GRT steel trawler vs 31.0 × 7.0 m wreck with POOR MAGNETIC ANOMALY at 7.44 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R70</td><td class="num">B3</td><td class="mono">UKHO_1347</td>
+      <td><strong>Trawler Petrel</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">187 GRT trawler (33.0 m) vs 27.0 m wreck (-18.2%) at 10.80 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R71</td><td class="num">B3</td><td class="mono">UKHO_4626</td>
+      <td><strong>SS Rio Branco</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Beam Falsification</span></td>
+      <td class="notes">2,258 GRT steamer vs ultra-narrow 95.0 × 7.0 m wreck with mag gain -11.93 nm (log BF -6.95).</td>
+    </tr><tr>
+      <td class="mono">NS-R72</td><td class="num">B3</td><td class="mono">UKHO_2357</td>
+      <td><strong>Active</strong></td>
+      <td><span class="tag">Magnetometer &amp; Geomagnetic</span></td>
+      <td class="notes">32.0 × 10.0 m wreck with POOR MAGNETIC ANOMALY and mag gain -2.97 nm (log BF -1.30).</td>
+    </tr><tr>
+      <td class="mono">NS-R73</td><td class="num">B3</td><td class="mono">UKHO_15747</td>
+      <td><strong>SS Mile End</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">62.0 × 8.5 m (-34.7% vs 95 m prior) at 7.79 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R74</td><td class="num">B3</td><td class="mono">UKHO_100899</td>
+      <td><strong>SS Branksea</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">28.0 × 8.0 m (-41.7% vs 48 m coaster) at 6.40 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R75</td><td class="num">B3</td><td class="mono">UKHO_108827</td>
+      <td><strong>HMT Jay</strong></td>
+      <td><span class="tag">Location Mismatch</span></td>
+      <td class="notes">144 GRT trawler sunk off Southwold (52°20&#x27;N), not Dogger Bank (55°10.8&#x27;N, 170 nm away).</td>
+    </tr><tr>
+      <td class="mono">NS-R76</td><td class="num">B3</td><td class="mono">UKHO_2411</td>
+      <td><strong>Regina</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Location</span></td>
+      <td class="notes">Barque vs 70.0 × 13.0 m wreck with mag gain -1.51 nm (log BF -0.78) at 9.70 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R77</td><td class="num">B3</td><td class="mono">UKHO_70469</td>
+      <td><strong>SS Fylgia</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">73.8 × 14.0 m (-22.3% vs 95 m prior) at 7.13 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R78</td><td class="num">B3</td><td class="mono">UKHO_108840</td>
+      <td><strong>SS Lister</strong></td>
+      <td><span class="tag">Scale &amp; Beam Discrepancy</span></td>
+      <td class="notes">1,366 GRT steamer (72.1 m) vs 56.9 × 23.5 m wreck (-21.1% length, 23.5 m width) at 13.77 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R79</td><td class="num">B3</td><td class="mono">UKHO_72207</td>
+      <td><strong>Mars</strong></td>
+      <td><span class="tag">Unconfirmed Match</span></td>
+      <td class="notes">74.0 × 13.0 m wreck (h=8.8 m) at 11.40 nm without archival length confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R80</td><td class="num">B3</td><td class="mono">UKHO_3271</td>
+      <td><strong>Sognedalen</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">644 GRT wood barque (48.4 × 10.3 m) vs 80.0 × 10.0 m wreck (+65.3% too long) at 14.70 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R81</td><td class="num">B3</td><td class="mono">UKHO_3270</td>
+      <td><strong>G. P. Harbitz</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">673 GRT barque (~72 m) vs 50.0 m wreck (-30.6% too short) at 13.89 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R82</td><td class="num">B3</td><td class="mono">UKHO_1819</td>
+      <td><strong>SV Eva</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">312 GRT barque (44.1 m) vs 20.0 × 9.0 m object (-54.6% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R83</td><td class="num">B3</td><td class="mono">UKHO_97864</td>
+      <td><strong>HMT Remarko</strong></td>
+      <td><span class="tag">Coordinate Typo</span></td>
+      <td class="notes">245 GRT trawler mined off Lowestoft (52°28&#x27;N, 01°47&#x27;E), not 54°20&#x27;N (Wikipedia 52°20&#x27;N -&gt; 54°20&#x27;N typo).</td>
+    </tr><tr>
+      <td class="mono">NS-R84</td><td class="num">B3</td><td class="mono">UKHO_71848</td>
+      <td><strong>Trawler Nellie</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">109 GRT trawler (28.6 × 5.8 m) vs 41.0 × 14.0 m wreck (+43.4% too long, 2.4× beam) with POOR MAGNETIC ANOMALY.</td>
+    </tr><tr>
+      <td class="mono">NS-R85</td><td class="num">B3</td><td class="mono">UKHO_73921</td>
+      <td><strong>SS King Idwal</strong></td>
+      <td><span class="tag">Debris &amp; Geomagnetic</span></td>
+      <td class="notes">100.0 × 30.0 m probable debris with mag gain -5.36 nm (log BF -2.74).</td>
+    </tr><tr>
+      <td class="mono">NS-R86</td><td class="num">B3</td><td class="mono">UKHO_73370</td>
+      <td><strong>Rameses</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Magnetometer</span></td>
+      <td class="notes">34.0 × 8.0 m wreck with POOR MAGNETIC ANOMALY and mag gain -10.75 nm (log BF -6.29).</td>
+    </tr><tr>
+      <td class="mono">NS-R87</td><td class="num">B3</td><td class="mono">UKHO_100224</td>
+      <td><strong>Japonica</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">20.0 × 6.0 m (-44.4% too short) at 14.37 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R88</td><td class="num">B3</td><td class="mono">UKHO_102135</td>
+      <td><strong>SV Elsa</strong></td>
+      <td><span class="tag">Unconfirmed Wooden Hull</span></td>
+      <td class="notes">121 GRT wooden schooner vs 31.5 × 8.7 m wreck at 14.00 nm without magnetometer confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R89</td><td class="num">B3</td><td class="mono">UKHO_72955</td>
+      <td><strong>Upton Castle</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">27.0 × 7.0 m (-25.0% too short) at 14.05 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R90</td><td class="num">B4</td><td class="mono">UKHO_3271</td>
+      <td><strong>G. P. Harbitz</strong></td>
+      <td><span class="tag">Unconfirmed Wooden Barque</span></td>
+      <td class="notes">673 GRT barque (~72 m) vs 80.0 × 10.0 m wreck (+11.1%) at 12.75 nm without magnetometer or construction match.</td>
+    </tr><tr>
+      <td class="mono">NS-R91</td><td class="num">B4</td><td class="mono">UKHO_71905</td>
+      <td><strong>Trawler Nellie</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">109 GRT trawler (28.6 × 5.8 m) vs 35.0–42.0 m wreck (+22.4% to +46.9%) at 12.72 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R92</td><td class="num">B4</td><td class="mono">UKHO_102135</td>
+      <td><strong>Lord Scarborough</strong></td>
+      <td><span class="tag">Location &amp; Magnetometer</span></td>
+      <td class="notes">158 GRT trawler vs 31.5 × 8.7 m wreck at 14.57 nm without magnetometer confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R93</td><td class="num">B4</td><td class="mono">UKHO_73369</td>
+      <td><strong>Upton Castle</strong></td>
+      <td><span class="tag">Scale &amp; Geomagnetic</span></td>
+      <td class="notes">25.0 × 6.0 m (-30.6% too short) with POOR MAGNETIC ANOMALY and mag gain -10.06 nm (log BF -6.36).</td>
+    </tr><tr>
+      <td class="mono">NS-R94</td><td class="num">B4</td><td class="mono">UKHO_100224</td>
+      <td><strong>Trawler Petrel</strong></td>
+      <td><span class="tag">Scale &amp; Geomagnetic</span></td>
+      <td class="notes">187 GRT trawler (33.0 m) vs 20.0 × 6.0 m (-39.4% too short) and mag gain -13.01 nm (log BF -5.59).</td>
+    </tr><tr>
+      <td class="mono">NS-R95</td><td class="num">B4</td><td class="mono">UKHO_65545</td>
+      <td><strong>HMT Jay</strong></td>
+      <td><span class="tag">Location Mismatch</span></td>
+      <td class="notes">144 GRT trawler sunk off Southwold (52°20&#x27;N), not 55°19&#x27;N.</td>
+    </tr><tr>
+      <td class="mono">NS-R96</td><td class="num">B4</td><td class="mono">UKHO_102136</td>
+      <td><strong>SV Elsa</strong></td>
+      <td><span class="tag">Unconfirmed Wooden Hull</span></td>
+      <td class="notes">121 GRT wooden schooner vs 33.2 × 6.7 m wreck at 11.91 nm without magnetometer confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R97</td><td class="num">B4</td><td class="mono">UKHO_87234</td>
+      <td><strong>Pride</strong></td>
+      <td><span class="tag">Location &amp; Scale Mismatch</span></td>
+      <td class="notes">25 GRT motor FV mined at Scarborough harbour mouth (54°17&#x27;N), not 13.79 nm NNE (25.7 × 7.7 m, +29.1%).</td>
+    </tr><tr>
+      <td class="mono">NS-R98</td><td class="num">B4</td><td class="mono">UKHO_71849</td>
+      <td><strong>Emanuel</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">Sailing vessel vs 57–65 × 15–20 m wreck at 14.87 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R99</td><td class="num">B4</td><td class="mono">UKHO_65046</td>
+      <td><strong>SS Arcturus</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">1,277 GRT steamer (70.5 m) vs 38.0 × 10.0 m wreck (-46.1% too short).</td>
+    </tr><tr>
+      <td class="mono">NS-R100</td><td class="num">B4</td><td class="mono">UKHO_72207</td>
+      <td><strong>SS Rio Branco</strong></td>
+      <td><span class="tag">Scale &amp; Geomagnetic</span></td>
+      <td class="notes">2,258 GRT steamer (~95 m) vs 74.0 × 13.0 m (-22.1%) and mag gain -13.84 nm (log BF -9.86).</td>
+    </tr><tr>
+      <td class="mono">NS-R101</td><td class="num">B4</td><td class="mono">UKHO_70437</td>
+      <td><strong>Lord Chancellor</strong></td>
+      <td><span class="tag">Location &amp; Magnetometer</span></td>
+      <td class="notes">135 GRT trawler vs 32.0–34.0 m wreck at 14.24 nm without magnetometer gain.</td>
+    </tr><tr>
+      <td class="mono">NS-R102</td><td class="num">B4</td><td class="mono">UKHO_70467</td>
+      <td><strong>SS Fylgia</strong></td>
+      <td><span class="tag">Scale Discrepancy</span></td>
+      <td class="notes">41.3 × 12.6 m (-56.5% too short for cargo steamer).</td>
+    </tr><tr>
+      <td class="mono">NS-R103</td><td class="num">B4</td><td class="mono">UKHO_77058</td>
+      <td><strong>Neptunus</strong></td>
+      <td><span class="tag">Scale &amp; Morphology</span></td>
+      <td class="notes">143 GRT 1876 wooden brigantine vs 38.0 × 7.0 m intact 5 m high wreck at 11.54 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R104</td><td class="num">B4</td><td class="mono">UKHO_97864</td>
+      <td><strong>Velocity</strong></td>
+      <td><span class="tag">Geomagnetic Falsification</span></td>
+      <td class="notes">33.26 × 7.4 m wreck with mag gain -18.71 nm (log BF -18.36) at 10.52 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R105</td><td class="num">B4</td><td class="mono">UKHO_2357</td>
+      <td><strong>Harry</strong></td>
+      <td><span class="tag">Magnetometer &amp; Geomagnetic</span></td>
+      <td class="notes">32.0 × 10.0 m wreck with POOR MAGNETIC ANOMALY and mag gain -2.24 nm (log BF -1.57) at 13.04 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R106</td><td class="num">B4</td><td class="mono">UKHO_2411</td>
+      <td><strong>Mary Bell</strong></td>
+      <td><span class="tag">Geomagnetic Falsification</span></td>
+      <td class="notes">70.0 × 13.0 m wreck with mag gain -12.79 nm (log BF -8.85).</td>
+    </tr><tr>
+      <td class="mono">NS-R107</td><td class="num">B5</td><td class="mono">UKHO_2419</td>
+      <td><strong>Mary Bell</strong></td>
+      <td><span class="tag">Geomagnetic &amp; Scale Falsification</span></td>
+      <td class="notes">60.0 × 20.0 m wreck (h=9 m) vs fishing vessel with mag gain -14.07 nm (log BF -10.50).</td>
+    </tr><tr>
+      <td class="mono">NS-R108</td><td class="num">B5</td><td class="mono">UKHO_72956</td>
+      <td><strong>Lord Chancellor</strong></td>
+      <td><span class="tag">Geomagnetic Falsification</span></td>
+      <td class="notes">30.0 × 7.0 m wreck (-16.7%) at 13.73 nm with mag gain -11.76 nm (log BF -11.39).</td>
+    </tr><tr>
+      <td class="mono">NS-R109</td><td class="num">B5</td><td class="mono">UKHO_108840</td>
+      <td><strong>HMT Jay</strong></td>
+      <td><span class="tag">Location &amp; Scale Mismatch</span></td>
+      <td class="notes">144 GRT trawler sunk off Southwold (52°20&#x27;N), not 55°14&#x27;N (56.9 × 23.5 m, +58.1%).</td>
+    </tr><tr>
+      <td class="mono">NS-R110</td><td class="num">B5</td><td class="mono">UKHO_2357</td>
+      <td><strong>SS Parkhill</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">32.0 × 10.0 m (-33.3% too short for coaster) with POOR MAGNETIC ANOMALY at 14.72 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R111</td><td class="num">B5</td><td class="mono">UKHO_72207</td>
+      <td><strong>Alexandra</strong></td>
+      <td><span class="tag">Scale &amp; Geomagnetic</span></td>
+      <td class="notes">Fishing vessel vs 74.0 × 13.0 m wreck (h=8.8 m) with mag gain -5.60 nm (log BF -2.76).</td>
+    </tr><tr>
+      <td class="mono">NS-R112</td><td class="num">B5</td><td class="mono">UKHO_102136</td>
+      <td><strong>Lord Scarborough</strong></td>
+      <td><span class="tag">Location &amp; Magnetometer</span></td>
+      <td class="notes">158 GRT trawler vs 33.2 × 6.7 m wreck at 12.47 nm without magnetometer confirmation.</td>
+    </tr><tr>
+      <td class="mono">NS-R113</td><td class="num">B5</td><td class="mono">UKHO_77058</td>
+      <td><strong>SS Branksea</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">Sunk 3 nmi off Girdleness (57°08&#x27;N, 2°02&#x27;W, Wikipedia 2°02&#x27;E E/W typo); 38.0 × 7.0 m (-20.8%).</td>
+    </tr><tr>
+      <td class="mono">NS-R114</td><td class="num">B5</td><td class="mono">UKHO_78433</td>
+      <td><strong>Neptunus</strong></td>
+      <td><span class="tag">Scale &amp; Location Mismatch</span></td>
+      <td class="notes">143 GRT 1876 wooden brigantine vs 42.0 × 8.0 m debris at 14.47 nm.</td>
+    </tr><tr>
+      <td class="mono">NS-R115</td><td class="num">B6</td><td class="mono">UKHO_102136</td>
+      <td><strong>Romeo</strong></td>
+      <td><span class="tag">Coordinate Typo</span></td>
+      <td class="notes">114 GRT trawler scuttled 70 nmi E of Berwick (~55°46&#x27;N, 0°05&#x27;E), not 56°50&#x27;N, 0°00&#x27;E (64 nm latitude error).</td>
+    </tr><tr>
+      <td class="mono">NS-R116</td><td class="num">B6</td><td class="mono">UKHO_78433</td>
+      <td><strong>SS Branksea</strong></td>
+      <td><span class="tag">Coordinate Typo</span></td>
+      <td class="notes">Sunk 3 nmi off Girdleness (57°08&#x27;N, 2°02&#x27;W, Wikipedia 2°02&#x27;E E/W typo).</td>
+    </tr><tr>
+      <td class="mono">NS-R117</td><td class="num">B6</td><td class="mono">UKHO_2507</td>
+      <td><strong>Neptunus</strong></td>
+      <td><span class="tag">Unconfirmed Wooden Hull</span></td>
+      <td class="notes">143 GRT 1876 wooden brigantine vs 30.0 × 10.0 m wreck (h=4 m) at 13.03 nm without magnetometer.</td>
+    </tr><tr>
+      <td class="mono">NS-R118</td><td class="num">B6</td><td class="mono">UKHO_108840</td>
+      <td><strong>SS Cedrington Court</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">Mined in Goodwin Sands, Kent (51°15&#x27;N), not Dogger Bank (55°15&#x27;N, 240 nm typo); 56.9 × 23.5 m (-40.1%).</td>
+    </tr><tr>
+      <td class="mono">NS-R119</td><td class="num">B6</td><td class="mono">UKHO_72207</td>
+      <td><strong>Lekna</strong></td>
+      <td><span class="tag">Construction &amp; Magnetometer</span></td>
+      <td class="notes">Wooden barquentine vs 74.0 × 13.0 m intact steel hull (h=8.8 m) with STRONG MAGNETIC ANOMALY.</td>
+    </tr><tr>
+      <td class="mono">NS-R120</td><td class="num">B7</td><td class="mono">UKHO_2507</td>
+      <td><strong>SS Branksea</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">Sunk 3 nmi off Girdleness (57°08&#x27;N, 2°02&#x27;W, Wikipedia 2°02&#x27;E E/W typo); 30.0 × 10.0 m (-37.5%).</td>
+    </tr><tr>
+      <td class="mono">NS-R121</td><td class="num">B7</td><td class="mono">UKHO_108827</td>
+      <td><strong>SS Cedrington Court</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">Mined in Goodwin Sands, Kent (51°15&#x27;N), not Dogger Bank (55°15&#x27;N, 240 nm typo); 34.3 × 5.5 m (-63.9%).</td>
+    </tr><tr>
+      <td class="mono">NS-R122</td><td class="num">B7</td><td class="mono">UKHO_72955</td>
+      <td><strong>Romeo</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Geomagnetic</span></td>
+      <td class="notes">114 GRT trawler scuttled 70 nmi E of Berwick (~55°46&#x27;N, 0°05&#x27;E), not 56°50&#x27;N; 27.0 × 7.0 m (-25.0%), mag gain -6.56 nm (log BF -5.10).</td>
+    </tr><tr>
+      <td class="mono">NS-R123</td><td class="num">B8</td><td class="mono">UKHO_78988</td>
+      <td><strong>SS Cedrington Court</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Morphology</span></td>
+      <td class="notes">Mined in Goodwin Sands, Kent (51°15&#x27;N), not Dogger Bank (55°15&#x27;N, 240 nm typo); 40.0 × 35.0 m square feature.</td>
+    </tr><tr>
+      <td class="mono">NS-R124</td><td class="num">B8</td><td class="mono">UKHO_102075</td>
+      <td><strong>Romeo</strong></td>
+      <td><span class="tag">Coordinate Typo &amp; Scale</span></td>
+      <td class="notes">114 GRT trawler scuttled 70 nmi E of Berwick (~55°46&#x27;N, 0°05&#x27;E), not 56°50&#x27;N; 47.8 × 9.8 m (+32.8% too long).</td>
+    </tr><tr>
+      <td class="mono">NS-R125</td><td class="num">B9</td><td class="mono">UKHO_73369</td>
+      <td><strong>Romeo</strong></td>
+      <td><span class="tag">Scale &amp; Magnetometer</span></td>
+      <td class="notes">114 GRT trawler vs 25.0 × 6.0 m (-30.6% too short) highly degraded wreck with POOR MAGNETIC ANOMALY at 8.65 nm (margin -0.82 LL).</td>
     </tr></tbody></table>
 </body></html>
