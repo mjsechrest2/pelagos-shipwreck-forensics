@@ -850,7 +850,9 @@
     "len_m": 84.0,
     "attacker": "U-84",
     "grade": "A-",
-    "batch": 29
+    "batch": 29,
+    "norm_name": "bulgarian",
+    "gsi_num": "563"
   },
   {
     "gsi_id": "GSI_520",
@@ -863,7 +865,9 @@
     "len_m": 104.0,
     "attacker": "U-24",
     "grade": "A",
-    "batch": 29
+    "batch": 29,
+    "norm_name": "welbury",
+    "gsi_num": "520"
   },
   {
     "gsi_id": "GSI_437",
@@ -876,7 +880,9 @@
     "len_m": 29.0,
     "attacker": "UC-51",
     "grade": "A-",
-    "batch": 29
+    "batch": 29,
+    "norm_name": "kangaroo",
+    "gsi_num": "437"
   },
   {
     "gsi_id": "GSI_343",
@@ -889,7 +895,9 @@
     "len_m": 81.0,
     "attacker": "U-57",
     "grade": "A-",
-    "batch": 29
+    "batch": 29,
+    "norm_name": "garmoyle",
+    "gsi_num": "343"
   },
   {
     "gsi_id": "GSI_536",
@@ -902,7 +910,9 @@
     "len_m": 93.0,
     "attacker": "Fw 200 I./KG 40",
     "grade": "A",
-    "batch": 30
+    "batch": 30,
+    "norm_name": "nestlea",
+    "gsi_num": "536"
   },
   {
     "gsi_id": "GSI_431",
@@ -915,7 +925,9 @@
     "len_m": 102.5,
     "attacker": "U-38",
     "grade": "A",
-    "batch": 30
+    "batch": 30,
+    "norm_name": "bonny",
+    "gsi_num": "431"
   },
   {
     "gsi_id": "GSI_230",
@@ -928,7 +940,9 @@
     "len_m": 121.0,
     "attacker": "U-95",
     "grade": "A-",
-    "batch": 30
+    "batch": 30,
+    "norm_name": "polyxena",
+    "gsi_num": "230"
   },
   {
     "gsi_id": "GSI_463",
@@ -941,7 +955,9 @@
     "len_m": 32.0,
     "attacker": "U-105",
     "grade": "A",
-    "batch": 30
+    "batch": 30,
+    "norm_name": "christianadavis",
+    "gsi_num": "463"
   },
   {
     "gsi_id": "GSI_675",
@@ -954,7 +970,9 @@
     "len_m": 96.0,
     "attacker": "U-22",
     "grade": "A",
-    "batch": 31
+    "batch": 31,
+    "norm_name": "chic",
+    "gsi_num": "675"
   },
   {
     "gsi_id": "GSI_598",
@@ -967,7 +985,9 @@
     "len_m": 44.0,
     "attacker": "Mine",
     "grade": "A",
-    "batch": 31
+    "batch": 31,
+    "norm_name": "gertie",
+    "gsi_num": "598"
   },
   {
     "gsi_id": "GSI_181",
@@ -980,7 +1000,9 @@
     "len_m": 36.0,
     "attacker": "U-33",
     "grade": "A",
-    "batch": 31
+    "batch": 31,
+    "norm_name": "stdelphine",
+    "gsi_num": "181"
   },
   {
     "gsi_id": "GSI_614",
@@ -993,7 +1015,9 @@
     "len_m": 62.0,
     "attacker": "U-70",
     "grade": "B+",
-    "batch": 31
+    "batch": 31,
+    "norm_name": "lindfield",
+    "gsi_num": "614"
   },
   {
     "gsi_id": "GSI_56",
@@ -1006,7 +1030,9 @@
     "len_m": 60.0,
     "attacker": "U-137",
     "grade": "A",
-    "batch": 32
+    "batch": 32,
+    "norm_name": "saintgermain",
+    "gsi_num": "56"
   },
   {
     "gsi_id": "GSI_660",
@@ -1019,7 +1045,9 @@
     "len_m": 88.2,
     "attacker": "UC-65",
     "grade": "A",
-    "batch": 32
+    "batch": 32,
+    "norm_name": "poseidon",
+    "gsi_num": "660"
   },
   {
     "gsi_id": "GSI_477",
@@ -1032,7 +1060,9 @@
     "len_m": 68.0,
     "attacker": "UC-50",
     "grade": "B+",
-    "batch": 32
+    "batch": 32,
+    "norm_name": "dartmoor",
+    "gsi_num": "477"
   },
   {
     "gsi_id": "GSI_26",
@@ -1045,7 +1075,9 @@
     "len_m": 79.0,
     "attacker": "U-19",
     "grade": "B+",
-    "batch": 32
+    "batch": 32,
+    "norm_name": "santaamalia",
+    "gsi_num": "26"
   },
   {
     "gsi_id": "GSI_561",
@@ -1058,7 +1090,9 @@
     "len_m": 115.0,
     "attacker": "U-60",
     "grade": "A+",
-    "batch": 33
+    "batch": 33,
+    "norm_name": "warleypickering",
+    "gsi_num": "561"
   },
   {
     "gsi_id": "GSI_466",
@@ -1071,7 +1105,9 @@
     "len_m": 67.0,
     "attacker": "U-59",
     "grade": "A",
-    "batch": 33
+    "batch": 33,
+    "norm_name": "snespurven",
+    "gsi_num": "466"
   },
   {
     "gsi_id": "GSI_615",
@@ -1084,7 +1120,9 @@
     "len_m": 79.5,
     "attacker": "U-43",
     "grade": "A-",
-    "batch": 33
+    "batch": 33,
+    "norm_name": "glenfoyle",
+    "gsi_num": "615"
   },
   {
     "gsi_id": "GSI_576",
@@ -1097,7 +1135,9 @@
     "len_m": 41.0,
     "attacker": "UB-38",
     "grade": "A-",
-    "batch": 33
+    "batch": 33,
+    "norm_name": "lilianh",
+    "gsi_num": "576"
   },
   {
     "gsi_id": "GSI_554",
@@ -1110,7 +1150,9 @@
     "len_m": 59.5,
     "attacker": "U-53",
     "grade": "A+",
-    "batch": 34
+    "batch": 34,
+    "norm_name": "pontiac",
+    "gsi_num": "554"
   },
   {
     "gsi_id": "GSI_383",
@@ -1123,7 +1165,9 @@
     "len_m": 82.6,
     "attacker": "U-34",
     "grade": "A",
-    "batch": 34
+    "batch": 34,
+    "norm_name": "petsamo",
+    "gsi_num": "383"
   },
   {
     "gsi_id": "GSI_291",
@@ -1136,7 +1180,9 @@
     "len_m": 50.8,
     "attacker": "U-61",
     "grade": "A",
-    "batch": 34
+    "batch": 34,
+    "norm_name": "halberdier",
+    "gsi_num": "291"
   },
   {
     "gsi_id": "GSI_192",
@@ -1149,6 +1195,68 @@
     "len_m": 82.0,
     "attacker": "U-61",
     "grade": "B+",
-    "batch": 34
+    "batch": 34,
+    "norm_name": "spenser",
+    "gsi_num": "192"
+  },
+  {
+    "gsi_id": "GSI_167",
+    "gsi_num": "167",
+    "ship_name": "SS Majoren",
+    "norm_name": "majoren",
+    "era": "WW1",
+    "date": "1917-09-03",
+    "lat": 55.37008,
+    "lon": -8.69028,
+    "depth_m": 96.8,
+    "len_m": 86.0,
+    "attacker": "U-95",
+    "grade": "B+",
+    "batch": 35
+  },
+  {
+    "gsi_id": "GSI_596",
+    "gsi_num": "596",
+    "ship_name": "SS Wheatflower",
+    "norm_name": "wheatflower",
+    "era": "WW1",
+    "date": "1918-02-19",
+    "lat": 52.37273,
+    "lon": -6.24535,
+    "depth_m": 21.0,
+    "len_m": 26.0,
+    "attacker": "U-86",
+    "grade": "B+",
+    "batch": 35
+  },
+  {
+    "gsi_id": "GSI_316",
+    "gsi_num": "316",
+    "ship_name": "SS Nor",
+    "norm_name": "nor",
+    "era": "WW1",
+    "date": "1917-12-14",
+    "lat": 52.79379,
+    "lon": -5.85203,
+    "depth_m": 40.5,
+    "len_m": 51.3,
+    "attacker": "UB-65",
+    "grade": "A-",
+    "batch": 35
+  },
+  {
+    "gsi_id": "GSI_184",
+    "gsi_num": "184",
+    "ship_name": "SS Nils Gorthon",
+    "norm_name": "nilsgorthon",
+    "era": "WW2",
+    "date": "1940-08-13",
+    "lat": 55.65413,
+    "lon": -7.40142,
+    "depth_m": 65.1,
+    "len_m": 61.0,
+    "attacker": "U-60",
+    "grade": "A-",
+    "batch": 35
   }
 ]
