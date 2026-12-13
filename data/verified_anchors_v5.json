@@ -1046,5 +1046,57 @@
     "attacker": "U-19",
     "grade": "B+",
     "batch": 32
+  },
+  {
+    "gsi_id": "GSI_561",
+    "ship_name": "SS Warley Pickering",
+    "era": "WW1",
+    "date": "1917-02-05",
+    "lat": 51.20857,
+    "lon": -11.05104,
+    "depth_m": 176.5,
+    "len_m": 115.0,
+    "attacker": "U-60",
+    "grade": "A+",
+    "batch": 33
+  },
+  {
+    "gsi_id": "GSI_466",
+    "ship_name": "SV Snespurven",
+    "era": "WW1",
+    "date": "1917-04-02",
+    "lat": 51.70667,
+    "lon": -6.75528,
+    "depth_m": 70.0,
+    "len_m": 67.0,
+    "attacker": "U-59",
+    "grade": "A",
+    "batch": 33
+  },
+  {
+    "gsi_id": "GSI_615",
+    "ship_name": "HMS Glenfoyle",
+    "era": "WW1",
+    "date": "1917-09-18",
+    "lat": 50.76013,
+    "lon": -10.854,
+    "depth_m": 167.6,
+    "len_m": 79.5,
+    "attacker": "U-43",
+    "grade": "A-",
+    "batch": 33
+  },
+  {
+    "gsi_id": "GSI_576",
+    "ship_name": "SV Lilian H.",
+    "era": "WW1",
+    "date": "1917-01-19",
+    "lat": 51.21301,
+    "lon": -8.50671,
+    "depth_m": 94.2,
+    "len_m": 41.0,
+    "attacker": "UB-38",
+    "grade": "A-",
+    "batch": 33
   }
 ]
