@@ -20,27 +20,60 @@
   .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
   @media print { .nav-bar { display: none; } body { padding: 0; } }
-</style></head>
-<body>
-  <div class="nav-bar">
-    <a href="index.html">← Pelagos Portal (154 IW)</a>
-    <a href="western_approaches.html">Western Approaches (33)</a>
-    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
-    <a href="north_sea.html">North Sea (18)</a>
-    <a href="northern_isles.html">Northern Isles (20)</a>
-    <a href="irish_sea.html">Irish Sea (1)</a>
-    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
-    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
-    <a href="skagerrak_norway.html">Skagerrak &amp; Norway (1)</a>
-    <a href="iberian_gibraltar.html">Iberian &amp; Gibraltar (0)</a>
-    <a href="us_east_coast.html">US East Coast (0)</a>
-    <a href="central_eastern_med.html" style="color:#c9a24b;text-decoration:underline;">Central &amp; Eastern Med (1)</a>
-    <a href="baltic_sea.html">Baltic Sea (0)</a>
-    <a href="se_asia_malacca_scs.html">SE Asia &amp; SCS (1)</a>
-    <a href="data/Pelagos_v16_Operation_Central_Eastern_Med_Dossier.pdf">Download PDF</a>
-    <a href="data/pelagos_v16_central_eastern_med_1_wreck.geojson">GeoJSON</a>
-    <a href="data/pelagos_v16_central_eastern_med_1_wreck.csv">CSV</a>
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#c9a24b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">PELAGOS</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Wrecks</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#map">Global Map</a>
+      <a class="pelagos-hide-sm" href="index.html#theaters">14 Theaters</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Registry (243)</a>
+      <a class="pelagos-hide-sm" href="index.html#methodology">Method</a>
+      <a class="pelagos-hide-sm" href="index.html#plates">Plates (36)</a>
+      <details class="pelagos-dropdown">
+        <summary>Theaters (14) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+        <a href="index.html#map"><span>1. Irish Waters</span><span class="t-badge">154</span></a>
+        <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33</span></a>
+        <a href="channel_dover.html"><span>3. Channel &amp; Dover</span><span class="t-badge">11</span></a>
+        <a href="north_sea.html"><span>4. North Sea</span><span class="t-badge">18</span></a>
+        <a href="northern_isles.html"><span>5. Northern Isles</span><span class="t-badge">20</span></a>
+        <a href="irish_sea.html"><span>6. Irish Sea</span><span class="t-badge">1</span></a>
+        <a href="bay_of_biscay.html"><span>7. Bay of Biscay</span><span class="t-badge">2</span></a>
+        <a href="dutch_german_bight.html"><span>8. Dutch &amp; German Bight</span><span class="t-badge">1</span></a>
+        <a href="skagerrak_norway.html"><span>9. Skagerrak &amp; Norway</span><span class="t-badge">1</span></a>
+        <a href="iberian_gibraltar.html"><span>10. Iberian &amp; Gibraltar</span><span class="t-badge">Null</span></a>
+        <a href="us_east_coast.html"><span>11. US East Coast</span><span class="t-badge">Null</span></a>
+        <a href="central_eastern_med.html" class="active-theater"><span>12. Central &amp; Eastern Med</span><span class="t-badge">1</span></a>
+        <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">Null</span></a>
+        <a href="se_asia_malacca_scs.html"><span>14. SE Asia &amp; SCS</span><span class="t-badge">1</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn pelagos-hide-sm" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
+</header>
+<script>(function(){document.addEventListener('click',function(e){document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){d.removeAttribute('open');});});})();</script>
+<div class="pelagos-subpage-wrap">
+<div class="pelagos-subpage-dl"><a class="gold" href="data/Pelagos_v16_Operation_Central_Eastern_Med_Dossier.pdf" target="_blank" rel="noopener">Download PDF Dossier</a><a href="data/pelagos_v16_central_eastern_med_1_wreck.csv" download>Download CSV</a><a href="data/pelagos_v16_central_eastern_med_1_wreck.geojson" download>Download GeoJSON</a><a href="index.html#map">← Back to Global Map (243)</a></div>
+
+  
   <div class="hero">
     <div class="meta">Pelagos v16.0 · Theater 12 Complete · Operation Central &amp; Eastern Mediterranean (UKHO) · Research by Michael Sechrest</div>
     <h1>Operation Central &amp; Eastern Mediterranean (UKHO) — Exhausted Attribution Dossier</h1>
@@ -56,7 +89,7 @@
     <strong>Strait of Sicily Deepwater Catamaran Discovery &amp; Falsification Audit:</strong> Across the Central &amp; Eastern Mediterranean (30.0°–46.0°N, 6.0° &lt; lon ≤ 36.0°E), UKHO ADMIRALTY holds 1,271 named/partially-named wrecks and 3,884 live unnamed wrecks, of which 59 carry measured sonar lengths (L ≥ 20 m, depth ≥ 15 m). Across 2 Sinkhorn-Knopp passes and a full ≤ 5.0 nm exact-coordinate diagnostic against 2,582 WW1/WW2 Mediterranean losses (2,327 unresolved), <strong>10 candidate groups (MED-R1 – MED-R10)</strong> were falsified — including <strong>1 blind diver validation</strong> of already-photogrammetrized <em>SS Caffaro</em> on <em>UKHO_63209</em> (SDSS 2023), an Israeli-charted old tug (<em>UKHO_87422</em>), and high-density harbor/minefield clusters off Valletta, Cape Rodon, Tripoli, Messina, and Salamis Bay. Exactly <strong>1 isolated deepwater WW2 wreck</strong> survived every falsification gate: <strong>UKHO_103888 → German Siebel ferry <em>SF 220</em></strong> (Luftwaffe <em>Siebelfähre 41</em> catamaran landing craft mined at 21:00 on 28 February 1943 between Sicily and Tunis, lying untouched at 292 m depth, discovered by side-scan sonar in 2024 with a diagnostic 23.5 × 13.7 m = 1.72:1 catamaran footprint vs. registered 24.3 × 13.9 m = 1.75:1, 4.38 nm WNW of the German naval log fix, with zero other unnamed wrecks within 10 nm).
   </div>
   <h2>1. Verified Central &amp; Eastern Mediterranean Attribution (1 Strictly Unique Wreck)</h2>
-  <table><thead><tr><th style="width:2.5%;">#</th><th style="width:9%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16.5%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Tier / Fit</th><th style="width:34%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:2.5%;">#</th><th style="width:9%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16.5%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Tier / Fit</th><th style="width:34%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
   <tbody><tr>
   <td class="num">1</td><td class="mono">UKHO_103888</td>
   <td><strong>German Siebel ferry SF 220</strong><br><span class="sub">WW2 · 1943-02-28 · Germany (Luftwaffe) · Siebelfähre 41 catamaran landing craft</span></td>
@@ -64,9 +97,9 @@
   <td>23.5 × 13.7 m × 2.77 m ht (1.72:1 catamaran ratio · 2024 SSS)<br><span class="sub">Archival: 24.3 × 13.9 m (1.75:1 · Siebelfähre 41)</span></td>
   <td class="num"><strong>Tier 2</strong><br><span class="sub">L -3.3% · W -1.4%</span><br><span class="sub">IGRF -4.48°</span></td>
   <td class="notes">Luftwaffe Siebelfähre 41 catamaran landing craft (commissioned 1942; Gröner Bd. 7 / Historisches Marinearchiv: 24.3 × 13.9 m, 1.75:1 catamaran aspect ratio) mined and sunk at 21:00 on 28 February 1943 en route from Marsala to Tunis (KTB Seetransportstelle Tunis / Mar. Kdo. Italien Lage Mittelmeer Nr. 122: 37°39.5&#x27;N, 10°50.0&#x27;E; 1 killed, 11 wounded). Unnamed deepwater contact UKHO_103888 (37°40.284&#x27;N, 10°44.565&#x27;E), discovered for the first time by side-scan sonar in 2024 (amended 2024-05-10) at 292 m depth, measures 23.5 × 13.7 m × 2.77 m height (-3.3% length, -1.4% beam, 1.72:1 catamaran aspect ratio) — a geometric footprint incompatible with conventional monohulls (L/W ~ 4.5–7.0) and matching a Siebelfähre 41 pontoon deck. Lies 4.38 nm WNW (280.4°; IGRF-14 declination -4.48°) of SF 220&#x27;s logged fix with zero other unnamed UKHO wrecks within 10 nm and 3.2× closer than the nearest alternative Siebel ferry losses (SF 87 / SF 210, sunk by air attack 13.9 nm east at 37°42&#x27;N, 11°02&#x27;E on 23 Feb 1943).</td>
-</tr></tbody></table>
+</tr></tbody></table></div>
   <h2>2. Red-Team Falsification Log (10 Rejected Candidate Groups · MED-R1 – MED-R10)</h2>
-  <table><thead><tr><th style="width:6.5%;">ID</th><th style="width:14%;">UKHO ID(s)</th><th style="width:16%;">Candidate Vessel(s)</th><th style="width:18.5%;">Falsification Method</th><th style="width:45%;">Reason &amp; Primary Evidence</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:6.5%;">ID</th><th style="width:14%;">UKHO ID(s)</th><th style="width:16%;">Candidate Vessel(s)</th><th style="width:18.5%;">Falsification Method</th><th style="width:45%;">Reason &amp; Primary Evidence</th></tr></thead>
   <tbody><tr>
   <td class="mono">MED-R1</td><td class="mono">UKHO_63209</td>
   <td><strong>SS Caffaro (BLIND VALIDATION)</strong></td>
@@ -117,6 +150,7 @@
   <td><strong>U-596 (Type VIIC)</strong></td>
   <td><span class="tag">Beam Falsification (+384%)</span></td>
   <td class="notes">UKHO_59259 off Piraeus / Salamis Bay (29 m depth, Greek NM 12/343/00) measures 80 × 30 m — a +384% beam mismatch against scuttled Type VIIC submarine U-596 (67.1 × 6.2 m), indicating a floating drydock, pontoon, or modern merchant wreck.</td>
-</tr></tbody></table>
+</tr></tbody></table></div>
+</div><!-- /pelagos-subpage-wrap -->
 </body>
 </html>

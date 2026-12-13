@@ -33,27 +33,60 @@
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.8pt; font-weight: 600; white-space: nowrap; }
   .page-break { page-break-before: always; }
 </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
 </head>
-<body>
-  <div class="nav-bar">
-    <a href="index.html">← Pelagos Portal (154 IW)</a>
-    <a href="western_approaches.html" style="color:#c9a24b;text-decoration:underline;">Western Approaches (33)</a>
-    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
-    <a href="north_sea.html">North Sea (18)</a>
-    <a href="northern_isles.html">Northern Isles (20)</a>
-    <a href="irish_sea.html">Irish Sea (1)</a>
-    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
-    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
-    <a href="skagerrak_norway.html">Skagerrak &amp; Norway (1)</a>
-    <a href="iberian_gibraltar.html">Iberian &amp; Gibraltar (0)</a>
-    <a href="us_east_coast.html">US East Coast (0)</a>
-    <a href="central_eastern_med.html">Central &amp; Eastern Med (1)</a>
-    <a href="baltic_sea.html">Baltic Sea (0)</a>
-    <a href="se_asia_malacca_scs.html">SE Asia &amp; SCS (1)</a>
-    <a href="data/Pelagos_v6_Operation_Western_Approaches_Dossier.pdf">Download PDF</a>
-    <a href="data/pelagos_v6_western_approaches_33_wrecks.geojson">GeoJSON</a>
-    <a href="data/pelagos_v6_western_approaches_33_wrecks.csv">CSV</a>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#c9a24b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">PELAGOS</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Wrecks</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#map">Global Map</a>
+      <a class="pelagos-hide-sm" href="index.html#theaters">14 Theaters</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Registry (243)</a>
+      <a class="pelagos-hide-sm" href="index.html#methodology">Method</a>
+      <a class="pelagos-hide-sm" href="index.html#plates">Plates (36)</a>
+      <details class="pelagos-dropdown">
+        <summary>Theaters (14) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+        <a href="index.html#map"><span>1. Irish Waters</span><span class="t-badge">154</span></a>
+        <a href="western_approaches.html" class="active-theater"><span>2. Western Approaches</span><span class="t-badge">33</span></a>
+        <a href="channel_dover.html"><span>3. Channel &amp; Dover</span><span class="t-badge">11</span></a>
+        <a href="north_sea.html"><span>4. North Sea</span><span class="t-badge">18</span></a>
+        <a href="northern_isles.html"><span>5. Northern Isles</span><span class="t-badge">20</span></a>
+        <a href="irish_sea.html"><span>6. Irish Sea</span><span class="t-badge">1</span></a>
+        <a href="bay_of_biscay.html"><span>7. Bay of Biscay</span><span class="t-badge">2</span></a>
+        <a href="dutch_german_bight.html"><span>8. Dutch &amp; German Bight</span><span class="t-badge">1</span></a>
+        <a href="skagerrak_norway.html"><span>9. Skagerrak &amp; Norway</span><span class="t-badge">1</span></a>
+        <a href="iberian_gibraltar.html"><span>10. Iberian &amp; Gibraltar</span><span class="t-badge">Null</span></a>
+        <a href="us_east_coast.html"><span>11. US East Coast</span><span class="t-badge">Null</span></a>
+        <a href="central_eastern_med.html"><span>12. Central &amp; Eastern Med</span><span class="t-badge">1</span></a>
+        <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">Null</span></a>
+        <a href="se_asia_malacca_scs.html"><span>14. SE Asia &amp; SCS</span><span class="t-badge">1</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn pelagos-hide-sm" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
+</header>
+<script>(function(){document.addEventListener('click',function(e){document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){d.removeAttribute('open');});});})();</script>
+<div class="pelagos-subpage-wrap">
+<div class="pelagos-subpage-dl"><a class="gold" href="data/Pelagos_v6_Operation_Western_Approaches_Dossier.pdf" target="_blank" rel="noopener">Download PDF Dossier</a><a href="data/pelagos_v6_western_approaches_33_wrecks.csv" download>Download CSV</a><a href="data/pelagos_v6_western_approaches_33_wrecks.geojson" download>Download GeoJSON</a><a href="index.html#map">← Back to Global Map (243)</a></div>
+
+  
 
   <div class="hero">
     <div class="meta">Pelagos v11.1 Audited · Multi-Theater Maritime Forensics · Theater 2 Exhausted · Research by Michael Sechrest</div>
@@ -74,7 +107,7 @@
   </div>
 
   <h2>1. Complete Verified UKHO Attribution Catalog — 33 Strictly Unique Wrecks (Batches 1–7, v11.1 Audited)</h2>
-  <table>
+  <div class="pelagos-table-scroll"><table>
     <thead>
       <tr>
         <th style="width:2.5%;">#</th>
@@ -419,11 +452,11 @@
         <td class="notes">UKHO file explicitly cites &#x27;SUNK 6M SW FROM HARTLAND POINT (WW1SL)&#x27;; 1.83 nm fix; shattered 24.7 m section consistent with mine loss.</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
 
   <div class="page-break"></div>
   <h2>2. Complete Red-Team Falsification &amp; Rejection Ledger — 63 Rejected Candidates (WA-R1 – WA-R63)</h2>
-  <table>
+  <div class="pelagos-table-scroll"><table>
     <thead>
       <tr>
         <th style="width:6.5%;">ID</th>
@@ -940,6 +973,7 @@
         <td class="notes">UKHO survey log (Dir. of Dockyards 1921; HMS Bulldog HI 497, 1991) records a significant magnetic anomaly and intact submarine-like hull (&#x27;U 161 (POSSIBLY)&#x27;) — refuting a ~26 m wooden auxiliary ketch.</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
+</div><!-- /pelagos-subpage-wrap -->
 </body>
 </html>

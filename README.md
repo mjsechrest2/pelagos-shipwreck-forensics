@@ -35,6 +35,13 @@ Pelagos is an open-source maritime forensic shipwreck attribution engine combini
 - **Theater 10 — Operation Iberian Approaches & Strait of Gibraltar (`v14.0`):** Honest null result (`0` novel attributions, `6` red-team rejections `IB-R1`–`IB-R6`) including a blind validation (`IB-R4`) of **SS *Mardinian*** (torpedoed 19 May 1917 by *U-34*) at `1.25 nm` on unnamed `UKHO_66849`, excluded because Spanish divers already identify it as *"El Cacahué"*.
 - **Theater 11 — Operation US East Coast "Torpedo Alley" (`v15.0`):** Screened `6,796` NOAA AWOIS records (`1,382` named, `4,920` live unnamed, `135` prime + `349` deep offshore unnamed) against `373` WW1/WW2 East Coast losses (`195` unresolved). Honest null result (`0` novel attributions, `9` red-team rejections `US-R1`–`US-R9`) with **two blind diver validations**: **USS *S-49* (SS-160)** at `0.92 nm` on `AWOIS_2648` (`US-R1`) and **SS *Bosiljka*** at `0.27 nm` on `AWOIS_14771` (`US-R2`).
 
+## Unified 14-Theater Master Datasets (`Pelagos v18.0`)
+
+All **243 strictly unique verified wrecks** across all 14 theaters are published in unified, zero-collision machine-readable formats:
+- **Master CSV (243 wrecks):** [`docs/data/pelagos_v18_master_243_wrecks.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.csv)
+- **Master GeoJSON (243 features):** [`docs/data/pelagos_v18_master_243_wrecks.geojson`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.geojson)
+- **Master JSON (243 records):** [`docs/data/pelagos_v18_master_243_wrecks.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.json)
+
 ## Integrity Guarantee
 
 Every release passes an automated cross-theater zero-collision audit enforcing:

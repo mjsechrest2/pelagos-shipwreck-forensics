@@ -20,27 +20,60 @@
   .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
   @media print { .nav-bar { display: none; } body { padding: 0; } }
-</style></head>
-<body>
-  <div class="nav-bar">
-    <a href="index.html">← Pelagos Portal (154 IW)</a>
-    <a href="western_approaches.html">Western Approaches (33)</a>
-    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
-    <a href="north_sea.html">North Sea (18)</a>
-    <a href="northern_isles.html">Northern Isles (20)</a>
-    <a href="irish_sea.html" style="color:#c9a24b;text-decoration:underline;">Irish Sea (1)</a>
-    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
-    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
-    <a href="skagerrak_norway.html">Skagerrak &amp; Norway (1)</a>
-    <a href="iberian_gibraltar.html">Iberian &amp; Gibraltar (0)</a>
-    <a href="us_east_coast.html">US East Coast (0)</a>
-    <a href="central_eastern_med.html">Central &amp; Eastern Med (1)</a>
-    <a href="baltic_sea.html">Baltic Sea (0)</a>
-    <a href="se_asia_malacca_scs.html">SE Asia &amp; SCS (1)</a>
-    <a href="data/Pelagos_v10_Operation_Irish_Sea_Dossier.pdf">Download PDF</a>
-    <a href="data/pelagos_v10_irish_sea_1_wreck.geojson">GeoJSON</a>
-    <a href="data/pelagos_v10_irish_sea_1_wreck.csv">CSV</a>
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#c9a24b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">PELAGOS</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Wrecks</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#map">Global Map</a>
+      <a class="pelagos-hide-sm" href="index.html#theaters">14 Theaters</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Registry (243)</a>
+      <a class="pelagos-hide-sm" href="index.html#methodology">Method</a>
+      <a class="pelagos-hide-sm" href="index.html#plates">Plates (36)</a>
+      <details class="pelagos-dropdown">
+        <summary>Theaters (14) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+        <a href="index.html#map"><span>1. Irish Waters</span><span class="t-badge">154</span></a>
+        <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33</span></a>
+        <a href="channel_dover.html"><span>3. Channel &amp; Dover</span><span class="t-badge">11</span></a>
+        <a href="north_sea.html"><span>4. North Sea</span><span class="t-badge">18</span></a>
+        <a href="northern_isles.html"><span>5. Northern Isles</span><span class="t-badge">20</span></a>
+        <a href="irish_sea.html" class="active-theater"><span>6. Irish Sea</span><span class="t-badge">1</span></a>
+        <a href="bay_of_biscay.html"><span>7. Bay of Biscay</span><span class="t-badge">2</span></a>
+        <a href="dutch_german_bight.html"><span>8. Dutch &amp; German Bight</span><span class="t-badge">1</span></a>
+        <a href="skagerrak_norway.html"><span>9. Skagerrak &amp; Norway</span><span class="t-badge">1</span></a>
+        <a href="iberian_gibraltar.html"><span>10. Iberian &amp; Gibraltar</span><span class="t-badge">Null</span></a>
+        <a href="us_east_coast.html"><span>11. US East Coast</span><span class="t-badge">Null</span></a>
+        <a href="central_eastern_med.html"><span>12. Central &amp; Eastern Med</span><span class="t-badge">1</span></a>
+        <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">Null</span></a>
+        <a href="se_asia_malacca_scs.html"><span>14. SE Asia &amp; SCS</span><span class="t-badge">1</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn pelagos-hide-sm" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
+</header>
+<script>(function(){document.addEventListener('click',function(e){document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){d.removeAttribute('open');});});})();</script>
+<div class="pelagos-subpage-wrap">
+<div class="pelagos-subpage-dl"><a class="gold" href="data/Pelagos_v10_Operation_Irish_Sea_Dossier.pdf" target="_blank" rel="noopener">Download PDF Dossier</a><a href="data/pelagos_v10_irish_sea_1_wreck.csv" download>Download CSV</a><a href="data/pelagos_v10_irish_sea_1_wreck.geojson" download>Download GeoJSON</a><a href="index.html#map">← Back to Global Map (243)</a></div>
+
+  
   <div class="hero">
     <div class="meta">Pelagos v10.0 · Theater 6 Complete · Operation Irish Sea, Bristol Channel &amp; Welsh Coast (UKHO) · Research by Michael Sechrest</div>
     <h1>Operation Irish Sea, Bristol Channel &amp; Welsh Coast (UKHO) — Exhausted Attribution Dossier</h1>
@@ -56,7 +89,7 @@
     <strong>Theater Saturation &amp; Falsification Discipline:</strong> The Irish Sea, Bristol Channel, and Welsh Coast represent the most heavily diver-identified and hydrographically surveyed maritime corridor in the British Isles (902 UKHO wrecks already named or partially named; 28 additional offshore contacts resolved by INFOMAR in Theater 1 and locked out via 0.5 nm spatial deduplication). Across 7 iterative Sinkhorn-Knopp passes over the remaining 200 prime unidentified UKHO wrecks and 674 unresolved WW1/WW2 losses, <strong>106 candidates (IS-R1 – IS-R106)</strong> were systematically falsified — including two-wreck spatial degeneracy off Strumble Head (<em>UKHO_94438</em> vs. <em>UKHO_93302</em> for <em>MV Heenvliet</em>), a chronological impossibility on <em>UKHO_12137</em>, a Wikipedia latitude error on <em>SS Romeo</em>, and wrecks already confirmed by divers or offshore wind UXO surveys (<em>SS Ardbeg</em>, <em>SS Linda Blanche</em>, <em>RFA Vitol</em>, <em>Murielle</em>). Exactly <strong>1 high-certainty unnamed UKHO wreck (UKHO_5086 → SS Hartdale)</strong> survived every falsification gate and achieved independent blind corroboration with Unpath'd Waters / Archaeology Data Service.
   </div>
   <h2>1. Verified Irish Sea, Bristol Channel &amp; Welsh Coast Attribution (1 Strictly Unique Wreck)</h2>
-  <table><thead><tr><th style="width:2.5%;">#</th><th style="width:8.5%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:35%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:2.5%;">#</th><th style="width:8.5%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:35%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
   <tbody><tr>
       <td class="num">1</td>
       <td class="mono">UKHO_5086</td>
@@ -65,9 +98,9 @@
       <td>100.0 m LOA · H 12.0 m<br><span class="sub">Archival: 100.5 m LOA</span></td>
       <td class="num"><strong>0.833</strong><br><span class="sub">LL +0.16</span><br><span class="sub">IGRF —</span></td>
       <td class="notes">British cargo steamer (3,839 GRT, built 1910, Trechmann SS Co., ~100.5 m LOA) carrying coal from Glasgow to Alexandria, torpedoed 13 March 1915 by SM U-27 off South Rock (54°25&#x27;N, 05°08&#x27;W) with 2 lives lost. Unnamed UKHO_5086 (HMS Beagle 1999 DGPS HI 821: 100 m long, 12 m high, intact on its side in 110 m depth; 1945 AUBD 318/17 gave off oil) lies 2.02 nm SSW (-0.5% length match) and independently corroborates Unpath&#x27;d Waters / Archaeology Data Service attribution of UKHO_5086 to SS Hartdale.</td>
-    </tr></tbody></table>
+    </tr></tbody></table></div>
   <h2>2. Red-Team Falsification Log (106 Rejected Candidates · IS-R1 – IS-R106)</h2>
-  <table><thead><tr><th style="width:6.5%;">ID</th><th style="width:9.5%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:19%;">Falsification Method</th><th style="width:49%;">Reason &amp; Primary Evidence</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:6.5%;">ID</th><th style="width:9.5%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:19%;">Falsification Method</th><th style="width:49%;">Reason &amp; Primary Evidence</th></tr></thead>
   <tbody><tr>
       <td class="mono">IS-R1</td>
       <td class="mono">UKHO_98467</td>
@@ -704,5 +737,6 @@
       <td><strong>SS Strathcarron</strong></td>
       <td><span class="tag">Severe length mismatch (-36.7%</span></td>
       <td class="notes">48.1x14.5 m multibeam vs 4,347 GRT ~114 m collier SS Strathcarron), 14.75 nm offset, and -5.56 margin LL</td>
-    </tr></tbody></table>
+    </tr></tbody></table></div>
+</div><!-- /pelagos-subpage-wrap -->
 </body></html>

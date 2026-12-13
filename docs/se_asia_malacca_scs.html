@@ -20,27 +20,60 @@
   .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
   @media print { .nav-bar { display: none; } body { padding: 0; } }
-</style></head>
-<body>
-  <div class="nav-bar">
-    <a href="index.html">← Pelagos Portal (154 IW)</a>
-    <a href="western_approaches.html">Western Approaches (33)</a>
-    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
-    <a href="north_sea.html">North Sea (18)</a>
-    <a href="northern_isles.html">Northern Isles (20)</a>
-    <a href="irish_sea.html">Irish Sea (1)</a>
-    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
-    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
-    <a href="skagerrak_norway.html">Skagerrak &amp; Norway (1)</a>
-    <a href="iberian_gibraltar.html">Iberian &amp; Gibraltar (0)</a>
-    <a href="us_east_coast.html">US East Coast (0)</a>
-    <a href="central_eastern_med.html">Central &amp; Eastern Med (1)</a>
-    <a href="baltic_sea.html">Baltic Sea (0)</a>
-    <a href="se_asia_malacca_scs.html" style="color:#c9a24b;text-decoration:underline;">SE Asia &amp; SCS (1)</a>
-    <a href="data/Pelagos_v18_Operation_SE_Asia_Malacca_SCS_Dossier.pdf">Download PDF</a>
-    <a href="data/pelagos_v18_se_asia_malacca_scs_1_wreck.geojson">GeoJSON</a>
-    <a href="data/pelagos_v18_se_asia_malacca_scs_1_wreck.csv">CSV</a>
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#c9a24b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">PELAGOS</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Wrecks</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#map">Global Map</a>
+      <a class="pelagos-hide-sm" href="index.html#theaters">14 Theaters</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Registry (243)</a>
+      <a class="pelagos-hide-sm" href="index.html#methodology">Method</a>
+      <a class="pelagos-hide-sm" href="index.html#plates">Plates (36)</a>
+      <details class="pelagos-dropdown">
+        <summary>Theaters (14) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+        <a href="index.html#map"><span>1. Irish Waters</span><span class="t-badge">154</span></a>
+        <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33</span></a>
+        <a href="channel_dover.html"><span>3. Channel &amp; Dover</span><span class="t-badge">11</span></a>
+        <a href="north_sea.html"><span>4. North Sea</span><span class="t-badge">18</span></a>
+        <a href="northern_isles.html"><span>5. Northern Isles</span><span class="t-badge">20</span></a>
+        <a href="irish_sea.html"><span>6. Irish Sea</span><span class="t-badge">1</span></a>
+        <a href="bay_of_biscay.html"><span>7. Bay of Biscay</span><span class="t-badge">2</span></a>
+        <a href="dutch_german_bight.html"><span>8. Dutch &amp; German Bight</span><span class="t-badge">1</span></a>
+        <a href="skagerrak_norway.html"><span>9. Skagerrak &amp; Norway</span><span class="t-badge">1</span></a>
+        <a href="iberian_gibraltar.html"><span>10. Iberian &amp; Gibraltar</span><span class="t-badge">Null</span></a>
+        <a href="us_east_coast.html"><span>11. US East Coast</span><span class="t-badge">Null</span></a>
+        <a href="central_eastern_med.html"><span>12. Central &amp; Eastern Med</span><span class="t-badge">1</span></a>
+        <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">Null</span></a>
+        <a href="se_asia_malacca_scs.html" class="active-theater"><span>14. SE Asia &amp; SCS</span><span class="t-badge">1</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn pelagos-hide-sm" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
+</header>
+<script>(function(){document.addEventListener('click',function(e){document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){d.removeAttribute('open');});});})();</script>
+<div class="pelagos-subpage-wrap">
+<div class="pelagos-subpage-dl"><a class="gold" href="data/Pelagos_v18_Operation_SE_Asia_Malacca_SCS_Dossier.pdf" target="_blank" rel="noopener">Download PDF Dossier</a><a href="data/pelagos_v18_se_asia_malacca_scs_1_wreck.csv" download>Download CSV</a><a href="data/pelagos_v18_se_asia_malacca_scs_1_wreck.geojson" download>Download GeoJSON</a><a href="index.html#map">← Back to Global Map (243)</a></div>
+
+  
   <div class="hero">
     <div class="meta">Pelagos v18.0 · Theater 14 Complete · Operation Southeast Asia, Malacca Strait &amp; South China Sea (UKHO) · Research by Michael Sechrest</div>
     <h1>Operation Southeast Asia, Malacca Strait &amp; South China Sea (UKHO) — Exhausted Attribution Dossier</h1>
@@ -56,7 +89,7 @@
     <strong>Java Sea Pipeline-Survey Discovery &amp; Falsification Audit:</strong> Across Southeast Asia, the Malacca Strait, Java Sea, and South China Sea (-10.0°S to 25.0°N, 95.0°–126.0°E), UKHO ADMIRALTY holds 1,667 known live wrecks and 2,964 unnamed live wrecks, of which 62 carry measured sonar lengths (L ≥ 20 m, depth ≥ 15 m). Across 2 Sinkhorn-Knopp passes and a full ≤ 5.0 nm exact-coordinate diagnostic against 1,519 WW1/WW2 regional losses (1,463 unresolved), <strong>5 candidates (SEA-R1 – SEA-R5)</strong> were falsified — including already-located <em>HNLMS O 16</em>, a 1996 Nongsa sinking (<em>UKHO_46167</em>), and a 1926 pre-WW2 Subic Bay obstruction (<em>UKHO_69110</em>). Exactly <strong>1 gold-standard Tier 1 WW2 wreck</strong> survived every falsification gate: <strong>UKHO_64565 → Japanese tanker <em>MV Hosei Maru</em> (ex-Dutch Shell tanker <em>MV Poseidon</em>)</strong>, sunk on 10 April 1945 by Dutch submarine <em>HNLMS O 19</em> north of Batavia, matching to <strong>-0.8% length</strong> (58.0 vs. 58.46 m), <strong>-2.9% beam</strong> (9.0 vs. 9.27 m), <strong>2.83 nm</strong> offset, Sinkhorn <strong>P = 0.715 (LL +2.17)</strong>, with zero other unnamed UKHO wrecks within 15 nm and zero other WW1/WW2 losses within 17.4 nm.
   </div>
   <h2>1. Verified Southeast Asia &amp; South China Sea Attribution (1 Strictly Unique Wreck)</h2>
-  <table><thead><tr><th style="width:2.5%;">#</th><th style="width:9%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16.5%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / Fit</th><th style="width:34%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:2.5%;">#</th><th style="width:9%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16.5%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / Fit</th><th style="width:34%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
   <tbody><tr>
   <td class="num">1</td><td class="mono">UKHO_64565</td>
   <td><strong>MV Hosei Maru (ex-MV Poseidon)</strong><br><span class="sub">WW2 · 1945-04-10 · Japan (ex-Netherlands Shell tanker) · Coastal motor tanker (696 GRT)</span></td>
@@ -64,9 +97,9 @@
   <td>58.0 × 9.0 m (BP Indonesia 2004 pipeline survey; upright, intact, 12+ m masts)<br><span class="sub">Archival: 58.46 × 9.27 m (696 GRT · Werkspoor 1914)</span></td>
   <td class="num"><strong>0.715</strong><br><span class="sub">LL +2.17 · Tier 1</span><br><span class="sub">L -0.8% · W -2.9%</span></td>
   <td class="notes">696 GRT Japanese coastal motor tanker Hosei Maru (built 1914 by Werkspoor N.V., Amsterdam as Dutch Shell tanker MV Poseidon; scuttled at Tjilatjap 6 March 1942, salvaged by IJN 1943; registered 58.46 × 9.27 × 3.71 m, dual-shaft Werkspoor diesels). En route Singapore–Batavia–Balikpapan with 400 tons of drummed paraffin and 39 passengers, intercepted on 10 April 1945 north of Batavia by Dutch submarine HNLMS O 19 (Lt. J. F. Drijfhout van Hooff) and sunk by 86 × 8.8 cm deck-gun shells after two bow torpedoes passed beneath her shallow hull (RN Submarine Museum / Cressman chronology fix: 05°25&#x27;S, 106°39&#x27;E). Unnamed UKHO_64565 (05°24.700&#x27;S, 106°36.178&#x27;E, 32 m depth, discovered by BP Indonesia during 20-inch ZUI–PCP pipeline inspection in May 2004, NM 3093/04, &#x27;UPRIGHT, INTACT, HT 12MTRS PLUS TO TOP OF MASTS&#x27;) measures 58.0 × 9.0 m (-0.8% length, -2.9% beam), lies 2.83 nm due west (276.0°; IGRF-14 +1.43°; Sinkhorn P = 0.715, LL +2.17), with zero other prime unnamed UKHO wrecks within 15 nm, zero known wrecks within 12 nm, and zero other WW1/WW2 losses within 17.4 nm.</td>
-</tr></tbody></table>
+</tr></tbody></table></div>
   <h2>2. Red-Team Falsification Log (5 Rejected Candidates · SEA-R1 – SEA-R5)</h2>
-  <table><thead><tr><th style="width:6.5%;">ID</th><th style="width:11%;">UKHO ID</th><th style="width:18%;">Candidate Vessel(s)</th><th style="width:19.5%;">Falsification Method</th><th style="width:45%;">Reason &amp; Primary Evidence</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:6.5%;">ID</th><th style="width:11%;">UKHO ID</th><th style="width:18%;">Candidate Vessel(s)</th><th style="width:19.5%;">Falsification Method</th><th style="width:45%;">Reason &amp; Primary Evidence</th></tr></thead>
   <tbody><tr>
   <td class="mono">SEA-R1</td><td class="mono">UKHO_65483</td>
   <td><strong>HNLMS O 16</strong></td>
@@ -92,6 +125,7 @@
   <td><strong>Heikai Maru / SS Zuisho Maru</strong></td>
   <td><span class="tag">Harbor-Approach Multi-Loss Ambiguity</span></td>
   <td class="notes">UKHO_46524 (55 × 10 m, 20 m depth off Lamma Island, Hong Kong Survey 166) sits 3.67–4.53 nm from multiple overlapping Hong Kong WW2 losses (Heikai Maru, Zuisho Maru) with no vessel-specific corroboration.</td>
-</tr></tbody></table>
+</tr></tbody></table></div>
+</div><!-- /pelagos-subpage-wrap -->
 </body>
 </html>

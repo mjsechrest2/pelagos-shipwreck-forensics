@@ -20,26 +20,60 @@
   .sub { color: #5b6b7c; font-size: 7pt; } .notes { font-size: 7.3pt; color: #243447; }
   .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.8pt; font-weight: 600; }
   .page-break { page-break-before: always; }
-</style></head>
-<body>
-  <div class="nav-bar">
-    <a href="index.html">← Pelagos Portal (154 IW)</a>
-    <a href="western_approaches.html">Western Approaches (33)</a>
-    <a href="channel_dover.html" style="color:#c9a24b;text-decoration:underline;">Channel &amp; Dover (11)</a>
-    <a href="north_sea.html">North Sea (18)</a>
-    <a href="northern_isles.html">Northern Isles (20)</a>
-    <a href="irish_sea.html">Irish Sea (1)</a>
-    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
-    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
-    <a href="skagerrak_norway.html">Skagerrak &amp; Norway (1)</a>
-    <a href="iberian_gibraltar.html">Iberian &amp; Gibraltar (0)</a>
-    <a href="us_east_coast.html">US East Coast (0)</a>
-    <a href="central_eastern_med.html">Central &amp; Eastern Med (1)</a>
-    <a href="baltic_sea.html">Baltic Sea (0)</a>
-    <a href="se_asia_malacca_scs.html">SE Asia &amp; SCS (1)</a>
-    <a href="data/pelagos_v7_channel_dover_11_wrecks.geojson">GeoJSON</a>
-    <a href="data/pelagos_v7_channel_dover_11_wrecks.csv">CSV</a>
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#c9a24b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">PELAGOS</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Wrecks</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#map">Global Map</a>
+      <a class="pelagos-hide-sm" href="index.html#theaters">14 Theaters</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Registry (243)</a>
+      <a class="pelagos-hide-sm" href="index.html#methodology">Method</a>
+      <a class="pelagos-hide-sm" href="index.html#plates">Plates (36)</a>
+      <details class="pelagos-dropdown">
+        <summary>Theaters (14) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+        <a href="index.html#map"><span>1. Irish Waters</span><span class="t-badge">154</span></a>
+        <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33</span></a>
+        <a href="channel_dover.html" class="active-theater"><span>3. Channel &amp; Dover</span><span class="t-badge">11</span></a>
+        <a href="north_sea.html"><span>4. North Sea</span><span class="t-badge">18</span></a>
+        <a href="northern_isles.html"><span>5. Northern Isles</span><span class="t-badge">20</span></a>
+        <a href="irish_sea.html"><span>6. Irish Sea</span><span class="t-badge">1</span></a>
+        <a href="bay_of_biscay.html"><span>7. Bay of Biscay</span><span class="t-badge">2</span></a>
+        <a href="dutch_german_bight.html"><span>8. Dutch &amp; German Bight</span><span class="t-badge">1</span></a>
+        <a href="skagerrak_norway.html"><span>9. Skagerrak &amp; Norway</span><span class="t-badge">1</span></a>
+        <a href="iberian_gibraltar.html"><span>10. Iberian &amp; Gibraltar</span><span class="t-badge">Null</span></a>
+        <a href="us_east_coast.html"><span>11. US East Coast</span><span class="t-badge">Null</span></a>
+        <a href="central_eastern_med.html"><span>12. Central &amp; Eastern Med</span><span class="t-badge">1</span></a>
+        <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">Null</span></a>
+        <a href="se_asia_malacca_scs.html"><span>14. SE Asia &amp; SCS</span><span class="t-badge">1</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn pelagos-hide-sm" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
+</header>
+<script>(function(){document.addEventListener('click',function(e){document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.pelagos-dropdown[open]').forEach(function(d){d.removeAttribute('open');});});})();</script>
+<div class="pelagos-subpage-wrap">
+<div class="pelagos-subpage-dl"><a href="data/pelagos_v7_channel_dover_11_wrecks.csv" download>Download CSV</a><a href="data/pelagos_v7_channel_dover_11_wrecks.geojson" download>Download GeoJSON</a><a href="index.html#map">← Back to Global Map (243)</a></div>
+
+  
   <div class="hero">
     <div class="meta">Pelagos v7.0 · Theater 3 Exhaustion Release · Operation Channel &amp; Dover Strait (UKHO) · Research by Michael Sechrest</div>
     <h1>Operation Channel &amp; Dover Strait (UKHO) — Master Attribution Dossier (Batches 1–2)</h1>
@@ -52,7 +86,7 @@
     <div class="kpi gold"><div class="val">240</div><div class="lbl">Combined 8-Theater Wrecks (154 IW + 33 WA + 11 EC + 18 NS + 20 NI + 1 IS + 2 BB + 1 DB)</div></div>
   </div>
   <h2>1. Complete Verified Eastern Channel &amp; Dover Strait Attributions — 11 Strictly Unique Wrecks</h2>
-  <table><thead><tr><th style="width:2.5%;">#</th><th style="width:3.5%;">Batch</th><th style="width:8%;">UKHO ID</th><th style="width:17%;">Vessel &amp; Loss Details</th><th style="width:10%;">Position &amp; Depth</th><th style="width:19%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:31%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:2.5%;">#</th><th style="width:3.5%;">Batch</th><th style="width:8%;">UKHO ID</th><th style="width:17%;">Vessel &amp; Loss Details</th><th style="width:10%;">Position &amp; Depth</th><th style="width:19%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:31%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
   <tbody><tr>
       <td class="num">1</td><td class="num">B1</td><td class="mono">UKHO_24278</td>
       <td><strong>HMS Computator</strong><br><span class="sub">WW2 · 1945-01-21 · Collision (HMS Vanoc) · GRT 286</span></td>
@@ -130,10 +164,10 @@
       <td>80.0 m (h=10.0 m, French chart 6857)<br><span class="sub">Archival: British cargo ship (~80–95 m)</span></td>
       <td class="num"><strong>0.475</strong><br><span class="sub">LL -1.81</span><br><span class="sub">IGRF +3.93 nm</span></td>
       <td class="notes">+3.93 nm IGRF-14 geomagnetic gain (log BF +2.18, 9.27 nm fix from 16 nm NE Cape Barfleur bearing); 80 m hull standing 10 m proud.</td>
-    </tr></tbody></table>
+    </tr></tbody></table></div>
   <div class="page-break"></div>
   <h2>2. Transparent Red-Team Falsification Ledger — 22 Rejected Candidates (EC-R1 – EC-R22)</h2>
-  <table><thead><tr><th style="width:7%;">Ref ID</th><th style="width:4.5%;">Batch</th><th style="width:9%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:14.5%;">Falsification Mode</th><th style="width:49%;">Evidence &amp; Rationale</th></tr></thead>
+  <div class="pelagos-table-scroll"><table><thead><tr><th style="width:7%;">Ref ID</th><th style="width:4.5%;">Batch</th><th style="width:9%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:14.5%;">Falsification Mode</th><th style="width:49%;">Evidence &amp; Rationale</th></tr></thead>
   <tbody><tr>
       <td class="mono">EC-R1</td><td class="num">B1</td><td class="mono">UKHO_20823</td>
       <td><strong>FV Rhodora</strong></td><td><span class="tag">Scale Discrepancy</span></td>
@@ -206,5 +240,6 @@
       <td class="mono">EC-R18</td><td class="num">B2</td><td class="mono">UKHO_19797</td>
       <td><strong>SS Øiekast</strong></td><td><span class="tag">Chronological / Oil</span></td>
       <td class="notes">UKHO log (H0121/45, March 1945) records &#x27;GAVE OFF OIL&#x27;, refuting a 1917 coal-fired WW1 coaster.</td>
-    </tr><tr><td class="mono">EC-R19</td><td class="num">B2</td><td class="mono">UKHO_65500</td><td><strong>SS Spaarndam</strong></td><td><span class="tag">Scale Discrepancy</span></td><td class="notes">25.0 × 7.0 m intact wreck is 5× too small for the 8,857 GRT Holland-America liner SS Spaarndam.</td></tr><tr><td class="mono">EC-R20</td><td class="num">B2</td><td class="mono">UKHO_18794</td><td><strong>SV Benita</strong></td><td><span class="tag">Magnetometer Refutation</span></td><td class="notes">UKHO HI 533 magnetometer reading (~490 tons ferrous content) refutes a small wooden schooner.</td></tr><tr><td class="mono">EC-R21</td><td class="num">B2</td><td class="mono">UKHO_23844</td><td><strong>SS Arthur Capel</strong></td><td><span class="tag">Scale Discrepancy</span></td><td class="notes">1998 French Wreck Records measure 27 × 11 m — too small for a WW1 cargo steamer.</td></tr><tr><td class="mono">EC-R22</td><td class="num">B2</td><td class="mono">UKHO_23686</td><td><strong>SS Credo</strong></td><td><span class="tag">Chronological Refutation</span></td><td class="notes">UKHO log (H02901/44, 2 Sept 1944) documents a WW2 1944 sinking, refuting the 1916 WW1 coaster.</td></tr></tbody></table>
+    </tr><tr><td class="mono">EC-R19</td><td class="num">B2</td><td class="mono">UKHO_65500</td><td><strong>SS Spaarndam</strong></td><td><span class="tag">Scale Discrepancy</span></td><td class="notes">25.0 × 7.0 m intact wreck is 5× too small for the 8,857 GRT Holland-America liner SS Spaarndam.</td></tr><tr><td class="mono">EC-R20</td><td class="num">B2</td><td class="mono">UKHO_18794</td><td><strong>SV Benita</strong></td><td><span class="tag">Magnetometer Refutation</span></td><td class="notes">UKHO HI 533 magnetometer reading (~490 tons ferrous content) refutes a small wooden schooner.</td></tr><tr><td class="mono">EC-R21</td><td class="num">B2</td><td class="mono">UKHO_23844</td><td><strong>SS Arthur Capel</strong></td><td><span class="tag">Scale Discrepancy</span></td><td class="notes">1998 French Wreck Records measure 27 × 11 m — too small for a WW1 cargo steamer.</td></tr><tr><td class="mono">EC-R22</td><td class="num">B2</td><td class="mono">UKHO_23686</td><td><strong>SS Credo</strong></td><td><span class="tag">Chronological Refutation</span></td><td class="notes">UKHO log (H02901/44, 2 Sept 1944) documents a WW2 1944 sinking, refuting the 1916 WW1 coaster.</td></tr></tbody></table></div>
+</div><!-- /pelagos-subpage-wrap -->
 </body></html>
