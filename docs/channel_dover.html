@@ -3,7 +3,10 @@
 <head><meta charset="utf-8"><title>Pelagos v7.0 — Operation Channel &amp; Dover Strait (UKHO)</title>
 <style>
   @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v7.0 · Operation Channel & Dover Strait (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; font-size: 8.5pt; line-height: 1.35; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.5pt; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 14px; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
   .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
   .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
   .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
@@ -19,6 +22,18 @@
   .page-break { page-break-before: always; }
 </style></head>
 <body>
+  <div class="nav-bar">
+    <a href="index.html">← Pelagos Portal (154 IW)</a>
+    <a href="western_approaches.html">Western Approaches (33)</a>
+    <a href="channel_dover.html" style="color:#c9a24b;text-decoration:underline;">Channel &amp; Dover (11)</a>
+    <a href="north_sea.html">North Sea (18)</a>
+    <a href="northern_isles.html">Northern Isles (20)</a>
+    <a href="irish_sea.html">Irish Sea (1)</a>
+    <a href="bay_of_biscay.html">Bay of Biscay (2)</a>
+    <a href="dutch_german_bight.html">Dutch &amp; German Bight (1)</a>
+    <a href="data/pelagos_v7_channel_dover_11_wrecks.geojson">GeoJSON</a>
+    <a href="data/pelagos_v7_channel_dover_11_wrecks.csv">CSV</a>
+  </div>
   <div class="hero">
     <div class="meta">Pelagos v7.0 · Theater 3 Exhaustion Release · Operation Channel &amp; Dover Strait (UKHO) · Research by Michael Sechrest</div>
     <h1>Operation Channel &amp; Dover Strait (UKHO) — Master Attribution Dossier (Batches 1–2)</h1>
