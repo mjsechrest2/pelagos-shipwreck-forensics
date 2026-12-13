@@ -698,5 +698,33 @@
     "gsi_num": "205",
     "lat": 52.3459,
     "lon": -5.7824
+  },
+  {
+    "ship_name": "SS Canova",
+    "norm_name": "canova",
+    "gsi_num": "377",
+    "lat": 51.7819,
+    "lon": -7.4062
+  },
+  {
+    "ship_name": "SV Jewel",
+    "norm_name": "jewel",
+    "gsi_num": "432",
+    "lat": 51.9432,
+    "lon": -6.2412
+  },
+  {
+    "ship_name": "SS Westbury",
+    "norm_name": "westbury",
+    "gsi_num": "367",
+    "lat": 51.2742,
+    "lon": -9.2499
+  },
+  {
+    "ship_name": "FV Guard",
+    "norm_name": "guard",
+    "gsi_num": "572",
+    "lat": 51.8881,
+    "lon": -6.7217
   }
 ]
