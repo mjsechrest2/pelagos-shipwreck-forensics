@@ -994,5 +994,57 @@
     "attacker": "U-70",
     "grade": "B+",
     "batch": 31
+  },
+  {
+    "gsi_id": "GSI_56",
+    "ship_name": "MV Saint Germain",
+    "era": "WW2",
+    "date": "1940-11-17",
+    "lat": 55.65261,
+    "lon": -8.68069,
+    "depth_m": 92.4,
+    "len_m": 60.0,
+    "attacker": "U-137",
+    "grade": "A",
+    "batch": 32
+  },
+  {
+    "gsi_id": "GSI_660",
+    "ship_name": "SS Poseidon",
+    "era": "WW1",
+    "date": "1917-03-25",
+    "lat": 52.421006056,
+    "lon": -5.4055153,
+    "depth_m": 83.1,
+    "len_m": 88.2,
+    "attacker": "UC-65",
+    "grade": "A",
+    "batch": 32
+  },
+  {
+    "gsi_id": "GSI_477",
+    "ship_name": "SS Dartmoor",
+    "era": "WW1",
+    "date": "1917-05-27",
+    "lat": 51.138292336,
+    "lon": -8.664171436,
+    "depth_m": 96.2,
+    "len_m": 68.0,
+    "attacker": "UC-50",
+    "grade": "B+",
+    "batch": 32
+  },
+  {
+    "gsi_id": "GSI_26",
+    "ship_name": "SS Santa Amalia",
+    "era": "WW1",
+    "date": "1917-12-28",
+    "lat": 55.86006,
+    "lon": -7.26503,
+    "depth_m": 60.5,
+    "len_m": 79.0,
+    "attacker": "U-19",
+    "grade": "B+",
+    "batch": 32
   }
 ]
