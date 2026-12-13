@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pelagos_v10_Operation_Irish_Sea",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.11592,
+          54.38472
+        ]
+      },
+      "properties": {
+        "wreck_id": "UKHO_5086",
+        "ship_name": "SS Hartdale",
+        "era": "WW1",
+        "date": "1915-03-13",
+        "attacker": "U-27",
+        "grt": 3839,
+        "vessel_type": "cargo ship",
+        "depth_m": 110.0,
+        "length_m": 100.0,
+        "width_m": null,
+        "height_m": 12.0,
+        "archival_loa_m": 100.5,
+        "archival_beam_m": null,
+        "posterior": 0.833,
+        "margin_ll": 0.16,
+        "min_dist_nm": 2.02,
+        "best_mode": "reported_coord",
+        "mag_gain_nm": 0.0,
+        "log_bf": 0.0,
+        "landmark": "South Rock (County Down)",
+        "verdict_note": "British cargo steamer (3,839 GRT, built 1910, Trechmann SS Co., ~100.5 m LOA) carrying coal from Glasgow to Alexandria, torpedoed 13 March 1915 by SM U-27 off South Rock (54\u00b025'N, 05\u00b008'W) with 2 lives lost. Unnamed UKHO_5086 (HMS Beagle 1999 DGPS HI 821: 100 m long, 12 m high, intact on its side in 110 m depth; 1945 AUBD 318/17 gave off oil) lies 2.02 nm SSW (-0.5% length match) and independently corroborates Unpath'd Waters / Archaeology Data Service attribution of UKHO_5086 to SS Hartdale.",
+        "sonar_dim": "100.0 m LOA \u00b7 H 12.0 m",
+        "archival_dim": "100.5 m LOA"
+      }
+    }
+  ]
+}

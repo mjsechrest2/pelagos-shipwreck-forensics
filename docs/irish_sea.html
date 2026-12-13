@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v10.0 — Operation Irish Sea, Bristol Channel &amp; Welsh Coast (UKHO)</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v10.0 · Operation Irish Sea, Bristol Channel & Welsh Coast (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.5pt; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 14px; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style></head>
+<body>
+  <div class="nav-bar">
+    <a href="index.html">← Pelagos Portal</a>
+    <a href="northern_isles.html">Northern Isles (20)</a>
+    <a href="north_sea.html">North Sea (18)</a>
+    <a href="channel_dover.html">Channel &amp; Dover (11)</a>
+    <a href="western_approaches.html">Western Approaches (35)</a>
+    <a href="data/Pelagos_v10_Operation_Irish_Sea_Dossier.pdf">Download PDF</a>
+    <a href="data/pelagos_v10_irish_sea_1_wreck.geojson">GeoJSON</a>
+    <a href="data/pelagos_v10_irish_sea_1_wreck.csv">CSV</a>
+  </div>
+  <div class="hero">
+    <div class="meta">Pelagos v10.0 · Theater 6 Complete · Operation Irish Sea, Bristol Channel &amp; Welsh Coast (UKHO) · Research by Michael Sechrest</div>
+    <h1>Operation Irish Sea, Bristol Channel &amp; Welsh Coast (UKHO) — Exhausted Attribution Dossier</h1>
+    <div class="subtitle">UKHO ADMIRALTY Global Wrecks &amp; Obstructions (51.5°–55.0°N, 6.5°W–2.0°W, 0.5 nm INFOMAR spatial dedup) · 200 Active Prime Unidentified Targets Screened · 0 Viable P ≥ 0.50 Targets Remaining</div>
+  </div>
+  <div class="kpis">
+    <div class="kpi gold"><div class="val">1</div><div class="lbl">Verified UKHO Wreck (1 WW1 · 0 WW2)</div></div>
+    <div class="kpi"><div class="val">106</div><div class="lbl">Red-Team Rejections (IS-R1 – IS-R106)</div></div>
+    <div class="kpi gold"><div class="val">240</div><div class="lbl">Combined 6-Theater Wrecks (155 IW + 35 WA + 11 EC + 18 NS + 20 NI + 1 IS)</div></div>
+    <div class="kpi"><div class="val">0</div><div class="lbl">Remaining P ≥ 0.50 Candidates (100% Exhausted)</div></div>
+  </div>
+  <div class="note-box">
+    <strong>Theater Saturation &amp; Falsification Discipline:</strong> The Irish Sea, Bristol Channel, and Welsh Coast represent the most heavily diver-identified and hydrographically surveyed maritime corridor in the British Isles (902 UKHO wrecks already named or partially named; 28 additional offshore contacts resolved by INFOMAR in Theater 1 and locked out via 0.5 nm spatial deduplication). Across 7 iterative Sinkhorn-Knopp passes over the remaining 200 prime unidentified UKHO wrecks and 674 unresolved WW1/WW2 losses, <strong>106 candidates (IS-R1 – IS-R106)</strong> were systematically falsified — including two-wreck spatial degeneracy off Strumble Head (<em>UKHO_94438</em> vs. <em>UKHO_93302</em> for <em>MV Heenvliet</em>), a chronological impossibility on <em>UKHO_12137</em>, a Wikipedia latitude error on <em>SS Romeo</em>, and wrecks already confirmed by divers or offshore wind UXO surveys (<em>SS Ardbeg</em>, <em>SS Linda Blanche</em>, <em>RFA Vitol</em>, <em>Murielle</em>). Exactly <strong>1 high-certainty unnamed UKHO wreck (UKHO_5086 → SS Hartdale)</strong> survived every falsification gate and achieved independent blind corroboration with Unpath'd Waters / Archaeology Data Service.
+  </div>
+  <h2>1. Verified Irish Sea, Bristol Channel &amp; Welsh Coast Attribution (1 Strictly Unique Wreck)</h2>
+  <table><thead><tr><th style="width:2.5%;">#</th><th style="width:8.5%;">UKHO ID</th><th style="width:18%;">Vessel &amp; Loss Details</th><th style="width:11%;">Position &amp; Depth</th><th style="width:16%;">Sonar vs. Archival Dimensions</th><th style="width:9%;">Posterior / LL</th><th style="width:35%;">Forensic Basis &amp; Archival Verification</th></tr></thead>
+  <tbody><tr>
+      <td class="num">1</td>
+      <td class="mono">UKHO_5086</td>
+      <td><strong>SS Hartdale</strong><br><span class="sub">WW1 · 1915-03-13 · U-27 · GRT 3,839</span></td>
+      <td class="mono">54.3847°N<br>5.1159°W<br><span class="sub">110.0 m · 2.02 nm</span></td>
+      <td>100.0 m LOA · H 12.0 m<br><span class="sub">Archival: 100.5 m LOA</span></td>
+      <td class="num"><strong>0.833</strong><br><span class="sub">LL +0.16</span><br><span class="sub">IGRF —</span></td>
+      <td class="notes">British cargo steamer (3,839 GRT, built 1910, Trechmann SS Co., ~100.5 m LOA) carrying coal from Glasgow to Alexandria, torpedoed 13 March 1915 by SM U-27 off South Rock (54°25&#x27;N, 05°08&#x27;W) with 2 lives lost. Unnamed UKHO_5086 (HMS Beagle 1999 DGPS HI 821: 100 m long, 12 m high, intact on its side in 110 m depth; 1945 AUBD 318/17 gave off oil) lies 2.02 nm SSW (-0.5% length match) and independently corroborates Unpath&#x27;d Waters / Archaeology Data Service attribution of UKHO_5086 to SS Hartdale.</td>
+    </tr></tbody></table>
+  <h2>2. Red-Team Falsification Log (106 Rejected Candidates · IS-R1 – IS-R106)</h2>
+  <table><thead><tr><th style="width:6.5%;">ID</th><th style="width:9.5%;">UKHO ID</th><th style="width:16%;">Candidate Vessel</th><th style="width:19%;">Falsification Method</th><th style="width:49%;">Reason &amp; Primary Evidence</th></tr></thead>
+  <tbody><tr>
+      <td class="mono">IS-R1</td>
+      <td class="mono">UKHO_98467</td>
+      <td><strong>Strumble</strong></td>
+      <td><span class="tag">Bearing Quadrant Falsification</span></td>
+      <td class="notes">Smack Strumble was scuttled 10 nmi NNE of Strumble Head (52°11&#x27;N, 05°00&#x27;W), whereas UKHO_98467 lies 5.9 nm NW of Strumble Head.</td>
+    </tr><tr>
+      <td class="mono">IS-R2</td>
+      <td class="mono">UKHO_8276</td>
+      <td><strong>MV Alida</strong></td>
+      <td><span class="tag">Material Falsification</span></td>
+      <td class="notes">UKHO_8276 was diver-inspected in 1995 as a wooden vessel encrusted with barnacles (43 × 24 m), falsifying steel motor trawler MV Alida.</td>
+    </tr><tr>
+      <td class="mono">IS-R3</td>
+      <td class="mono">UKHO_8314</td>
+      <td><strong>Murielle</strong></td>
+      <td><span class="tag">Geographic Tow Falsification</span></td>
+      <td class="notes">Drifter Murielle was taken in tow by Ocean Dawn and foundered 3–4 miles W by N of Blackpool Tower (53°49&#x27;N, 03°09&#x27;W), not 10 nm NNW at UKHO_8314.</td>
+    </tr><tr>
+      <td class="mono">IS-R4</td>
+      <td class="mono">UKHO_10022</td>
+      <td><strong>SS Adansi</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">SS Adansi was torpedoed 80 nmi W of Fastnet Rock (50°40&#x27;N, 11°05&#x27;W), not in the Irish Sea (Liverpool destination collision).</td>
+    </tr><tr>
+      <td class="mono">IS-R5</td>
+      <td class="mono">UKHO_79515</td>
+      <td><strong>SS Ant Cassar</strong></td>
+      <td><span class="tag">Length &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_79515 measures 53.7–55.8 m (-41.3% shorter than 3,544 GRT steamer SS Ant Cassar) at 13.54 nm with negative margin (-1.27 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R6</td>
+      <td class="mono">UKHO_9761</td>
+      <td><strong>Johnny Toole</strong></td>
+      <td><span class="tag">Diver Tonnage Falsification</span></td>
+      <td class="notes">UKHO_9761 was classified by HMS Reclaim divers as a 500-ton ship (30 × 7 m), falsifying the 84-ton wooden ketch Johnny Toole.</td>
+    </tr><tr>
+      <td class="mono">IS-R7</td>
+      <td class="mono">UKHO_106919</td>
+      <td><strong>SS Laila</strong></td>
+      <td><span class="tag">Length Falsification</span></td>
+      <td class="notes">UKHO_106919 measures 104.1–109.9 × 14.8 m on 2025/2026 Njord multibeam (+35% oversized vs 1,626 GRT steamer SS Laila ~78 m).</td>
+    </tr><tr>
+      <td class="mono">IS-R8</td>
+      <td class="mono">UKHO_7006</td>
+      <td><strong>SS Birchleaf</strong></td>
+      <td><span class="tag">Non-Sinking &amp; Length Falsification</span></td>
+      <td class="notes">Tanker SS Birchleaf (5,874 GRT, ~122 m) was damaged and towed in (survived WW1), and UKHO_7006 is 60 m (-49% shorter).</td>
+    </tr><tr>
+      <td class="mono">IS-R9</td>
+      <td class="mono">UKHO_9816</td>
+      <td><strong>SS Isabel Monks</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_9816 measures 25.9 × 5.4 m (-46% shorter than coaster SS Isabel Monks) at 11.46 nm.</td>
+    </tr><tr>
+      <td class="mono">IS-R10</td>
+      <td class="mono">UKHO_11727</td>
+      <td><strong>Bellville</strong></td>
+      <td><span class="tag">Size &amp; Survey Falsification</span></td>
+      <td class="notes">UKHO_11727 is a 1979 single-beam 75 m contact (no beam) 8.42 nm from 51°42&#x27;N, 06°19&#x27;W with 0.0 nm IGRF-14 gain, oversized vs 992 GRT barque Bellville (~60 m).</td>
+    </tr><tr>
+      <td class="mono">IS-R11</td>
+      <td class="mono">UKHO_9852</td>
+      <td><strong>MV Hidlefjord</strong></td>
+      <td><span class="tag">Length &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_9852 measures 55 × 12 m (-53.4% shorter than 7,639 GRT tanker MV Hidlefjord) at 10.1 nm with -2.57 LL negative margin.</td>
+    </tr><tr>
+      <td class="mono">IS-R12</td>
+      <td class="mono">UKHO_7024</td>
+      <td><strong>SS Manchester Engineer</strong></td>
+      <td><span class="tag">Geographic &amp; Length Falsification</span></td>
+      <td class="notes">SS Manchester Engineer (4,302 GRT) was sunk 20 nmi W by S of Coningbeg Lightship (52°N), not at 53.45°N (50 m hull, -47.4%).</td>
+    </tr><tr>
+      <td class="mono">IS-R13</td>
+      <td class="mono">UKHO_9779</td>
+      <td><strong>SS Isidoro</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">SS Isidoro was sunk 17 nmi ESE of Tuskar Rock, whereas UKHO_9779 lies 1.82 nm NNE of Tuskar Rock.</td>
+    </tr><tr>
+      <td class="mono">IS-R14</td>
+      <td class="mono">UKHO_94438</td>
+      <td><strong>SS Ardmore</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">SS Ardmore sank 3 nmi S of Great Saltee Island, Co. Wexford (52°04&#x27;N, 06°37&#x27;W), not off Fishguard (55 nm E, destination-name collision).</td>
+    </tr><tr>
+      <td class="mono">IS-R15</td>
+      <td class="mono">UKHO_92386</td>
+      <td><strong>Japanese transport Nako Maru</strong></td>
+      <td><span class="tag">Geographic Theatre Collision</span></td>
+      <td class="notes">Nako Maru was sunk 80 mi NW of Savo Island (Guadalcanal, Pacific), not in the North Channel.</td>
+    </tr><tr>
+      <td class="mono">IS-R16</td>
+      <td class="mono">UKHO_7073</td>
+      <td><strong>SS Antony</strong></td>
+      <td><span class="tag">Geographic &amp; Size Falsification</span></td>
+      <td class="notes">SS Antony was sunk 19 nmi W by N of Coningbeg Lightship (52°N), not at 53.85°N (25 × 25 m small contact).</td>
+    </tr><tr>
+      <td class="mono">IS-R17</td>
+      <td class="mono">UKHO_9733</td>
+      <td><strong>SS Diu</strong></td>
+      <td><span class="tag">Distance &amp; Margin Falsification</span></td>
+      <td class="notes">SS Diu was sunk 4 nmi off Tuskar Rock, whereas UKHO_9733 lies 10 nm SSW (66.7 m, -29.7%, 0.00 LL margin).</td>
+    </tr><tr>
+      <td class="mono">IS-R18</td>
+      <td class="mono">UKHO_97097</td>
+      <td><strong>SS Ardbeg</strong></td>
+      <td><span class="tag">Vessel Type Falsification</span></td>
+      <td class="notes">2021 Clinton Marine multibeam of UKHO_97097 shows a well-preserved vessel with angled stern fishing gantry (modern fishing vessel) at 11.3 nm.</td>
+    </tr><tr>
+      <td class="mono">IS-R19</td>
+      <td class="mono">UKHO_7104</td>
+      <td><strong>SS Setter</strong></td>
+      <td><span class="tag">Geographic Distance Falsification</span></td>
+      <td class="notes">SS Setter was sunk 9 nmi NW of Stranraer (~55°N), 70 nm north of UKHO_7104 (53.88°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R20</td>
+      <td class="mono">UKHO_9904</td>
+      <td><strong>GS U-1302</strong></td>
+      <td><span class="tag">Known-Wreck &amp; Margin Falsification</span></td>
+      <td class="notes">U-1302 (52°19&#x27;N, 05°23&#x27;W) is already identified/dived at her reported sinking position, 9.6 nm N of UKHO_9904 (-1.41 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R21</td>
+      <td class="mono">UKHO_7123</td>
+      <td><strong>Bessy</strong></td>
+      <td><span class="tag">Size &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_7123 measures 69 × 10 m (+43.8% oversized vs coaster Bessy) at 13.4 nm with -1.45 LL negative margin.</td>
+    </tr><tr>
+      <td class="mono">IS-R22</td>
+      <td class="mono">UKHO_7130</td>
+      <td><strong>Daneland</strong></td>
+      <td><span class="tag">Geographic Distance Falsification</span></td>
+      <td class="notes">Trawler Daneland was sunk 30 miles NNW of Rathlin Island (~55.7°N), 100 nm north of UKHO_7130 (53.96°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R23</td>
+      <td class="mono">UKHO_103088</td>
+      <td><strong>GS U-1051</strong></td>
+      <td><span class="tag">Beam &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_103088 is a 62 × 60 m debris scatter at 13.87 nm (-0.56 LL), incompatible with a 6.2 m-beam Type VIIC U-boat.</td>
+    </tr><tr>
+      <td class="mono">IS-R24</td>
+      <td class="mono">UKHO_8306</td>
+      <td><strong>Research</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">Drifter Research was sunk 42 nmi NE of Out Skerries (Shetland, 61°N), not near The Skerries, Anglesey (53.9°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R25</td>
+      <td class="mono">UKHO_11921</td>
+      <td><strong>John G. Walter</strong></td>
+      <td><span class="tag">Margin &amp; Size Falsification</span></td>
+      <td class="notes">UKHO_11921 (42 × 8.6 m) lies 9.12 nm away with near-zero margin (+0.06 LL), oversized for 209 GRT wooden schooner John G. Walter (~33 m).</td>
+    </tr><tr>
+      <td class="mono">IS-R26</td>
+      <td class="mono">UKHO_81135</td>
+      <td><strong>SS London II</strong></td>
+      <td><span class="tag">Geographic Drift Falsification</span></td>
+      <td class="notes">SS London II (1,260 GRT) drifted eastward after bombing and sank 6 nmi SW of Mumbles Head, 18 nm east of UKHO_81135.</td>
+    </tr><tr>
+      <td class="mono">IS-R27</td>
+      <td class="mono">UKHO_80645</td>
+      <td><strong>HMT Loch Shiel</strong></td>
+      <td><span class="tag">Vessel Type &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_80645 is logged by Fugro OSAE as part of a barge at 13.47 nm (-0.48 LL), falsifying naval trawler HMT Loch Shiel.</td>
+    </tr><tr>
+      <td class="mono">IS-R28</td>
+      <td class="mono">UKHO_5245</td>
+      <td><strong>HMT Sealark II</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">HMT Sealark II sank off St John&#x27;s Point, County Donegal (54.57°N, 08.46°W), not St John&#x27;s Point, County Down (54.0°N, 05.6°W).</td>
+    </tr><tr>
+      <td class="mono">IS-R29</td>
+      <td class="mono">UKHO_9804</td>
+      <td><strong>SS Snowdon Ranger</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_9804 measures 67.5 × 12.5 m (-31% shorter than 3,060 GRT SS Snowdon Ranger) and lies 18 nm W of the sinking coordinate.</td>
+    </tr><tr>
+      <td class="mono">IS-R30</td>
+      <td class="mono">UKHO_8292</td>
+      <td><strong>SS Kelvinhead</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">SS Kelvinhead sank 0.75 nmi WSW of Liverpool Bar Lightship, whereas UKHO_8292 (40 × 4 m, -57.9%) lies 14.54 nm away.</td>
+    </tr><tr>
+      <td class="mono">IS-R31</td>
+      <td class="mono">UKHO_5094</td>
+      <td><strong>SS Hartdale</strong></td>
+      <td><span class="tag">Prior Attribution Falsification</span></td>
+      <td class="notes">Unpath&#x27;d Waters / ADS research attributes SS Hartdale (3,839 GRT) to UKHO_5086 (54°19&#x27;N, 05°15&#x27;W, 7 mi SE×E of South Rock), not UKHO_5094.</td>
+    </tr><tr>
+      <td class="mono">IS-R32</td>
+      <td class="mono">UKHO_12160</td>
+      <td><strong>SS Virent</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">SS Virent was torpedoed 38 nmi off the Smalls Lighthouse, whereas UKHO_12160 (130.4 × 19.0 m) lies only 3.65 nm from Smalls.</td>
+    </tr><tr>
+      <td class="mono">IS-R33</td>
+      <td class="mono">UKHO_101492</td>
+      <td><strong>Wave</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">Smack Wave was scuttled 10 nmi SW by W of St Bees Head, whereas UKHO_101492 lies only 0.89 nm from St Bees Head.</td>
+    </tr><tr>
+      <td class="mono">IS-R34</td>
+      <td class="mono">UKHO_9953</td>
+      <td><strong>RFA Vitol</strong></td>
+      <td><span class="tag">Already-Attributed Nearby UKHO Wreck</span></td>
+      <td class="notes">UKHO already attributes RFA Vitol (as &#x27;RAF VITOL (POSSIBLY)&#x27;) to 96 m UKHO_9951 at 52°37.90&#x27;N, 05°04.17&#x27;W (0.11 nm from HMS P55 bubbling oil report), 1.8 nm W of UKHO_9953.</td>
+    </tr><tr>
+      <td class="mono">IS-R35</td>
+      <td class="mono">UKHO_76491</td>
+      <td><strong>SS Kyanite</strong></td>
+      <td><span class="tag">Length &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_76491 measures 71.3–72 × 15 m (+48.5% oversized vs 564 GRT coaster SS Kyanite ~52 m) with negative margin (-0.03 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R36</td>
+      <td class="mono">UKHO_87603</td>
+      <td><strong>HMS Bayano</strong></td>
+      <td><span class="tag">Known-Wreck &amp; Length Falsification</span></td>
+      <td class="notes">HMS Bayano (5,948 GRT, 127 m AMC) is already identified off Corsewall Point, 14.6 nm N of 81.9 m UKHO_87603 (-7.36 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R37</td>
+      <td class="mono">UKHO_57680</td>
+      <td><strong>Wave</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">Smack Wave was scuttled 10 nmi SW by W of St Bees Head, whereas UKHO_57680 (20-26.7 m) lies 3.05 nm NW of St Bees Head.</td>
+    </tr><tr>
+      <td class="mono">IS-R38</td>
+      <td class="mono">UKHO_9779</td>
+      <td><strong>SS Diu</strong></td>
+      <td><span class="tag">Distance &amp; Age Falsification</span></td>
+      <td class="notes">UKHO_9779 lies 1.82 nm NNE of Tuskar Rock and was logged in 1973 as a very old collapsed wreck with a 10 ft boiler, incompatible with 1917 steamer SS Diu sunk 4 nmi off Tuskar.</td>
+    </tr><tr>
+      <td class="mono">IS-R39</td>
+      <td class="mono">UKHO_9761</td>
+      <td><strong>SS Isabel Monks</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">SS Isabel Monks sank 17 nmi off Tuskar Rock, whereas UKHO_9761 lies 4.3 nm SW of Tuskar Rock.</td>
+    </tr><tr>
+      <td class="mono">IS-R40</td>
+      <td class="mono">UKHO_8314</td>
+      <td><strong>MV Alida</strong></td>
+      <td><span class="tag">Length &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_8314 measures 22.0 × 9.2 m (-38.9% shorter than trawler MV Alida) at 7.25 nm with zero margin (+0.00 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R41</td>
+      <td class="mono">UKHO_9816</td>
+      <td><strong>Johnny Toole</strong></td>
+      <td><span class="tag">Distance Falsification</span></td>
+      <td class="notes">Ketch Johnny Toole was sunk 3 nmi S of Tuskar Rock, whereas UKHO_9816 lies 13.55 nm NE (50 m sonar length in 1979).</td>
+    </tr><tr>
+      <td class="mono">IS-R42</td>
+      <td class="mono">UKHO_9733</td>
+      <td><strong>SS Isidoro</strong></td>
+      <td><span class="tag">Bearing &amp; Distance Falsification</span></td>
+      <td class="notes">SS Isidoro was sunk 17 nmi ESE of Tuskar Rock, whereas UKHO_9733 lies 10 nm SSW of Tuskar Rock.</td>
+    </tr><tr>
+      <td class="mono">IS-R43</td>
+      <td class="mono">UKHO_92386</td>
+      <td><strong>SS Tatuha Maru</strong></td>
+      <td><span class="tag">Geographic Theatre Collision</span></td>
+      <td class="notes">SS Tatuha Maru was sunk in the Pacific Ocean 75 mi NW of Truk (Operation Hailstorm), not in the North Channel.</td>
+    </tr><tr>
+      <td class="mono">IS-R44</td>
+      <td class="mono">UKHO_80645</td>
+      <td><strong>Gloriosa</strong></td>
+      <td><span class="tag">Vessel Type &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_80645 is logged as part of a barge (+40.9% oversized vs smack Gloriosa) at 13.27 nm with -1.49 LL negative margin.</td>
+    </tr><tr>
+      <td class="mono">IS-R45</td>
+      <td class="mono">UKHO_11727</td>
+      <td><strong>SS Strathcarron</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">SS Strathcarron (4,347 GRT, ~115 m collier) is far longer than 75 m UKHO_11727 (-35% undersized, 13.11 nm away).</td>
+    </tr><tr>
+      <td class="mono">IS-R46</td>
+      <td class="mono">UKHO_8292</td>
+      <td><strong>Kodan</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">Schooner Kodan was scuttled 50 nmi E of Out Skerries (Shetland, 60°N), not near Anglesey Skerries (53.77°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R47</td>
+      <td class="mono">UKHO_93302</td>
+      <td><strong>SS Ardmore</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">SS Ardmore sank 3 nmi S of Great Saltee Island, Co. Wexford, not off Fishguard (55 nm E, -4.64 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R48</td>
+      <td class="mono">UKHO_5073</td>
+      <td><strong>HMT Sealark II</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">HMT Sealark II sank off St John&#x27;s Point, County Donegal, not St John&#x27;s Point, County Down (-3.54 LL, 14.67 nm).</td>
+    </tr><tr>
+      <td class="mono">IS-R49</td>
+      <td class="mono">UKHO_7104</td>
+      <td><strong>Bessy</strong></td>
+      <td><span class="tag">Length &amp; Type Falsification</span></td>
+      <td class="notes">Bessy was a 60 GRT wooden ketch (~20 m LOA), incompatible with 36 × 10 m hull UKHO_7104.</td>
+    </tr><tr>
+      <td class="mono">IS-R50</td>
+      <td class="mono">UKHO_7006</td>
+      <td><strong>SS Ethelinda</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_7006 measures 60 × 20 m (-36.8% shorter than steamer SS Ethelinda) at 11.29 nm.</td>
+    </tr><tr>
+      <td class="mono">IS-R51</td>
+      <td class="mono">UKHO_7123</td>
+      <td><strong>SS Antony</strong></td>
+      <td><span class="tag">Geographic Distance Falsification</span></td>
+      <td class="notes">SS Antony was sunk 19 nmi W by N of Coningbeg Lightship (52°N), 115 nm south of UKHO_7123 (53.95°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R52</td>
+      <td class="mono">UKHO_7024</td>
+      <td><strong>GS U-1051</strong></td>
+      <td><span class="tag">Beam &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_7024 measures 50 × 13 m (double a Type VIIC submarine&#x27;s 6.2 m beam) at 14.83 nm (-1.83 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R53</td>
+      <td class="mono">UKHO_8306</td>
+      <td><strong>SS Ardbeg</strong></td>
+      <td><span class="tag">Prior Identification Falsification</span></td>
+      <td class="notes">SS Ardbeg (227 GRT) is already identified along the Walney Extension cable route at 54°02.216&#x27;N, 003°45.828&#x27;W, not at UKHO_8306 (53°54.39&#x27;N, 03°30.95&#x27;W).</td>
+    </tr><tr>
+      <td class="mono">IS-R54</td>
+      <td class="mono">UKHO_79515</td>
+      <td><strong>SS Snowdon Ranger</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_79515 measures 53.7–55.8 m (-41.3% shorter than 3,060 GRT SS Snowdon Ranger) and lies 20 nm W of reported sinking coord.</td>
+    </tr><tr>
+      <td class="mono">IS-R55</td>
+      <td class="mono">UKHO_10015</td>
+      <td><strong>RFA Vitol</strong></td>
+      <td><span class="tag">Already-Attributed Nearby Wreck</span></td>
+      <td class="notes">RFA Vitol is already attributed by UKHO at UKHO_9951 (96 m, 52°37.90&#x27;N, 05°04.17&#x27;W), 11.4 nm S of 75 m UKHO_10015 (-0.06 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R56</td>
+      <td class="mono">UKHO_7130</td>
+      <td><strong>Otto</strong></td>
+      <td><span class="tag">Distance &amp; Size Falsification</span></td>
+      <td class="notes">Schooner Otto was sunk 10 nmi SSW of St John&#x27;s Point (54°11&#x27;N, 05°32&#x27;W), 13.67 nm N of 35 × 9 m UKHO_7130.</td>
+    </tr><tr>
+      <td class="mono">IS-R57</td>
+      <td class="mono">UKHO_5245</td>
+      <td><strong>Daneland</strong></td>
+      <td><span class="tag">Geographic Distance Falsification</span></td>
+      <td class="notes">Trawler Daneland was sunk 30 miles NNW of Rathlin Island (~55.7°N), 100 nm north of UKHO_5245 (54.01°N).</td>
+    </tr><tr>
+      <td class="mono">IS-R58</td>
+      <td class="mono">UKHO_10031</td>
+      <td><strong>SS Kyanite</strong></td>
+      <td><span class="tag">Distance &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_10031 (60.9 × 9.6 m, +26.9%) lies 10.09 nm away with negative margin (-0.72 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R59</td>
+      <td class="mono">UKHO_5094</td>
+      <td><strong>SS Mikelis</strong></td>
+      <td><span class="tag">Size &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_5094 measures 104 × 17 m (+18% oversized vs 2,430 GRT SS Mikelis ~88 m) at 8.36 nm with negative margin (-0.25 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R60</td>
+      <td class="mono">UKHO_11814</td>
+      <td><strong>Bellville</strong></td>
+      <td><span class="tag">Distance &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_11814 (51–54 m, -24.9%) lies 11.41 nm SE of 51°42&#x27;N, 06°19&#x27;W with negative margin (-0.15 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R61</td>
+      <td class="mono">UKHO_7004</td>
+      <td><strong>SS Adansi</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">SS Adansi was sunk 80 nmi W of Fastnet Rock (50°40&#x27;N, 11°05&#x27;W), not in the Irish Sea (-3.40 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R62</td>
+      <td class="mono">UKHO_8276</td>
+      <td><strong>Murielle</strong></td>
+      <td><span class="tag">Geographic Tow &amp; Material Falsification</span></td>
+      <td class="notes">Drifter Murielle sank 3–4 mi W by N of Blackpool Tower in tow, and UKHO_8276 is a 43 × 24 m wooden wreck (-0.96 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R63</td>
+      <td class="mono">UKHO_11934</td>
+      <td><strong>John G. Walter</strong></td>
+      <td><span class="tag">Distance &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_11934 (24 × 5 m, -33.3%) lies 11.75 nm away with negative margin (-1.78 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R64</td>
+      <td class="mono">UKHO_11760</td>
+      <td><strong>Wilson</strong></td>
+      <td><span class="tag">Length &amp; Distance Falsification</span></td>
+      <td class="notes">UKHO_11760 measures 21 × 4 m (-41.7% shorter than schooner Wilson) at 8.45 nm.</td>
+    </tr><tr>
+      <td class="mono">IS-R65</td>
+      <td class="mono">UKHO_10028</td>
+      <td><strong>New Design No.2</strong></td>
+      <td><span class="tag">Length &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_10028 measures 58–75 m × 10–13 m (+61% oversized vs schooner New Design No.2) with zero margin (+0.00 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R66</td>
+      <td class="mono">UKHO_99636</td>
+      <td><strong>Research</strong></td>
+      <td><span class="tag">Geographic Landmark Collision</span></td>
+      <td class="notes">Drifter Research was sunk 42 nmi NE of Out Skerries (Shetland), not in the Irish Sea (-2.58 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R67</td>
+      <td class="mono">UKHO_76491</td>
+      <td><strong>SS Ferga</strong></td>
+      <td><span class="tag">Size &amp; Margin Falsification</span></td>
+      <td class="notes">UKHO_76491 (71.3–72 × 15 m, +48.5% oversized vs coaster SS Ferga) lies 9.1 nm away with negative margin (-1.54 LL).</td>
+    </tr><tr>
+      <td class="mono">IS-R68</td>
+      <td class="mono">UKHO_94438</td>
+      <td><strong>MV Heenvliet</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Two-wreck spatial degeneracy off Strumble Head: both UKHO_94438 (48.8x12.8 m, 1.20 nm W) and UKHO_93302 (42.9x9.6 m, 1.11 nm ENE) lie ~1.1-1.2 nm off Strumble Head while RN War Diary and Marhisdata (ID 2721, 346 GRT, 42.93x7.50 m) give only &#x27;off Strumble Head&#x27; with no bearing or coordinates</td>
+    </tr><tr>
+      <td class="mono">IS-R69</td>
+      <td class="mono">UKHO_5245</td>
+      <td><strong>Otto</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (10.85 nm from reported 54°11&#x27;N, 05°32&#x27;W, 0.0 nm magnetic gain) and wooden sailing schooner mismatch against intact 29.04x8.17 m 2025 Njord multibeam hull</td>
+    </tr><tr>
+      <td class="mono">IS-R70</td>
+      <td class="mono">UKHO_82347</td>
+      <td><strong>RFA Vitol</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Already attributed by UKHO 6.2 nm NW at UKHO_9951 (RAF VITOL (POSSIBLY)); 84 m hull is -28.8% shorter than 118 m RFA Vitol and 7.06 nm from reported position</td>
+    </tr><tr>
+      <td class="mono">IS-R71</td>
+      <td class="mono">UKHO_11814</td>
+      <td><strong>John G. Walter</strong></td>
+      <td><span class="tag">Severe length/hull mismatch (+50.3%</span></td>
+      <td class="notes">54.1x13.3 m steel wreck with prominent bow vs wooden schooner), 9.35 nm offset, and negative magnetic gain (-4.15 nm)</td>
+    </tr><tr>
+      <td class="mono">IS-R72</td>
+      <td class="mono">UKHO_9779</td>
+      <td><strong>SS Isabel Monks</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Gross range contradiction (UKHO_9779 lies 1.82 nm from Tuskar Rock vs loss 17 nmi off Tuskar Rock) and +64.6% length mismatch (79 m vs 48 m coaster)</td>
+    </tr><tr>
+      <td class="mono">IS-R73</td>
+      <td class="mono">UKHO_91189</td>
+      <td><strong>SS Snowdon Ranger</strong></td>
+      <td><span class="tag">Severe length mismatch (-59.2%</span></td>
+      <td class="notes">38.73x8.3 m INFOMAR wreck vs 95 m cargo ship), 6.07 nm offset, and negative magnetic gain (-7.40 nm)</td>
+    </tr><tr>
+      <td class="mono">IS-R74</td>
+      <td class="mono">UKHO_10031</td>
+      <td><strong>SS Ferga</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (10.76 nm from 15 nmi S of Bardsey, negative magnetic gain -4.46 nm; Naval-History places Ferga far north at 53.28N, 05W) and +26.9% length mismatch</td>
+    </tr><tr>
+      <td class="mono">IS-R75</td>
+      <td class="mono">UKHO_8314</td>
+      <td><strong>SS Ardbeg</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Already identified on Walney Extension UXO cable corridor at 54°02.216&#x27;N, 003°45.828&#x27;W; -54.2% length mismatch (22 m vs 48 m coaster)</td>
+    </tr><tr>
+      <td class="mono">IS-R76</td>
+      <td class="mono">UKHO_8306</td>
+      <td><strong>Murielle</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Archival RN War Diary places 96-ton drifter Murielle 3-4 mi W by N of Blackpool Tower (not 17 nm WNW at 53°54.39&#x27;N, 03°30.95&#x27;W); +49.5% length mismatch (40.36 m vs 27 m)</td>
+    </tr><tr>
+      <td class="mono">IS-R77</td>
+      <td class="mono">UKHO_12036</td>
+      <td><strong>Bellville</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (13.61 nm E of reported 51°42&#x27;N, 06°19&#x27;W) and 91.4 m (HMS Herald) / 58 m broken steel steamer mismatch against sailing barque</td>
+    </tr><tr>
+      <td class="mono">IS-R78</td>
+      <td class="mono">UKHO_9887</td>
+      <td><strong>New Design No.2</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Severe hull/material mismatch (45-50 m 1945 AUBD steel sonar contact vs small wooden ketch/schooner New Design No.2) at 6.36 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R79</td>
+      <td class="mono">UKHO_9816</td>
+      <td><strong>GS U-1172</strong></td>
+      <td><span class="tag">Severe length mismatch (-59.5%</span></td>
+      <td class="notes">25.9x5.4 m INFOMAR wreck vs 67 m Type VIIC/41 U-boat), 12.58 nm offset, and extreme negative log-likelihood (-8.34)</td>
+    </tr><tr>
+      <td class="mono">IS-R80</td>
+      <td class="mono">UKHO_7104</td>
+      <td><strong>Daneland</strong></td>
+      <td><span class="tag">Geographic mismatch</span></td>
+      <td class="notes">trawler Daneland was bombed 30 mi NNW of Rathlin Island (~55.7°N, Northern Isles), ~110 nm north of UKHO_7104 (53.88°N)</td>
+    </tr><tr>
+      <td class="mono">IS-R81</td>
+      <td class="mono">UKHO_8276</td>
+      <td><strong>SS Ardbeg</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Already identified at 54°02.216&#x27;N, 003°45.828&#x27;W on Walney Extension cable corridor; UKHO_8276 is a wooden wreck 10.35 nm away with -7.92 nm negative magnetic gain</td>
+    </tr><tr>
+      <td class="mono">IS-R82</td>
+      <td class="mono">UKHO_9779</td>
+      <td><strong>SS Snowdon Ranger</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">UKHO_9779 lies 1.82 nm from Tuskar Rock (described in 1977 as a &#x27;very old wreck&#x27;, ~25 nm SW of reported 52°36&#x27;N, 05°34&#x27;W) and 8.64 nm from rotated bearing</td>
+    </tr><tr>
+      <td class="mono">IS-R83</td>
+      <td class="mono">UKHO_8292</td>
+      <td><strong>Murielle</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Archival RN War Diary places 96-ton drifter Murielle 3-4 mi W by N of Blackpool Tower; UKHO_8292 is 40x4 m (+48.1% oversized) and 8.71 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R84</td>
+      <td class="mono">UKHO_9733</td>
+      <td><strong>SS Isabel Monks</strong></td>
+      <td><span class="tag">Oversized hull (+39.0%</span></td>
+      <td class="notes">66.74x17.88 m multibeam / 80 m HMS Fawn vs 48 m coaster) and 9.98 nm from Tuskar Rock vs 17 nmi reported range</td>
+    </tr><tr>
+      <td class="mono">IS-R85</td>
+      <td class="mono">UKHO_7104</td>
+      <td><strong>HMT Loch Shiel</strong></td>
+      <td><span class="tag">Geographic mismatch</span></td>
+      <td class="notes">HMT Loch Shiel was mined 7 nmi W of Helwick Lighthouse (51°29&#x27;N, 04°45&#x27;W, Bristol Channel), ~145 nm south of UKHO_7104 (53.88°N)</td>
+    </tr><tr>
+      <td class="mono">IS-R86</td>
+      <td class="mono">UKHO_93302</td>
+      <td><strong>MV Heenvliet</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Two-wreck spatial degeneracy off Strumble Head: both UKHO_93302 (42.9x9.6 m, 1.11 nm ENE) and UKHO_94438 (48.8x12.8 m, 1.20 nm W) lie ~1.1-1.2 nm off Strumble Head while RN War Diary and Marhisdata give only &#x27;off Strumble Head&#x27; with no bearing or coordinates</td>
+    </tr><tr>
+      <td class="mono">IS-R87</td>
+      <td class="mono">UKHO_5073</td>
+      <td><strong>Otto</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (12.02 nm E of reported 54°11&#x27;N, 05°32&#x27;W), -3.47 margin LL, and +36.9% hull mismatch (49.3 m 1945 AUBD sonar contact vs wooden schooner)</td>
+    </tr><tr>
+      <td class="mono">IS-R88</td>
+      <td class="mono">UKHO_9887</td>
+      <td><strong>SS Renfrew</strong></td>
+      <td><span class="tag">Severe length mismatch (-52.6%</span></td>
+      <td class="notes">45 m hull vs 95 m cargo ship), 13.68 nm offset, and -3.89 margin LL</td>
+    </tr><tr>
+      <td class="mono">IS-R89</td>
+      <td class="mono">UKHO_10031</td>
+      <td><strong>RFA Vitol</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Already attributed by UKHO at UKHO_9951 (RAF VITOL (POSSIBLY)); -48.4% length mismatch (60.9 m vs 118 m tanker) and 11.57 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R90</td>
+      <td class="mono">UKHO_11814</td>
+      <td><strong>SS Strathcarron</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Severe length mismatch (54.1 m wreck vs 4,347 GRT ~114 m SS Strathcarron) and 12.72 nm offset from reported 51°50&#x27;N, 06°10&#x27;W</td>
+    </tr><tr>
+      <td class="mono">IS-R91</td>
+      <td class="mono">UKHO_9816</td>
+      <td><strong>New Design No.2</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (14.12 nm offset) and intact 25.9x5.4 m (5.3 m high) INFOMAR steel hull mismatch against wooden ketch/schooner</td>
+    </tr><tr>
+      <td class="mono">IS-R92</td>
+      <td class="mono">UKHO_75674</td>
+      <td><strong>SS Ferga</strong></td>
+      <td><span class="tag">Severe length mismatch (-46.0%</span></td>
+      <td class="notes">25.9x5.44 m vs 791 GRT ~60 m steamer), 6.71 nm offset, and -4.40 nm negative magnetic gain</td>
+    </tr><tr>
+      <td class="mono">IS-R93</td>
+      <td class="mono">UKHO_85588</td>
+      <td><strong>John G. Walter</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (14.67 nm offset), -4.75 margin LL, and +47.2% hull mismatch (53.0x15.8 m upright steel wreck vs wooden schooner)</td>
+    </tr><tr>
+      <td class="mono">IS-R94</td>
+      <td class="mono">UKHO_76491</td>
+      <td><strong>SS Romeo</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Wikipedia latitude typo (52°22&#x27;N instead of 54°22&#x27;N): SS Romeo was torpedoed 11 nmi NW of Peel, Isle of Man (~54.37°N), ~120 nm north of UKHO_76491 (52.38°N)</td>
+    </tr><tr>
+      <td class="mono">IS-R95</td>
+      <td class="mono">UKHO_79273</td>
+      <td><strong>SS Snowdon Ranger</strong></td>
+      <td><span class="tag">Severe length mismatch (-41.1%</span></td>
+      <td class="notes">56x8 m / HMS Beagle 30 m vs 95 m cargo ship), 14.72 nm offset from reported 52°36&#x27;N, 05°34&#x27;W, and -6.05 nm negative magnetic gain</td>
+    </tr><tr>
+      <td class="mono">IS-R96</td>
+      <td class="mono">UKHO_8292</td>
+      <td><strong>SS Ben Rein</strong></td>
+      <td><span class="tag">Range mismatch</span></td>
+      <td class="notes">SS Ben Rein was shelled 35 nmi WNW of Liverpool Bar Lightship, whereas UKHO_8292 lies 14.54 nm off the Bar Lightship (~25 nm ESE of the loss)</td>
+    </tr><tr>
+      <td class="mono">IS-R97</td>
+      <td class="mono">UKHO_9852</td>
+      <td><strong>New Design No.2</strong></td>
+      <td><span class="tag">Severe hull/material mismatch (+52.8%</span></td>
+      <td class="notes">55-60x12 m deep steel wreck vs small wooden ketch/schooner), 11.73 nm offset, and -1.22 margin LL</td>
+    </tr><tr>
+      <td class="mono">IS-R98</td>
+      <td class="mono">UKHO_9733</td>
+      <td><strong>MV Hidlefjord</strong></td>
+      <td><span class="tag">Severe length mismatch (-43.4%</span></td>
+      <td class="notes">66.74 m vs 7,639 GRT ~140 m tanker MV Hidlefjord) and 11.18 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R99</td>
+      <td class="mono">UKHO_98467</td>
+      <td><strong>MV Heenvliet</strong></td>
+      <td><span class="tag">Severe length mismatch (-56.5%</span></td>
+      <td class="notes">20.89x8.45 m degraded hull vs 42.93 m registered length of MV Heenvliet) and 5.88 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R100</td>
+      <td class="mono">UKHO_10026</td>
+      <td><strong>New Design No.2</strong></td>
+      <td><span class="tag">Severe hull/material mismatch (+58.3%</span></td>
+      <td class="notes">57x10 m deep steel wreck vs wooden ketch/schooner), 12.97 nm offset, and -2.77 margin LL</td>
+    </tr><tr>
+      <td class="mono">IS-R101</td>
+      <td class="mono">UKHO_9733</td>
+      <td><strong>SS Strathcarron</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (14.03 nm NNW of reported 51°50&#x27;N, 06°10&#x27;W) and severe length mismatch (66.74 m multibeam vs 4,347 GRT ~114 m collier SS Strathcarron)</td>
+    </tr><tr>
+      <td class="mono">IS-R102</td>
+      <td class="mono">UKHO_12036</td>
+      <td><strong>John G. Walter</strong></td>
+      <td><span class="tag">Severe hull/material mismatch (+61.1%</span></td>
+      <td class="notes">58 m broken / 91.4 m HMS Herald steel hull vs wooden schooner), 13.83 nm offset, -3.13 nm negative magnetic gain, and -4.11 margin LL</td>
+    </tr><tr>
+      <td class="mono">IS-R103</td>
+      <td class="mono">UKHO_12137</td>
+      <td><strong>MV Heenvliet</strong></td>
+      <td><span class="tag">Chronological impossibility</span></td>
+      <td class="notes">UKHO_12137 was already emitting light oil and wreckage on 4 May 1941 (H067/41), five months before MV Heenvliet sank on 17 Oct 1941; also +45.8% oversized (70 m vs 42.93 m) and 14.1 nm offset</td>
+    </tr><tr>
+      <td class="mono">IS-R104</td>
+      <td class="mono">UKHO_12036</td>
+      <td><strong>SS Strathcarron</strong></td>
+      <td><span class="tag">Red-Team Falsification</span></td>
+      <td class="notes">Extreme distance (10.99 nm SE of reported 51°50&#x27;N, 06°10&#x27;W), -1.45 margin LL, and length mismatch (58 m broken multibeam / 91.4 m HMS Herald vs 4,347 GRT ~114 m collier SS Strathcarron)</td>
+    </tr><tr>
+      <td class="mono">IS-R105</td>
+      <td class="mono">UKHO_12036</td>
+      <td><strong>MV Hidlefjord</strong></td>
+      <td><span class="tag">Severe length mismatch (-50.8%</span></td>
+      <td class="notes">58 m broken multibeam vs 7,639 GRT ~140 m tanker MV Hidlefjord), 13.04 nm offset, and -5.08 margin LL</td>
+    </tr><tr>
+      <td class="mono">IS-R106</td>
+      <td class="mono">UKHO_85585</td>
+      <td><strong>SS Strathcarron</strong></td>
+      <td><span class="tag">Severe length mismatch (-36.7%</span></td>
+      <td class="notes">48.1x14.5 m multibeam vs 4,347 GRT ~114 m collier SS Strathcarron), 14.75 nm offset, and -5.56 margin LL</td>
+    </tr></tbody></table>
+</body></html>
