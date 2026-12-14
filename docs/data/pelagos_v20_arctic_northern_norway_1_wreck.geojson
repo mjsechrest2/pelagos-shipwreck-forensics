@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.05,
+          64.8042
+        ]
+      },
+      "properties": {
+        "id": 245,
+        "wreck_id": "UKHO_55267",
+        "name": "U-990 (Type VIIC Submarine)",
+        "theater": "Arctic, Northern Norway & Barents Sea",
+        "source": "UKHO ADMIRALTY",
+        "era": "WW2",
+        "date": "1944-05-25",
+        "attacker": "Depth-charged & sunk by RAF No. 59 Squadron B-24 Liberator (Sqn Ldr B. Sisson) while escorting U-476 survivors to Trondheim (20 crew + 3 U-476 survivors lost; 34 rescued by Vp. 5901)",
+        "lat": 64.8042,
+        "lon": 7.05,
+        "depth_m": 273.0,
+        "dimensions": "273.0 m depth \u00b7 70.0 m \u00d7 10.0 m ht (BOWS NE 040\u00b0) vs 67.1 m \u00d7 9.6 m Type VIIC",
+        "posterior": 71.4,
+        "confidence_tier": "Tier 2 \u2014 Moderate Proposal",
+        "evidence_basis": "UKHO Hydrographic Metadata + U-990 4th Patrol KTB Kinematics + IGRF-14 (No public 3D sonar)",
+        "proof": "Tier 2 \u00b7 P 71.4% \u00b7 +4.3% len \u00b7 +4.2% ht \u00b7 5.8 nm KTB track lock (vs 25.6 nm RAF fix XTE)",
+        "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/arctic_northern_norway.html",
+        "notes": "German Type VIIC submarine U-990 (built 1943 by Blohm & Voss, Hamburg; 67.1 m LOA, 9.6 m height keel-to-conning-tower; Kptlt. Hubert Nordheimer). On 24\u201325 May 1944 during a Bergen\u2013Narvik transfer, U-990 diverted to rescue 21 survivors of crippled U-476 in grid AF 5574 (65\u00b008'N, 04\u00b053'E), scuttled U-476 at 01:02, rendezvoused with Vorpostenboot Vp. 5901 (Falkland, routed via 64\u00b028'N, 08\u00b006'E) at 02:45\u201303:30, and trailed Vp. 5901 en route to Trondheim. At 07:28\u201307:34 on 25 May 1944, an RAF No. 59 Squadron B-24 Liberator sank U-990 by the bow with depth charges; Vp. 5901 rescued 34 survivors in 75\u201390 minutes and moored in Trondheim at 19:15. Unnamed UKHO_55267 (64\u00b048.25'N, 07\u00b003.00'E, 273 m depth, located 30 June 1982, 'BOWS NE, UPRIGHT AND INTACT, HEIGHT OFF SEA BED 10M') measures 70.0 m (+4.3% vs 67.1 m LOA) and 10.0 m height (+4.2% vs 9.6 m). Crucially, UKHO_55267 lies only 5.8 nm cross-track from the direct U-476 (65\u00b008'N, 04\u00b053'E) -> Vp. 5901 waypoint (64\u00b028'N, 08\u00b006'E) transit line (vs 25.6 nm off-track for the RAF Liberator's rain-squall fix at 65\u00b005'N, 07\u00b028'E, 19.8 nm NNE), yields an exact 9.0 kt outbound average (58.5 nm / 6.5 h) and an exact 11.7 kt Vp. 5901 return speed to Trondheim (120.2 nm / 10.25 h), and has zero other WW1/WW2 losses within 49.8 nm. IGRF-14 declination -7.63\u00b0 (25 May 1944). Graded Tier 2 (P = 71.4% with a conservative 25% modern Norwegian trawler/vessel prior) pending ROV/AUV visual verification. Protected Kriegsmarine war grave."
+      }
+    }
+  ]
+}
