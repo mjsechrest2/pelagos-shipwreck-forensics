@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v33.0 — Theater 30: Operation South America Pacific Coast (Colombia, Ecuador, Peru &amp; Chile)</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_america_pacific.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v33.0 — Theater 30: Operation South America Pacific Coast (Colombia, Ecuador, Peru &amp; Chile)" />
+  <meta property="og:description" content="17th Honest-Null Audit (0 novel proposals, 10 documented rejections) across 485 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_america_pacific.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v33.0 — Theater 30: South America Pacific Coast" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v33.0 · Operation South America Pacific Coast (Colombia, Ecuador, Peru & Chile) · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #sap-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v33.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">838 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 30 · Pelagos v33.0 · 17th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation South America Pacific Coast (Colombia, Ecuador, Peru &amp; Chile)</h1>
+  <p>A systematic audit of <strong>485 UKHO ADMIRALTY hydrographic records</strong> across the entire Pacific seaboard of South America (Colombia, Ecuador, Peru, Chile, Strait of Magellan &amp; Cape Horn; 179 named, <strong>281 live unnamed</strong>, 0 overlap with existing 245 entries). Across all 485 records, only a single unnamed contact carries sonar dimensions (a 19.8 &times; 7.9 m Patagonian coastal structure), while all deep offshore entries are unmeasured secondary national chart copies &mdash; establishing Pelagos&rsquo;s <strong>17th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">485</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">281</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice"><strong>Why This Theater Audited Cleanly as Honest Null:</strong> The Southeast Pacific shelf drops abruptly into the Peru&ndash;Chile Trench, and primary hydrographic stewardship sits with national hydrographic offices (Chilean SHOA, Peruvian DHN, Ecuadorian INOCAR). Consequently, UKHO ADMIRALTY contains only one measured unnamed contact across 66 degrees of latitude (<code>UKHO_56902</code>, 19.8 &times; 7.9 m structure in 8 m depth) and zero measured offshore wartime steel hulls.</div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v33_Operation_South_America_Pacific_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v33_south_america_pacific_10_rejections.csv">Download Theater 30 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 31-Region Global Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="sap-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>SAP-R1 &ndash; SAP-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SAP-R1</strong></td><td><code>UKHO_56902</code></td><td>Santa Cruz Coastal 19.8 × 7.9 m Structure (8 m, Patagonia)</td><td>Sole Measured Contact in Basin — Small Coastal Structure (1982)</td><td>Only measured unnamed UKHO record across the entire 485-record theater: a 19.8 × 7.9 m structure at 50°11.222'S, 68°13.297'W (8 m depth, ARG NM 129/82 & Argentine chart 413); small modern coastal obstruction, not a wartime ship.</td></tr>
+<tr><td><strong>SAP-R2</strong></td><td><code>UKHO_51424</code></td><td>Talcahuano / Concepción Bay Low-Water Hull (5 m, Chile)</td><td>Pre-1900 Intertidal Warship Hulk (HMS Herald 1983)</td><td>Unmeasured low-water coastal wreck at 36°41.983'S, 73°06.392'W (5 m depth, HMS Herald Oct 1983): 'JUST VISIBLE AT LOW WATER. BOWS LIE NORTH. PROBABLY HULL OF OLD PRE 1900 WARSHIP'; pre-WW1 intertidal relic.</td></tr>
+<tr><td><strong>SAP-R3</strong></td><td><code>UKHO_73266</code></td><td>Punta Gualpén Offshore Sailing Vessel (1,100 m, Chile)</td><td>Post-War Unmeasured Sailing Vessel Loss (1976)</td><td>Unmeasured sailing vessel reported sunk off Punta Gualpén Light at 36°43.9'S, 73°47.8'W (1,100 m depth, Chilean NM 250/76, Dec 1976); post-war loss with zero sonar dimensions.</td></tr>
+<tr><td><strong>SAP-R4</strong></td><td><code>UKHO_73265</code></td><td>Biobío / Concepción Canyon Deep NDW (500 m, Chile)</td><td>Unmeasured Legacy Notice-to-Mariners Symbol (1981)</td><td>Unmeasured non-dangerous wreck reported at 36°48.5'S, 73°27.5'W (500 m depth, Chilean NM 66/81, June 1981); zero hull length, beam, orientation, or wartime provenance.</td></tr>
+<tr><td><strong>SAP-R5</strong></td><td><code>UKHO_51422</code></td><td>Concepción Shelf Outer NDW (154 m, Chile)</td><td>Unmeasured Secondary Chilean Chart Copy (1983)</td><td>Unmeasured non-dangerous wreck symbol at 36°44.0'S, 73°31.0'W (154 m depth, Chilean NM 133/83, July 1983); zero sonar dimensions or historical link (distinct from deep abyssal Battle of Coronel losses >3,500 m).</td></tr>
+<tr><td><strong>SAP-R6</strong></td><td><code>UKHO_51425</code></td><td>Concepción Shelf Mid-Slope NDW (147 m, Chile)</td><td>Unmeasured Secondary Chilean Chart Copy (1983)</td><td>Unmeasured non-dangerous wreck symbol at 36°40.083'S, 73°33.0'W (147 m depth, Chile NM 225/83, Nov 1983, alongside UKHO_51423 / 51421 / 51434); zero sonar measurements.</td></tr>
+<tr><td><strong>SAP-R7</strong></td><td><code>UKHO_51291</code></td><td>Huarmey / Ancash Offshore Fishing Vessel (112 m, Peru)</td><td>Explicitly Post-War Fishing Vessel Disappearance (1978)</td><td>Unmeasured fishing vessel disappearance at 9°58.0'S, 78°25.0'W (112 m depth, Peru NM 61/04/78, March 1979): 'A FV HAS DISAPPEARED IN POSN 095800S, 782500W APPROX'; post-war commercial loss.</td></tr>
+<tr><td><strong>SAP-R8</strong></td><td><code>UKHO_51173</code></td><td>Gulf of Panama 110 m Reported Wreck (Panama / Colombia)</td><td>Unmeasured Post-War NAVAREA XII Report (1979)</td><td>Unmeasured position-approximate wreck at 7°35.0'N, 79°45.0'W (110 m / 60 fms, NAVAREA XII 341/79 & US NM 21601/45/81); zero sonar confirmation or hull dimensions.</td></tr>
+<tr><td><strong>SAP-R9</strong></td><td><code>UKHO_56738</code></td><td>Strait of Magellan / Tierra del Fuego NDW (75 m, Chile)</td><td>Unmeasured Post-War Chilean Notice Symbol (1990)</td><td>Unmeasured non-dangerous wreck at 54°14.0'S, 70°04.0'W (75 m depth, Chile NM 12/90, March 1990); zero hull dimensions or wartime attribution.</td></tr>
+<tr><td><strong>SAP-R10</strong></td><td><code>UKHO_51376</code></td><td>Valparaíso Breakwater Approaches NDW (70 m, Chile)</td><td>Unmeasured Harbour Approach Chart Copy (1986)</td><td>Unmeasured SW/NE non-dangerous wreck 10.57 cables off Molo de Abrigo breakwater head at 33°00.883'S, 71°38.192'W (70 m depth, Chilean chart 511, 1986); no hull dimensions and SHOA national jurisdiction.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v33.0 · Theater 30 Complete (17th Honest-Null Audit) · Operation South America Pacific Coast (Colombia, Ecuador, Peru &amp; Chile) (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('sap-map').setView([-24.0, -75.0], 3);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "SAP-R1", "id": "UKHO_56902", "lat": -50.187, "lon": -68.2216, "cand": "Santa Cruz Coastal 19.8 \u00d7 7.9 m Structure (8 m, Patagonia)", "method": "Sole Measured Contact in Basin \u2014 Small Coastal Structure (1982)"}, {"ref": "SAP-R2", "id": "UKHO_51424", "lat": -36.6997, "lon": -73.1065, "cand": "Talcahuano / Concepci\u00f3n Bay Low-Water Hull (5 m, Chile)", "method": "Pre-1900 Intertidal Warship Hulk (HMS Herald 1983)"}, {"ref": "SAP-R3", "id": "UKHO_73266", "lat": -36.7317, "lon": -73.7967, "cand": "Punta Gualp\u00e9n Offshore Sailing Vessel (1,100 m, Chile)", "method": "Post-War Unmeasured Sailing Vessel Loss (1976)"}, {"ref": "SAP-R4", "id": "UKHO_73265", "lat": -36.8083, "lon": -73.4583, "cand": "Biob\u00edo / Concepci\u00f3n Canyon Deep NDW (500 m, Chile)", "method": "Unmeasured Legacy Notice-to-Mariners Symbol (1981)"}, {"ref": "SAP-R5", "id": "UKHO_51422", "lat": -36.7333, "lon": -73.5167, "cand": "Concepci\u00f3n Shelf Outer NDW (154 m, Chile)", "method": "Unmeasured Secondary Chilean Chart Copy (1983)"}, {"ref": "SAP-R6", "id": "UKHO_51425", "lat": -36.6681, "lon": -73.55, "cand": "Concepci\u00f3n Shelf Mid-Slope NDW (147 m, Chile)", "method": "Unmeasured Secondary Chilean Chart Copy (1983)"}, {"ref": "SAP-R7", "id": "UKHO_51291", "lat": -9.9667, "lon": -78.4167, "cand": "Huarmey / Ancash Offshore Fishing Vessel (112 m, Peru)", "method": "Explicitly Post-War Fishing Vessel Disappearance (1978)"}, {"ref": "SAP-R8", "id": "UKHO_51173", "lat": 7.5833, "lon": -79.75, "cand": "Gulf of Panama 110 m Reported Wreck (Panama / Colombia)", "method": "Unmeasured Post-War NAVAREA XII Report (1979)"}, {"ref": "SAP-R9", "id": "UKHO_56738", "lat": -54.2333, "lon": -70.0667, "cand": "Strait of Magellan / Tierra del Fuego NDW (75 m, Chile)", "method": "Unmeasured Post-War Chilean Notice Symbol (1990)"}, {"ref": "SAP-R10", "id": "UKHO_51376", "lat": -33.0147, "lon": -71.6365, "cand": "Valpara\u00edso Breakwater Approaches NDW (70 m, Chile)", "method": "Unmeasured Harbour Approach Chart Copy (1986)"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>

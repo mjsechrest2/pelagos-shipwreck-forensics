@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pelagos v32.0 — Methodology, Validation Protocol &amp; Release Changelog</title>
-  <meta name="description" content="Reproducible forensic methodology, IGRF-14 equations, 13/13 blind validation protocol, worked example, and v1.0-v32.0 release changelog for the Pelagos shipwreck hypothesis registry." />
+  <title>Pelagos v33.0 — Methodology, Validation Protocol &amp; Release Changelog</title>
+  <meta name="description" content="Reproducible forensic methodology, IGRF-14 equations, 13/13 blind validation protocol, worked example, and v1.0-v33.0 release changelog for the Pelagos shipwreck hypothesis registry." />
   <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Pelagos Maritime Forensics" />
-  <meta property="og:title" content="Pelagos v32.0 — Methodology, Validation Protocol &amp; Changelog" />
-  <meta property="og:description" content="Exact equations, input datasets, 13/13 blind validation chronology, worked reproducible example, and v1.0-v32.0 changelog." />
+  <meta property="og:title" content="Pelagos v33.0 — Methodology, Validation Protocol &amp; Changelog" />
+  <meta property="og:description" content="Exact equations, input datasets, 13/13 blind validation chronology, worked reproducible example, and v1.0-v33.0 changelog." />
   <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html" />
   <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@PelagosResearch" />
-  <meta name="twitter:title" content="Pelagos v32.0 — Methodology, Validation Protocol &amp; Changelog" />
+  <meta name="twitter:title" content="Pelagos v33.0 — Methodology, Validation Protocol &amp; Changelog" />
   <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,12 +66,12 @@
 <body>
 <header class="pelagos-nav">
   <div class="pelagos-nav-inner">
-    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v32.0</span></a>
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v33.0</span></a>
     <nav class="pelagos-links">
       <a href="index.html">Registry Portal</a>
       <a href="index.html#map">Global Map</a>
       <a href="index.html#catalog">245 Entries</a>
-      <a href="index.html#audit">808 Rejections</a>
+      <a href="index.html#audit">838 Rejections</a>
       <a href="methodology.html" style="color:#8c6a2b;font-weight:700;">Methodology &amp; Log</a>
       <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -81,7 +81,7 @@
 <main>
   <div class="hero">
     <div class="container">
-      <div class="kicker">Reproducible Forensic Specification · Pelagos v32.0</div>
+      <div class="kicker">Reproducible Forensic Specification · Pelagos v33.0</div>
       <h1>Methodology, Blind Validation Protocol &amp; Release Changelog</h1>
       <p>
         How Pelagos transforms raw 1914&ndash;1945 wartime sinking reports and public government seabed inventories into graded, falsifiable shipwreck hypotheses&mdash;and how researchers can challenge, reproduce, or submit corrections to any entry.
@@ -133,7 +133,7 @@
 
       <h3>Step D &mdash; Mandatory Red-Team Falsification &amp; Confidence Tiers</h3>
       <p>
-        Before any candidate enters the registry, it undergoes red-team falsification checking for: (1) already-identified diver/ROV wrecks, (2) post-war groundings or modern vessel losses, (3) hull length/beam contradictions, (4) wooden/non-magnetic hull vs. magnetic anomaly mismatch, and (5) negative sonar searches. Across 1,053 audited prime targets, <strong>808 (76.7%) were rejected and published openly</strong>. Surviving proposals are graded:
+        Before any candidate enters the registry, it undergoes red-team falsification checking for: (1) already-identified diver/ROV wrecks, (2) post-war groundings or modern vessel losses, (3) hull length/beam contradictions, (4) wooden/non-magnetic hull vs. magnetic anomaly mismatch, and (5) negative sonar searches. Across 1,083 audited prime targets, <strong>838 (77.4%) were rejected and published openly</strong>. Surviving proposals are graded:
       </p>
       <table>
         <thead><tr><th>Tier</th><th>Count</th><th>Criteria</th></tr></thead>
@@ -156,7 +156,7 @@
           <tr><td><strong>Geological Survey Ireland / Marine Institute</strong></td><td>INFOMAR Shipwreck Inventory &amp; 3D Multibeam</td><td>Theater 1 (Irish Waters)</td><td>High-resolution 3D bathymetric sonar imagery + measured hull geometry</td></tr>
           <tr><td><strong>UK Hydrographic Office (UKHO)</strong></td><td>ADMIRALTY Global Wrecks &amp; Obstructions</td><td>Theaters 2&ndash;10, 12&ndash;16, 19&ndash;21</td><td>Public hydrographic metadata, surveyed least depth, dimensions &amp; survey history</td></tr>
           <tr><td><strong>NOAA Office of Coast Survey</strong></td><td>AWOIS &amp; Wrecks/Obstructions Database (+ BOEM)</td><td>Theaters 11, 17, 18</td><td>Public U.S. coastal &amp; offshore wreck records, historical survey remarks</td></tr>
-          <tr><td><strong>Historical Archives</strong></td><td>Lloyd&rsquo;s Register, Admiralty/NHHC War Damage Reports, U-boat KTB</td><td>All 28 Ocean Regions</td><td>Registered length/beam, sinking date, reported coordinates/bearings, attacker tracks</td></tr>
+          <tr><td><strong>Historical Archives</strong></td><td>Lloyd&rsquo;s Register, Admiralty/NHHC War Damage Reports, U-boat KTB</td><td>All 31 Ocean Regions</td><td>Registered length/beam, sinking date, reported coordinates/bearings, attacker tracks</td></tr>
         </tbody>
       </table>
     </div>
@@ -169,7 +169,7 @@
         <strong>How Blind Screening Works:</strong> In every theater sweep, Pelagos filters hydrographic inventories strictly to records listed as <code>UNKNOWN</code> / <code>UNNAMED</code> in the government database (withholding all diver-club names and secondary wreck guides during scoring). Only <em>after</em> the spatial, geomagnetic, and dimensional model nominates a ship-to-wreck pair does the red-team audit cross-check regional dive logs and archaeological literature.
       </div>
       <p>
-        When a blind nomination turns out to match an already-dived wreck whose name had simply never been back-populated into UKHO or NOAA, Pelagos <strong>excludes it from the novel proposal count</strong> and logs it as a reconciled blind validation. Across 28 ocean regions, <strong>13 of 13</strong> blind checks matched independent diver/hydrographic ground truth (<strong>2 in-catalog blind locks</strong> in Irish Waters + <strong>11 excluded as already known</strong> across Iberian Approaches, U.S. East Coast, Central Med, Baltic Sea, U.S. West Coast, and Black Sea).
+        When a blind nomination turns out to match an already-dived wreck whose name had simply never been back-populated into UKHO or NOAA, Pelagos <strong>excludes it from the novel proposal count</strong> and logs it as a reconciled blind validation. Across 31 ocean regions, <strong>13 of 13</strong> blind checks matched independent diver/hydrographic ground truth (<strong>2 in-catalog blind locks</strong> in Irish Waters + <strong>11 excluded as already known</strong> across Iberian Approaches, U.S. East Coast, Central Med, Baltic Sea, U.S. West Coast, and Black Sea).
       </p>
       <table>
         <thead><tr><th>#</th><th>Theater (Release)</th><th>Unnamed Hydrographic ID</th><th>Independently Recovered Vessel</th><th>Verification Offset / Status</th></tr></thead>
@@ -184,7 +184,7 @@
           <tr><td class="mono">9</td><td>U.S. West Coast (<code>v22.0</code>)</td><td class="mono">AWOIS_50325</td><td><em>ex-USS S-37 (SS-142)</em> (1945)</td><td>0.05 nm (90 m) off Imperial Beach, CA; excluded</td></tr>
           <tr><td class="mono">10</td><td>U.S. West Coast (<code>v22.0</code>)</td><td class="mono">AWOIS_50331</td><td><em>USS PC-815</em> (1945)</td><td>Point Loma, San Diego; excluded</td></tr>
           <tr><td class="mono">11</td><td>Black Sea (<code>v24.0</code>)</td><td class="mono">UKHO_40425</td><td><em>SS Sulina</em> (29 May 1942, sub A-3)</td><td>0.70 nm off Odessa (20 m dive site); excluded</td></tr>
-          <tr><td class="mono">12</td><td>Coral Sea, Solomons &amp; Sundas (<code>v32.0</code>)</td><td class="mono">UKHO_48125</td><td><em>USAT Liberty</em> (1942, I-166)</td><td>0.62 nm off Tulamben, Bali; excluded (diver-confirmed)</td></tr>
+          <tr><td class="mono">12</td><td>Coral Sea, Solomons &amp; Sundas (<code>v33.0</code>)</td><td class="mono">UKHO_48125</td><td><em>USAT Liberty</em> (1942, I-166)</td><td>0.62 nm off Tulamben, Bali; excluded (diver-confirmed)</td></tr>
         </tbody>
       </table>
     </div>
@@ -208,7 +208,7 @@
 
   <section id="changelog">
     <div class="container">
-      <h2>5. Release Changelog (<code>v1.0</code> &ndash; <code>v32.0</code>)</h2>
+      <h2>5. Release Changelog (<code>v1.0</code> &ndash; <code>v33.0</code>)</h2>
       <table>
         <thead><tr><th>Release</th><th>Milestone / Theater Audited</th><th>Cumulative Entries</th><th>Cumulative Rejections</th></tr></thead>
         <tbody>
@@ -218,13 +218,14 @@
           <tr><td class="mono">v14.0&ndash;v17.0</td><td>Iberian Approaches (null), U.S. East Coast NOAA (null), Central Med (<em>SF 220</em>), Baltic Sea (null)</td><td class="mono">242</td><td class="mono">655</td></tr>
           <tr><td class="mono">v18.0&ndash;v20.0</td><td>SE Asia (<em>MV Hosei Maru</em>), West Africa (<em>USS Edward Rutledge</em>), Arctic (<em>U-990</em>)</td><td class="mono">245</td><td class="mono">682</td></tr>
           <tr><td class="mono">v21.0&ndash;v25.0</td><td>5 Honest-Null Audits: Gulf of Mexico, U.S. West Coast (+2 blind locks), Red Sea, Black Sea (+1 blind lock), South Atlantic; interactive IGRF-14 simulator, forensic funnel &amp; full accessibility/metadata polish</td><td class="mono">245</td><td class="mono">738</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 22 Honest-Null Audit: South Africa, Cape of Good Hope &amp; Agulhas Bank (452 UKHO records, 10 rejections)</td><td class="mono">245</td><td class="mono">748</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 23 Honest-Null Audit &amp; Blind Validation #12: Coral Sea, Solomon Islands &amp; Lesser Sundas (764 UKHO records, <em>USAT Liberty</em> on UKHO_48125, 10 rejections)</td><td class="mono">245</td><td class="mono">758</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 24 Honest-Null Audit: Japan, East China Sea, Taiwan Strait &amp; Philippine Sea (1,301 UKHO records, 730 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">768</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 25 Honest-Null Audit &amp; Blind Validation #13: Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives (1,717 UKHO records, <em>SS Worcestershire</em> on UKHO_44529, 10 rejections)</td><td class="mono">245</td><td class="mono">778</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 26 Honest-Null Audit: New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific (420 UKHO records, 245 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">788</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 27 Honest-Null Audit: Canada Atlantic, St. Lawrence &amp; Grand Banks (472 UKHO records, 278 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">798</td></tr>
-          <tr><td class="mono">v32.0</td><td>Theater 28 Honest-Null Audit: Central &amp; North Pacific — Micronesia, Marianas, Kiribati, Hawaii &amp; Aleutians (374 UKHO records, 241 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">808</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 22 Honest-Null Audit: South Africa, Cape of Good Hope &amp; Agulhas Bank (452 UKHO records, 10 rejections)</td><td class="mono">245</td><td class="mono">748</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 23 Honest-Null Audit &amp; Blind Validation #12: Coral Sea, Solomon Islands &amp; Lesser Sundas (764 UKHO records, <em>USAT Liberty</em> on UKHO_48125, 10 rejections)</td><td class="mono">245</td><td class="mono">758</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 24 Honest-Null Audit: Japan, East China Sea, Taiwan Strait &amp; Philippine Sea (1,301 UKHO records, 730 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">768</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 25 Honest-Null Audit &amp; Blind Validation #13: Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives (1,717 UKHO records, <em>SS Worcestershire</em> on UKHO_44529, 10 rejections)</td><td class="mono">245</td><td class="mono">778</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 26 Honest-Null Audit: New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific (420 UKHO records, 245 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">788</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 27 Honest-Null Audit: Canada Atlantic, St. Lawrence &amp; Grand Banks (472 UKHO records, 278 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">798</td></tr>
+          <tr><td class="mono">v33.0</td><td>Theater 28 Honest-Null Audit: Central &amp; North Pacific — Micronesia, Marianas, Kiribati, Hawaii &amp; Aleutians (374 UKHO records, 241 live unnamed, 0 novel proposals, 10 rejections)</td><td class="mono">245</td><td class="mono">808</td></tr>
+          <tr><td class="mono">v33.0</td><td>Global Ocean Completion (Theaters 29&ndash;31 Honest-Null Audits): East Africa/Madagascar (802 UKHO), South America Pacific (485 UKHO), and Iceland/Greenland/Denmark Strait (558 UKHO) &mdash; 100% global ocean coverage across 31 regions (0 novel proposals, +30 rejections)</td><td class="mono">245</td><td class="mono">838</td></tr>
         </tbody>
       </table>
     </div>
@@ -234,18 +235,18 @@
     <div class="container">
       <h2>6. Open Peer Review, Corrections &amp; Reproducibility</h2>
       <p>
-        Pelagos is designed to be challenged. If you are a maritime archaeologist, hydrographer, historian, or technical diver with ROV footage, archival coordinates, or an alternative identification for any of the 245 registry entries or 808 rejections, please open a public review record on GitHub.
+        Pelagos is designed to be challenged. If you are a maritime archaeologist, hydrographer, historian, or technical diver with ROV footage, archival coordinates, or an alternative identification for any of the 245 registry entries or 838 rejections, please open a public review record on GitHub.
       </p>
       <a class="btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics/issues/new" target="_blank" rel="noopener">Submit a Correction or Evidence &rarr;</a>
-      <a class="btn btn-sec" href="data/pelagos_v32_master_245_wrecks.json">Download Master JSON (245)</a>
-      <a class="btn btn-sec" href="data/pelagos_v32_all_808_rejections.json">Download Rejections JSON (808)</a>
+      <a class="btn btn-sec" href="data/pelagos_v33_master_245_wrecks.json">Download Master JSON (245)</a>
+      <a class="btn btn-sec" href="data/pelagos_v33_all_838_rejections.json">Download Rejections JSON (838)</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="container">
-    <strong>Pelagos v32.0</strong> · Research by Michael Sechrest · <a href="index.html">Return to Main Registry Portal</a> · <a href="https://x.com/PelagosResearch" target="_blank" rel="noopener">@PelagosResearch</a>
+    <strong>Pelagos v33.0</strong> · Research by Michael Sechrest · <a href="index.html">Return to Main Registry Portal</a> · <a href="https://x.com/PelagosResearch" target="_blank" rel="noopener">@PelagosResearch</a>
   </div>
 </footer>
 </body>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v33.0 — Theater 31: Operation Iceland, Greenland &amp; Denmark Strait</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/iceland_greenland_denmark_strait.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v33.0 — Theater 31: Operation Iceland, Greenland &amp; Denmark Strait" />
+  <meta property="og:description" content="18th Honest-Null Audit (0 novel proposals, 10 documented rejections) across 558 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/iceland_greenland_denmark_strait.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v33.0 — Theater 31: Iceland, Greenland & Denmark Strait" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v33.0 · Operation Iceland, Greenland & Denmark Strait · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #igd-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v33.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">838 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 31 · Pelagos v33.0 · 18th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation Iceland, Greenland &amp; Denmark Strait</h1>
+  <p>A systematic audit of <strong>558 UKHO ADMIRALTY hydrographic records</strong> across Iceland, Greenland, the Denmark Strait, and the Iceland&ndash;Faroe Ridge (135 named, <strong>115 live unnamed</strong>, 0 overlap with existing 245 entries) &mdash; completing <strong>100% Global Ocean Coverage across all 31 Ocean Regions</strong>. The basin&rsquo;s sole measured unnamed contact (<code>UKHO_69317</code>, 95 &times; 13 m off Faxafl&oacute;i) was amended dead on Icelandic ENC IS400037 in Sept 2012, while deep submarine/warship notes (<code>UKHO_54972</code>, <code>UKHO_54927</code>) lack sonar confirmation &mdash; establishing Pelagos&rsquo;s <strong>18th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">558</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">115</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice"><strong>Why This Theater Audited Cleanly as Honest Null (Completing 100% Global Ocean Coverage):</strong> Primary hydrographic surveying around Iceland and Greenland is conducted by the Icelandic Coast Guard Hydrographic Department and Danish Geodata Agency. UKHO&rsquo;s sole measured unnamed entry (<code>UKHO_69317</code>, 95 &times; 13 m) was amended dead in 2012, while intriguing deep wartime notes &mdash; Bill Bailey&rsquo;s Bank submarine report <code>UKHO_54972</code> (1969) and the speculative <em>HMS Rawalpindi</em> entry <code>UKHO_54927</code> (1975) &mdash; carry zero sonar hull dimensions and cannot pass Pelagos&rsquo;s falsification threshold.</div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v33_Operation_Iceland_Greenland_Denmark_Strait_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v33_iceland_greenland_denmark_strait_10_rejections.csv">Download Theater 31 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 31-Region Global Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="igd-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>IGD-R1 &ndash; IGD-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>IGD-R1</strong></td><td><code>UKHO_69317</code></td><td>Búðarhraun / Faxaflói 95 × 13 m Oil-Slick Contact (88 m, Iceland)</td><td>Amended Dead on Icelandic ENC IS400037 (Sept 2012)</td><td>Sole measured unnamed UKHO record in basin (64°35.81'N, 23°03.58'W, 95 × 13 m, 8 m height, 88 m depth, Icelandic HO Aug 2009 after CG oil-slick sighting); explicitly superseded in UKHO text on 11 Sept 2012 ('NOT SHOWN ON IS400037 [EDN 4.0]. AMEND DEAD') despite blank status column.</td></tr>
+<tr><td><strong>IGD-R2</strong></td><td><code>UKHO_54972</code></td><td>Bill Bailey's Bank Reported Submarine Wreck (147 m, Faroe–Iceland Gap)</td><td>Unmeasured 1969 Fisherman's Book Entry (Zero Sonar)</td><td>Unmeasured position-approximate submarine report at 60°32.0'N, 10°08.0'W (147 m / 80 fms, 23 April 1969, sourced solely from 'MANIERES BOOK P.5', charted as NDW PA in 2000); zero multibeam, side-scan, or hull dimensions.</td></tr>
+<tr><td><strong>IGD-R3</strong></td><td><code>UKHO_54927</code></td><td>Iceland–Faroe Ridge Speculative HMS Rawalpindi Entry (430 m)</td><td>Unmeasured 1975 USNO Chart Speculation (Zero Sonar Dimensions)</td><td>Unmeasured legacy entry at 63°07.0'N, 11°19.0'W (430 m depth, USNO BO 0214, Jan 1975: 'LARGE SIZED WK... COULD BE RAWALPINDI (QV)'); zero hull length, beam, heading, or modern hydrographic verification.</td></tr>
+<tr><td><strong>IGD-R4</strong></td><td><code>UKHO_54953</code></td><td>Iceland Basin HMS Superb Deep Non-Sub Contact (2,010 m)</td><td>Unverified Cold-War Acoustic Contact (±2 nm Uncertainty)</td><td>Unmeasured strong non-sub contact reported by nuclear submarine HMS Superb at 61°22.6'N, 14°58.0'W (2,010 m depth, Aug 1981, 'ACCURACY +/- 2 MILES. POSSIBLY AN UNCHARTED WRECK'); zero imagery or dimensions.</td></tr>
+<tr><td><strong>IGD-R5</strong></td><td><code>UKHO_56588</code></td><td>Rockall / Iceland Basin Met Office Sinker & Subsea Float (1,770 m)</td><td>Non-Shipwreck Oceanographic Mooring Hardware (1997)</td><td>Lost UK Met Office oceanographic mooring sinker and subsea float at 59°18.733'N, 11°35.033'W (1,770 m depth, Salvage & Mooring Organisation, June 1997); non-shipwreck scientific gear.</td></tr>
+<tr><td><strong>IGD-R6</strong></td><td><code>UKHO_61631</code></td><td>North Iceland Shelf Deep NDW (440 m, Eyjafjörður Approach)</td><td>Unmeasured Icelandic Chart 51 Symbol (2002)</td><td>Unmeasured deep non-dangerous wreck at 66°58.129'N, 17°56.076'W (440 m depth, Icelandic NM 9-10/23/02 & Icelandic chart 51); zero hull dimensions and Icelandic Coast Guard Hydrographic Dept jurisdiction.</td></tr>
+<tr><td><strong>IGD-R7</strong></td><td><code>UKHO_54926</code></td><td>Iceland–Faroe Ridge Kingfisher Fastener (350 m)</td><td>Unmeasured 1965 Fisherman's Trawl Fastener</td><td>Unmeasured trawler fastener at 63°18.5'N, 10°57.0'W (350 m depth, Kingfisher KW 164-4, May 1965, alongside UKHO_54924 at 250 m); no sonar confirmation that the snag is a ship.</td></tr>
+<tr><td><strong>IGD-R8</strong></td><td><code>UKHO_54982</code></td><td>Skagafjörður Outer Shelf Deep NDW (320 m, North Iceland)</td><td>Unmeasured Secondary Icelandic Chart 51 Copy (1989)</td><td>Unmeasured non-dangerous wreck at 66°33.211'N, 19°04.413'W (320 m depth, Icelandic chart 51, 1989/2002); zero sonar dimensions or wartime attribution.</td></tr>
+<tr><td><strong>IGD-R9</strong></td><td><code>UKHO_92884</code></td><td>Faroe–Rockall Trough Clump Weight & 130 m Steel Cable (316 m)</td><td>Non-Shipwreck Marine Scotland Mooring Loss (2019)</td><td>Foul ground at 59°13.9'N, 10°20.4'W (316 m depth, RSDRA2019/000282055, Nov 2019): 'CLUMP WEIGHT 130MTRS OF STEEL CABLE AND FLOAT FAILED TO BE RECOVERED' (Marine Scotland); non-shipwreck gear.</td></tr>
+<tr><td><strong>IGD-R10</strong></td><td><code>UKHO_54925</code></td><td>Iceland–Faroe Ridge USNOO BO 214 Deep Contact (316 m)</td><td>Unmeasured Legacy USNOO Chart Copy (1974)</td><td>Unmeasured deep wreck symbol at 63°20.0'N, 10°31.0'W (316 m depth, USNOO BO 214, Jan 1974); zero hull dimensions, orientation, or modern multibeam survey.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v33.0 · Theater 31 Complete (18th Honest-Null Audit) · Operation Iceland, Greenland &amp; Denmark Strait (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('igd-map').setView([64.0, -22.0], 4);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "IGD-R1", "id": "UKHO_69317", "lat": 64.5968, "lon": -23.0597, "cand": "B\u00fa\u00f0arhraun / Faxafl\u00f3i 95 \u00d7 13 m Oil-Slick Contact (88 m, Iceland)", "method": "Amended Dead on Icelandic ENC IS400037 (Sept 2012)"}, {"ref": "IGD-R2", "id": "UKHO_54972", "lat": 60.5333, "lon": -10.1333, "cand": "Bill Bailey's Bank Reported Submarine Wreck (147 m, Faroe\u2013Iceland Gap)", "method": "Unmeasured 1969 Fisherman's Book Entry (Zero Sonar)"}, {"ref": "IGD-R3", "id": "UKHO_54927", "lat": 63.1167, "lon": -11.3167, "cand": "Iceland\u2013Faroe Ridge Speculative HMS Rawalpindi Entry (430 m)", "method": "Unmeasured 1975 USNO Chart Speculation (Zero Sonar Dimensions)"}, {"ref": "IGD-R4", "id": "UKHO_54953", "lat": 61.3767, "lon": -14.9667, "cand": "Iceland Basin HMS Superb Deep Non-Sub Contact (2,010 m)", "method": "Unverified Cold-War Acoustic Contact (\u00b12 nm Uncertainty)"}, {"ref": "IGD-R5", "id": "UKHO_56588", "lat": 59.3122, "lon": -11.5839, "cand": "Rockall / Iceland Basin Met Office Sinker & Subsea Float (1,770 m)", "method": "Non-Shipwreck Oceanographic Mooring Hardware (1997)"}, {"ref": "IGD-R6", "id": "UKHO_61631", "lat": 66.9688, "lon": -17.9346, "cand": "North Iceland Shelf Deep NDW (440 m, Eyjafj\u00f6r\u00f0ur Approach)", "method": "Unmeasured Icelandic Chart 51 Symbol (2002)"}, {"ref": "IGD-R7", "id": "UKHO_54926", "lat": 63.3083, "lon": -10.95, "cand": "Iceland\u2013Faroe Ridge Kingfisher Fastener (350 m)", "method": "Unmeasured 1965 Fisherman's Trawl Fastener"}, {"ref": "IGD-R8", "id": "UKHO_54982", "lat": 66.5535, "lon": -19.0736, "cand": "Skagafj\u00f6r\u00f0ur Outer Shelf Deep NDW (320 m, North Iceland)", "method": "Unmeasured Secondary Icelandic Chart 51 Copy (1989)"}, {"ref": "IGD-R9", "id": "UKHO_92884", "lat": 59.2317, "lon": -10.34, "cand": "Faroe\u2013Rockall Trough Clump Weight & 130 m Steel Cable (316 m)", "method": "Non-Shipwreck Marine Scotland Mooring Loss (2019)"}, {"ref": "IGD-R10", "id": "UKHO_54925", "lat": 63.3333, "lon": -10.5167, "cand": "Iceland\u2013Faroe Ridge USNOO BO 214 Deep Contact (316 m)", "method": "Unmeasured Legacy USNOO Chart Copy (1974)"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v33.0 — Theater 29: Operation East Africa, Madagascar &amp; Mascarene Islands</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/east_africa_madagascar.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v33.0 — Theater 29: Operation East Africa, Madagascar &amp; Mascarene Islands" />
+  <meta property="og:description" content="16th Honest-Null Audit (0 novel proposals, 10 documented rejections) across 802 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/east_africa_madagascar.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v33.0 — Theater 29: East Africa, Madagascar & Mascarene Islands" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v33.0 · Operation East Africa, Madagascar & Mascarene Islands · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #eaf-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v33.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">838 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 29 · Pelagos v33.0 · 16th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation East Africa, Madagascar &amp; Mascarene Islands</h1>
+  <p>A systematic audit of <strong>802 UKHO ADMIRALTY hydrographic records</strong> across East Africa (Somalia, Kenya, Tanzania, Mozambique), Madagascar, the Mozambique Channel, Seychelles, Mauritius, and the Mascarene Islands (212 named, <strong>404 live unnamed</strong>, 0 overlap with existing 245 entries). Every measured unnamed contact resolves cleanly to modern Mombasa/Kilindini harbour vessels (including a 105 &times; 23 m offshore rig-support vessel), 2024 Fugro Seychelles harbour surveys, modern Mogadishu/Kismayo coastal strandings, or drying pre-war sailing hulks &mdash; establishing Pelagos&rsquo;s <strong>16th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">802</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">404</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice"><strong>Why This Theater Audited Cleanly as Honest Null:</strong> Although the Mozambique Channel and East African coast saw substantial WW1 East African Campaign and WW2 U-boat/Japanese submarine activity, the UKHO measured unnamed contacts cluster strictly inside modern commercial ports &mdash; Mombasa/Kilindini (2010 US Fleet Survey Team: rig-support vessel <code>UKHO_77721</code> and harbour barges), Victoria/Seychelles (2024 Fugro survey), Dar es Salaam, and Somali coastal strandings (<code>UKHO_109150</code>, <code>UKHO_42621</code>) &mdash; with zero unattributed offshore wartime steel hulls.</div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v33_Operation_East_Africa_Madagascar_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v33_east_africa_madagascar_10_rejections.csv">Download Theater 29 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 31-Region Global Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="eaf-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>EAF-R1 &ndash; EAF-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>EAF-R1</strong></td><td><code>UKHO_77721</code></td><td>Mombasa / Kilindini 105 × 23 m Offshore Rig-Support Vessel (14 m depth)</td><td>Modern Post-War Offshore Support Vessel in Active Harbour</td><td>Intact upright 105 × 23 m hull at 4°04.407'S, 39°39.719'E (12.7 m least multibeam depth in 14 m, US Fleet Survey Team 2010); explicitly described as 'SUPERSTRUCTURE FWD. SINGLE HOLD AFT OF BRIDGE OR RIG SUPPORT TYPE OF VESSEL' — modern 23 m beam offshore support vessel in Kilindini harbour.</td></tr>
+<tr><td><strong>EAF-R2</strong></td><td><code>UKHO_109150</code></td><td>Mogadishu Coast 100 × 18.8 m Stranded Hull (3 m depth, Somalia)</td><td>Modern 2026 Remote-Sensing Beach Stranding</td><td>Newly charted 100 × 18.8 m stranded wreck at 2°07.291'N, 45°30.809'E (3 m depth, RSDRA2026000390556, Federal Government of Somalia & UKHO remote sensing imagery, Sept 2026); modern coastal stranding with zero wartime provenance.</td></tr>
+<tr><td><strong>EAF-R3</strong></td><td><code>UKHO_42621</code></td><td>Kismayo No.2 Berth 91.4 m Sunken Patrol Boats & LCT (6 m, Somalia)</td><td>Post-War Somali Civil-War Port Casualties (1993 Survey)</td><td>91.4 m berth obstruction at 0°23.242'S, 42°32.692'E (6 m depth, INS Sukhanya June 1993): 'TWO SUNKEN PATROL BOATS LIE ALONGSIDE EACH OTHER AT NO.2 BERTH, KISMAYO... LYING ON TOP OF AN LCT'; modern post-war harbour casualties.</td></tr>
+<tr><td><strong>EAF-R4</strong></td><td><code>UKHO_42490</code></td><td>Diego Suarez 75 m Drying Sailing Vessel Hulk (Madagascar)</td><td>Pre-War / Drying Intertidal Sailing Ship Hulk</td><td>75 m stranded sailing vessel hull at 12°16.556'S, 49°15.949'E (0 m drying, French chart 4697, H5831/52 & H1478/64): 'HULL OF SV, WHICH MUST ALMOST DRY COMPLETELY. THE FOREMAST STILL STANDING WITH LOWER YARD CROSSED. RUST RED'; visible intertidal sailing hulk.</td></tr>
+<tr><td><strong>EAF-R5</strong></td><td><code>UKHO_105199</code></td><td>Victoria Harbour Multiple Wrecks Cluster (61.5 × 42 m, Seychelles)</td><td>Modern Multi-Hull Port Wreck Area (2024 Fugro Survey)</td><td>Multi-wreck area at 4°39.313'S, 55°29.433'E (3.91 m least depth in 12 m, Fugro HI1839, Feb 2024) covering multiple small modern port vessels in Victoria Harbour; non-wartime coastal debris.</td></tr>
+<tr><td><strong>EAF-R6</strong></td><td><code>UKHO_65393</code></td><td>Dar es Salaam 60 m Low-Tide Harbour Wreck (Tanzania)</td><td>Modern Visible Intertidal Port Casualty (2004)</td><td>60 m wreck visible at low tide at 6°49.219'S, 39°17.549'E (0.9 m least depth in 10 m, Tanzania Harbours Authority Oct 2004 & 2012 satellite photoplot); modern coastal port loss.</td></tr>
+<tr><td><strong>EAF-R7</strong></td><td><code>UKHO_79002</code></td><td>Zanzibar Approaches 55 × 9 m Seabed Feature (13 m, Tanzania)</td><td>Probable Natural Rock Outcrop / Geological Feature (2011)</td><td>55 × 9 m feature (2.6 m height) at 6°09.447'S, 39°11.150'E (13 m depth, Fugro Survey Africa Nov 2011) explicitly flagged as 'POSSIBLE ROCK OUTCROP' in Zanzibar Harbour Approaches.</td></tr>
+<tr><td><strong>EAF-R8</strong></td><td><code>UKHO_77726</code></td><td>Mombasa Harbour 48 × 8 m Upright Barge (14 m, Kenya)</td><td>Modern Harbour Utility Barge (2010 Survey)</td><td>48 × 8 m intact upright barge at 4°03.360'S, 39°40.724'E (11.7 m least depth in 14 m, US Fleet Survey Team 2010, alongside modern harbour utility contacts UKHO_77719 / 77727); non-wartime local port barge.</td></tr>
+<tr><td><strong>EAF-R9</strong></td><td><code>UKHO_104546</code></td><td>Victoria Outer Anchorage 47 × 9.5 m Hull (20 m, Seychelles)</td><td>Unprovenanced Modern Harbour Contact (2024 Fugro Survey)</td><td>47 × 9.5 m hull (7.45 m height) at 4°36.264'S, 55°32.229'E (12.23 m least depth in 20 m, Fugro HI1839-H102-40, Oct 2024); modern fishing/coastal vessel in Victoria anchorage with zero WW1/WW2 loss match.</td></tr>
+<tr><td><strong>EAF-R10</strong></td><td><code>UKHO_80628</code></td><td>Mogadishu 42 m Collapsed Beach Stranding (0 m, Somalia)</td><td>Modern Satellite-Imaged Coastal Stranding (2013)</td><td>42 m collapsed upright hull partially buried in beach sand at 2°02.855'N, 45°22.608'E (0 m, Photoplot PG2857_1 & Flash Earth, Sept 2013); modern coastal stranding.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v33.0 · Theater 29 Complete (16th Honest-Null Audit) · Operation East Africa, Madagascar &amp; Mascarene Islands (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('eaf-map').setView([-6.0, 46.0], 4);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "EAF-R1", "id": "UKHO_77721", "lat": -4.0735, "lon": 39.662, "cand": "Mombasa / Kilindini 105 \u00d7 23 m Offshore Rig-Support Vessel (14 m depth)", "method": "Modern Post-War Offshore Support Vessel in Active Harbour"}, {"ref": "EAF-R2", "id": "UKHO_109150", "lat": 2.1215, "lon": 45.5135, "cand": "Mogadishu Coast 100 \u00d7 18.8 m Stranded Hull (3 m depth, Somalia)", "method": "Modern 2026 Remote-Sensing Beach Stranding"}, {"ref": "EAF-R3", "id": "UKHO_42621", "lat": -0.3874, "lon": 42.5449, "cand": "Kismayo No.2 Berth 91.4 m Sunken Patrol Boats & LCT (6 m, Somalia)", "method": "Post-War Somali Civil-War Port Casualties (1993 Survey)"}, {"ref": "EAF-R4", "id": "UKHO_42490", "lat": -12.2759, "lon": 49.2658, "cand": "Diego Suarez 75 m Drying Sailing Vessel Hulk (Madagascar)", "method": "Pre-War / Drying Intertidal Sailing Ship Hulk"}, {"ref": "EAF-R5", "id": "UKHO_105199", "lat": -4.6552, "lon": 55.4905, "cand": "Victoria Harbour Multiple Wrecks Cluster (61.5 \u00d7 42 m, Seychelles)", "method": "Modern Multi-Hull Port Wreck Area (2024 Fugro Survey)"}, {"ref": "EAF-R6", "id": "UKHO_65393", "lat": -6.8203, "lon": 39.2925, "cand": "Dar es Salaam 60 m Low-Tide Harbour Wreck (Tanzania)", "method": "Modern Visible Intertidal Port Casualty (2004)"}, {"ref": "EAF-R7", "id": "UKHO_79002", "lat": -6.1574, "lon": 39.1858, "cand": "Zanzibar Approaches 55 \u00d7 9 m Seabed Feature (13 m, Tanzania)", "method": "Probable Natural Rock Outcrop / Geological Feature (2011)"}, {"ref": "EAF-R8", "id": "UKHO_77726", "lat": -4.056, "lon": 39.6787, "cand": "Mombasa Harbour 48 \u00d7 8 m Upright Barge (14 m, Kenya)", "method": "Modern Harbour Utility Barge (2010 Survey)"}, {"ref": "EAF-R9", "id": "UKHO_104546", "lat": -4.6044, "lon": 55.5371, "cand": "Victoria Outer Anchorage 47 \u00d7 9.5 m Hull (20 m, Seychelles)", "method": "Unprovenanced Modern Harbour Contact (2024 Fugro Survey)"}, {"ref": "EAF-R10", "id": "UKHO_80628", "lat": 2.0476, "lon": 45.3768, "cand": "Mogadishu 42 m Collapsed Beach Stranding (0 m, Somalia)", "method": "Modern Satellite-Imaged Coastal Stranding (2013)"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
