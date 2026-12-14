@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v26.0 — Theater 22: South Africa, Cape of Good Hope &amp; Agulhas Bank</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_africa_cape.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v26.0 — Theater 22: South Africa, Cape of Good Hope &amp; Agulhas Bank" />
+  <meta property="og:description" content="9th Honest-Null Audit across 452 UKHO ADMIRALTY records off South Africa, Cape of Good Hope &amp; Agulhas Bank (0 novel proposals, 10 documented red-team rejections)." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_africa_cape.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v26.0 — Theater 22: South Africa, Cape of Good Hope &amp; Agulhas Bank" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v26.0 · Operation South Africa, Cape of Good Hope & Agulhas Bank · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #2c5e4f; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #zaf-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v26.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">748 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 22 · Pelagos v26.0 · 9th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation South Africa, Cape of Good Hope &amp; Agulhas Bank</h1>
+  <p>
+    A systematic audit of <strong>452 live UKHO ADMIRALTY hydrographic records</strong> across South Africa, Namibia, and southern Mozambique (38.0&deg;S&ndash;25.0&deg;S, 14.0&deg;E&ndash;36.0&deg;E; 258 named, 71 dead/deleted, <strong>123 live unnamed</strong>) against WWI <em>SMS Wolf</em> minefields (1917) and WWII <em>Gruppe Eisb&auml;r</em> &amp; Indian Ocean U-boat operations (1942&ndash;1944). Every unnamed contact failed red-team falsification &mdash; establishing Pelagos&rsquo;s <strong>9th Honest-Null Ocean Region (0 novel proposals)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">452</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">123</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Honest Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Why Theater 22 Scored Zero:</strong> The two largest measured unnamed hulls in the corridor (<code>UKHO_78933</code> at 101.8 m and <code>UKHO_78932</code> at 52.3 m) sit in 13&ndash;16 m water inside neutral Portuguese Louren&ccedil;o Marques (Maputo) harbour approaches where no wartime attacks occurred; Cape Town&rsquo;s 95&ndash;104 m cluster sits directly inside the 1960s&ndash;1980s ship-scuttling zone; deep Cape Point contacts (250&ndash;265 m) lack hull geometry; and remaining structural contacts are confirmed concrete caissons, scuttled artificial-reef trawlers, or abandoned oil/gas wellheads.
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v26_Operation_South_Africa_Cape_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v26_south_africa_10_rejections.csv">Download Theater 22 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 22-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="zaf-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>ZAF-R1</code> &ndash; <code>ZAF-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Method</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ZAF-R1</strong></td><td><code>UKHO_78933</code></td><td>Maputo Harbour Approaches 101.8 m Intact Hull (Fugro 2011)</td><td>Neutral Harbour Approaches & Zero Wartime Losses</td><td>Fugro 2011 multibeam survey (25°52.616'S, 32°53.458'E, 13 m depth) logs an intact 101.8 × 14.8 m wreck with bows SE, but it lies inside neutral Portuguese Lourenço Marques (Maputo) harbour approaches where zero WW1/WW2 submarine or mine sinkings occurred (all U-177/U-181/U-196/U-198 attacks occurred offshore in deep Mozambique Channel waters).</td></tr>
+<tr><td><strong>ZAF-R2</strong></td><td><code>UKHO_78932</code></td><td>Maputo Harbour Approaches 52.3 m Part-Buried Hull (Fugro 2011)</td><td>Post-War Harbour Proximity (0.66 nm from MV Maputo 1979)</td><td>Part-buried 52.3 × 11.7 m contact in 16 m depth (25°54.282'S, 32°51.253'E) sits 0.66 nm from the post-war collision wreck MV Maputo (UKHO_42301, sunk 25 March 1979) inside neutral harbour approaches; no wartime loss candidate.</td></tr>
+<tr><td><strong>ZAF-R3</strong></td><td><code>UKHO_42288</code></td><td>Maputo Bay 61 m Stranded Coaster (BREST NM 76-09-31)</td><td>Post-War Grounding / Abandonment (First Charted 1976)</td><td>61 m wreck in 3 m depth (26°00.21'S, 32°35.70'E) first reported in 1976 with black hull and off-white mast visible at high water (MV City of Guildford 1978 report: 'small coaster approx 200 ft long'); post-war coastal loss.</td></tr>
+<tr><td><strong>ZAF-R4</strong></td><td><code>UKHO_68966</code></td><td>Algoa Bay / Bird Island 1944 Charted Wreck (NM 2404/44)</td><td>Unmeasured Nearshore Reef Contact & Offshore U-Boat Mismatch</td><td>First charted 4 Nov 1944 (33°49'44"S, 26°16'30"E, 15 m water depth, 7.9 m least depth, swept by SAS Proteus 1951), but zero hull dimensions are recorded and it lies in 15 m nearshore Bird Island reef waters far inshore of U-516 (SS Deer Lodge) and U-182 (SS Llanashe) deep-water torpedoings.</td></tr>
+<tr><td><strong>ZAF-R5</strong></td><td><code>UKHO_42237</code></td><td>Off Slangkop / Cape Point 265 m Contact (Gruppe Eisbär Zone)</td><td>Missing Hull Dimensions & Spatial Separation (>20 nm)</td><td>Deep non-dangerous wreck in 265 m (34°10'00"S, 17°55'00"E, SAN 79 Oct 1990) lacks any length, width, or sonar geometry and lies >20–30 nm east of the October 1942 Gruppe Eisbär deep-water sinkings (SS Chickasaw City at 34°15'S, 17°11'E; U-179 at 33°28'S, 17°05'E).</td></tr>
+<tr><td><strong>ZAF-R6</strong></td><td><code>UKHO_42235</code></td><td>SSW of Cape Point 250 m Deep Contact (SAN NM 46/80)</td><td>Missing Hull Dimensions & No Qualifying Wartime Match</td><td>Deep unmeasured contact in 250 m (34°34'18"S, 18°22'15"E, first reported SAN NM 46/80) has zero recorded hull dimensions and no WW1/WW2 loss within positional tolerance.</td></tr>
+<tr><td><strong>ZAF-R7</strong></td><td><code>UKHO_75745 / 75741 / 75725</code></td><td>Table Bay Approaches 95–104 m Cluster (vs. SS Carlos de Eizaguirre 1917)</td><td>Post-War Scuttling Ground & Spatial Offset (13–15 nm)</td><td>Three unmeasured 95–104 m wrecks (33°50'–52'S, 18°13'–14'E) lie directly inside Cape Town's documented 1960s–1980s ship-scuttling zone (surrounded by Boston Typhoon 1978, Tristania 1978, Albacore 1975, Gamtoos, T.S. McEwen, Arum) and 13–15 nm SE of SMS Wolf mine victim SS Carlos de Eizaguirre (33°46'S, 17°59'E).</td></tr>
+<tr><td><strong>ZAF-R8</strong></td><td><code>UKHO_42212</code></td><td>Table Bay 30 × 20 m Underwater Obstruction</td><td>Non-Vessel Structure (Concrete Caisson)</td><td>Explicitly logged by SA Hydrographer (3.4.89, 33°54'14.5"S, 18°26'52"E, 10 m depth) as a 30 × 20 m concrete caisson 1,385 m from the breakwater, not a ship hull.</td></tr>
+<tr><td><strong>ZAF-R9</strong></td><td><code>UKHO_75707</code></td><td>False Bay 17 m Wreck Group (SA NM 14/69)</td><td>Intentional Post-War Artificial Reef Scuttling</td><td>Explicitly logged by South African Hydrographic Office (1.10.70, 34°06'57"S, 18°31'15"E) as 'THREE OLD TRAWLERS' intentionally scuttled as an artificial reef.</td></tr>
+<tr><td><strong>ZAF-R10</strong></td><td><code>UKHO_42185 / 42217 / 42184</code></td><td>Orange Basin / West Coast Deep Offshore Contacts (167–356 m)</td><td>Non-Vessel Industrial Infrastructure (Abandoned Wellheads)</td><td>Three deep offshore contacts (28°33'–30°43'S, 14°35'–16°12'E, 167–356 m depth) explicitly confirmed by SA Hydrographer (7.3.90) as abandoned oil/gas wellheads protruding 5 m from the seabed.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v26.0 · Theater 22 Complete (9th Honest-Null Audit) · Operation South Africa, Cape of Good Hope &amp; Agulhas Bank (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('zaf-map').setView([-31.2, 23.5], 5);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "ZAF-R1", "id": "UKHO_78933", "lat": -25.8768, "lon": 32.8909, "cand": "Maputo Harbour Approaches 101.8 m Intact Hull (Fugro 2011)", "method": "Neutral Harbour Approaches & Zero Wartime Losses"}, {"ref": "ZAF-R2", "id": "UKHO_78932", "lat": -25.9047, "lon": 32.8542, "cand": "Maputo Harbour Approaches 52.3 m Part-Buried Hull (Fugro 2011)", "method": "Post-War Harbour Proximity (0.66 nm from MV Maputo 1979)"}, {"ref": "ZAF-R3", "id": "UKHO_42288", "lat": -26.0035, "lon": 32.595, "cand": "Maputo Bay 61 m Stranded Coaster (BREST NM 76-09-31)", "method": "Post-War Grounding / Abandonment (First Charted 1976)"}, {"ref": "ZAF-R4", "id": "UKHO_68966", "lat": -33.8289, "lon": 26.275, "cand": "Algoa Bay / Bird Island 1944 Charted Wreck (NM 2404/44)", "method": "Unmeasured Nearshore Reef Contact & Offshore U-Boat Mismatch"}, {"ref": "ZAF-R5", "id": "UKHO_42237", "lat": -34.1667, "lon": 17.9167, "cand": "Off Slangkop / Cape Point 265 m Contact (Gruppe Eisb\u00e4r Zone)", "method": "Missing Hull Dimensions & Spatial Separation (>20 nm)"}, {"ref": "ZAF-R6", "id": "UKHO_42235", "lat": -34.5717, "lon": 18.3708, "cand": "SSW of Cape Point 250 m Deep Contact (SAN NM 46/80)", "method": "Missing Hull Dimensions & No Qualifying Wartime Match"}, {"ref": "ZAF-R7", "id": "UKHO_75745 / 75741 / 75725", "lat": -33.8633, "lon": 18.2167, "cand": "Table Bay Approaches 95\u2013104 m Cluster (vs. SS Carlos de Eizaguirre 1917)", "method": "Post-War Scuttling Ground & Spatial Offset (13\u201315 nm)"}, {"ref": "ZAF-R8", "id": "UKHO_42212", "lat": -33.904, "lon": 18.4478, "cand": "Table Bay 30 \u00d7 20 m Underwater Obstruction", "method": "Non-Vessel Structure (Concrete Caisson)"}, {"ref": "ZAF-R9", "id": "UKHO_75707", "lat": -34.1158, "lon": 18.5242, "cand": "False Bay 17 m Wreck Group (SA NM 14/69)", "method": "Intentional Post-War Artificial Reef Scuttling"}, {"ref": "ZAF-R10", "id": "UKHO_42185 / 42217 / 42184", "lat": -29.225, "lon": 16.1983, "cand": "Orange Basin / West Coast Deep Offshore Contacts (167\u2013356 m)", "method": "Non-Vessel Industrial Infrastructure (Abandoned Wellheads)"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
