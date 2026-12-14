@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v29.0 — Theater 25: Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/indian_ocean_bay_of_bengal.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v29.0 — Theater 25: Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives" />
+  <meta property="og:description" content="12th Honest-Null Audit + Blind Validation #13 (SS Worcestershire 1917 on unnamed UKHO_44529) across 1,717 UKHO records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/indian_ocean_bay_of_bengal.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v29.0 — Theater 25: Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v29.0 · Operation Indian Ocean, Bay of Bengal & Sri Lanka · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #ind-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v29.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">778 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 25 · Pelagos v29.0 · 12th Honest-Null Audit &amp; Blind Validation #13 · UKHO ADMIRALTY</span>
+  <h1>Operation Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives</h1>
+  <p>
+    A systematic audit of <strong>1,717 UKHO ADMIRALTY hydrographic records</strong> across the Arabian Sea, Bay of Bengal, Sri Lanka, Maldives, and Andaman &amp; Nicobar Islands (10.0&deg;S&ndash;24.0&deg;N, 65.0&deg;E&ndash;98.0&deg;E; 704 named, <strong>721 live unnamed</strong>). Blind wartime screening independently recovered <strong><em>SS Worcestershire</em> (17 Feb 1917, <em>SMS Wolf</em> minefield)</strong> on unnamed multibeam-confirmed <code>UKHO_44529</code> off Colombo, Sri Lanka (excluded as already diver- and bell-confirmed, establishing <strong>Blind Validation #13</strong>), while all remaining contacts failed red-team falsification &mdash; establishing Pelagos&rsquo;s <strong>12th Honest-Null Ocean Region (0 novel proposals)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">1,717</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">721</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">1</div><div class="l">Blind Validation (#13)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Independent Blind Validation #13 Confirmed:</strong> Without using vessel names, Pelagos recovered the 137 m British Bibby liner <em>SS Worcestershire</em> (mined 17 Feb 1917 by German commerce raider <em>SMS Wolf</em>) on unnamed <code>UKHO_44529</code> (06&deg;47.421&prime;N, 79&deg;45.486&prime;E, 57 m water depth, multibeam least depth 45.2 m, charted 1917) off Mount Lavinia, Colombo. Confirmed against Sri Lanka&rsquo;s National Shipwreck Database (<code>SL/W/COLO/M/07</code>; ship&rsquo;s bell recovered March 2014). Excluded from the novel proposal catalog and logged in the reconciled <strong>13/13 Blind Validation Ledger</strong>.
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v29_Operation_Indian_Ocean_Bay_of_Bengal_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v29_indian_ocean_bay_of_bengal_10_rejections.csv">Download Theater 25 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 25-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (1 Blind Validation + 9 Rejections)</h2>
+  <div id="ind-map"></div>
+
+  <h2>Red-Team Falsification &amp; Blind Validation Ledger (<code>IND-R1</code> &ndash; <code>IND-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification / Validation Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>IND-R1</strong></td><td><code>UKHO_44529</code></td><td>SS Worcestershire (17 Feb 1917, SMS Wolf mine) — Colombo, Sri Lanka</td><td>Already-Identified Blind Validation #13 (Diver & Bell Confirmed)</td><td>Blind wartime screening independently recovered British Bibby liner SS Worcestershire (137 m × 17 m, mined 17 Feb 1917 by German commerce raider SMS Wolf) on unnamed multibeam-confirmed UKHO_44529 (06°47.421'N, 79°45.486'E, water depth 57 m, least depth 45.2 m, 'PREVIOUSLY CHARTED AS WK (1917)', Sri Lanka Notice 1/18). Confirmed by Sri Lanka National Shipwreck Database (SL/W/COLO/M/07, 57–60 m off Mount Lavinia, ship's bell recovered March 2014). Excluded from novel catalog as Blind Validation #13.</td></tr>
+<tr><td><strong>IND-R2</strong></td><td><code>UKHO_44693</code></td><td>PNS Ghazi (S-130, ex-USS Diablo) — Visakhapatnam, Bay of Bengal</td><td>Post-WW2 Cold War Naval Wreck (4 Dec 1971, Already Known)</td><td>Unnamed UKHO contact at 17.6843°N, 83.3488°E (35 m depth, type=submarine, flag=PK) is explicitly annotated 'PAKISTANI SUBMARINE SUNK DURING HOSTILITIES (?1972) AND THOUGHT TO CONTAIN EXPLOSIVES'. Matches Pakistan Navy submarine PNS Ghazi lost 4 Dec 1971; excluded as already known and outside the 1914–1945 WW1/WW2 scope.</td></tr>
+<tr><td><strong>IND-R3</strong></td><td><code>UKHO_44295 / 72263</code></td><td>Air India Flight 855 Boeing 747 (1978, Mumbai) & 2008 Ditched Aircraft</td><td>Non-Shipwreck Civil Aviation Disasters (1978 & 2008)</td><td>UKHO_44295 (19.0808°N, 72.7678°E, 7 m depth off Bandra/Mumbai) is explicitly annotated 'WK OF JUMBO JET (DEHRA DUN NM 140T/78)' — Air India Flight 855 (Boeing 747-237B VT-EBD, crashed 1 Jan 1978); UKHO_72263 (22.5270°N, 69.6298°E, 41 m) is a 2008 ditched aircraft off Gujarat.</td></tr>
+<tr><td><strong>IND-R4</strong></td><td><code>UKHO_61463</code></td><td>Gulf of Martaban 56.3 m × 9.8 m Tanker (14 m depth, Myanmar)</td><td>Explicitly Post-War Commercial Tanker (10 Sep 2002)</td><td>Largest measured live unnamed hull across all 1,717 records in Theater 25 (15.9395°N, 97.5411°E, 56.3 × 9.8 m, 599 GRT) is a modern tanker reported sunk in 2002 (Myanmar Navy NM 5/02).</td></tr>
+<tr><td><strong>IND-R5</strong></td><td><code>UKHO_57397</code></td><td>Maldives 25 m Japanese Refrigerator Ship (30 m depth)</td><td>Post-War Deliberately Scuttled Reefer (1980)</td><td>Diver-documented 25 m vessel at 5.4850°N, 73.4000°E (intact on port side in 30 m depth) is one of two Japanese refrigerator ships deliberately sunk by their owner in 1980 (Kurt Amsler Maldives Diving Guide).</td></tr>
+<tr><td><strong>IND-R6</strong></td><td><code>UKHO_76639</code></td><td>Kelaa Island RAF Ammunition Barge (1 m depth, Maldives)</td><td>Already-Surveyed WW2 Support Barge Remains (2006)</td><td>Shallow steel barge remains (ribs and keel only) at 6.9450°N, 73.2146°E from WW2 No. 30 Advanced Flying Boat Base, already documented by the Exercise Catalina Quest expedition (Feb–Mar 2006).</td></tr>
+<tr><td><strong>IND-R7</strong></td><td><code>UKHO_45136</code></td><td>Car Nicobar Wire-Dragged Wreck (13.7 m least depth, 1953)</td><td>Unmeasured Wartime Coastal Craft Without Identity</td><td>Located at 9.1786°N, 92.8367°E (20 m water depth, confirmed by HMS Investigator 1953) and annotated 'BELIEVED TO BE A WW2 JAPANESE BOAT', but carries zero hull length/beam dimensions or archival vessel attribution.</td></tr>
+<tr><td><strong>IND-R8</strong></td><td><code>UKHO_44535 / 44590</code></td><td>Trivandrum (1944, 36 m) & Trincomalee (1941, 22 m) Legacy Contacts</td><td>Unmeasured Wartime Position-Approximate Obstructions</td><td>Legacy Admiralty wartime notices — UKHO_44535 (8.6350°N, 76.7157°E, DWPA, NM 2534/43) and UKHO_44590 (8.2537°N, 81.4817°E, foul ground PA, NM 257/41) — lack sonar confirmation or hull measurements.</td></tr>
+<tr><td><strong>IND-R9</strong></td><td><code>UKHO_44978 / 44903</code></td><td>Yangon River (1944, 15 m) & Sittwe / Oyster Island (1916, 14 m)</td><td>Unmeasured Wartime Estuarine / Port Wrecks</td><td>Shallow estuarine wrecks UKHO_44978 (16.7704°N, 96.1410°E, Yangon River, date sunk 1944, least depth 4 m) and UKHO_44903 (20.0760°N, 92.7390°E, Calcutta NM 156/16) have zero UKHO hull dimensions in heavily silted wartime port approaches.</td></tr>
+<tr><td><strong>IND-R10</strong></td><td><code>UKHO_45111 / 45139 / 82374 / 83671</code></td><td>Myanmar Barge (1972), Andaman Trawler (1989), GRP Boat & Chagos Dolphin</td><td>Post-War Small Craft & Port Infrastructure (1972–2015)</td><td>All remaining measured live unnamed contacts across the 1,717-record Indian Ocean theater are post-war small craft or infrastructure: 25 × 6.1 m barge (1972), 19.2 m trawler (1989, 490 m), 13.3 × 3.2 m GRP boat (2015), and 8 × 4 m Chagos mooring dolphin (2015).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v29.0 · Theater 25 Complete (12th Honest-Null Audit + Blind Validation #13) · Operation Indian Ocean, Bay of Bengal, Sri Lanka &amp; Maldives (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('ind-map').setView([11.5, 83.0], 5);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "IND-R1", "id": "UKHO_44529", "lat": 6.7904, "lon": 79.7581, "cand": "SS Worcestershire (17 Feb 1917, SMS Wolf mine) \u2014 Colombo, Sri Lanka", "method": "Already-Identified Blind Validation #13 (Diver & Bell Confirmed)", "blind": true}, {"ref": "IND-R2", "id": "UKHO_44693", "lat": 17.6843, "lon": 83.3488, "cand": "PNS Ghazi (S-130, ex-USS Diablo) \u2014 Visakhapatnam, Bay of Bengal", "method": "Post-WW2 Cold War Naval Wreck (4 Dec 1971, Already Known)", "blind": false}, {"ref": "IND-R3", "id": "UKHO_44295 / 72263", "lat": 19.0808, "lon": 72.7678, "cand": "Air India Flight 855 Boeing 747 (1978, Mumbai) & 2008 Ditched Aircraft", "method": "Non-Shipwreck Civil Aviation Disasters (1978 & 2008)", "blind": false}, {"ref": "IND-R4", "id": "UKHO_61463", "lat": 15.9395, "lon": 97.5411, "cand": "Gulf of Martaban 56.3 m \u00d7 9.8 m Tanker (14 m depth, Myanmar)", "method": "Explicitly Post-War Commercial Tanker (10 Sep 2002)", "blind": false}, {"ref": "IND-R5", "id": "UKHO_57397", "lat": 5.485, "lon": 73.4, "cand": "Maldives 25 m Japanese Refrigerator Ship (30 m depth)", "method": "Post-War Deliberately Scuttled Reefer (1980)", "blind": false}, {"ref": "IND-R6", "id": "UKHO_76639", "lat": 6.945, "lon": 73.2146, "cand": "Kelaa Island RAF Ammunition Barge (1 m depth, Maldives)", "method": "Already-Surveyed WW2 Support Barge Remains (2006)", "blind": false}, {"ref": "IND-R7", "id": "UKHO_45136", "lat": 9.1786, "lon": 92.8367, "cand": "Car Nicobar Wire-Dragged Wreck (13.7 m least depth, 1953)", "method": "Unmeasured Wartime Coastal Craft Without Identity", "blind": false}, {"ref": "IND-R8", "id": "UKHO_44535 / 44590", "lat": 8.635, "lon": 76.7157, "cand": "Trivandrum (1944, 36 m) & Trincomalee (1941, 22 m) Legacy Contacts", "method": "Unmeasured Wartime Position-Approximate Obstructions", "blind": false}, {"ref": "IND-R9", "id": "UKHO_44978 / 44903", "lat": 16.7704, "lon": 96.141, "cand": "Yangon River (1944, 15 m) & Sittwe / Oyster Island (1916, 14 m)", "method": "Unmeasured Wartime Estuarine / Port Wrecks", "blind": false}, {"ref": "IND-R10", "id": "UKHO_45111 / 45139 / 82374 / 83671", "lat": 15.613, "lon": 95.8205, "cand": "Myanmar Barge (1972), Andaman Trawler (1989), GRP Boat & Chagos Dolphin", "method": "Post-War Small Craft & Port Infrastructure (1972\u20132015)", "blind": false}];
+  pts.forEach(function(p) {
+    var col = p.blind ? '#8c6a2b' : '#78716c';
+    var fill = p.blind ? '#b45309' : '#a8a29e';
+    L.circleMarker([p.lat, p.lon], { radius: p.blind ? 8 : 6.5, color: col, fillColor: fill, fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
