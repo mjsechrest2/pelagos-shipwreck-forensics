@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v31.0 — Theater 27: Canada Atlantic, St. Lawrence &amp; Grand Banks</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/canada_atlantic_grand_banks.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v31.0 — Theater 27: Canada Atlantic, St. Lawrence &amp; Grand Banks" />
+  <meta property="og:description" content="14th Honest-Null Audit (0 novel proposals, 10 documented rejections) across 472 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/canada_atlantic_grand_banks.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v31.0 — Theater 27: Canada Atlantic, St. Lawrence &amp; Grand Banks" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v31.0 · Operation Canada Atlantic, St. Lawrence & Grand Banks · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #can-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v31.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">798 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 27 · Pelagos v31.0 · 14th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation Canada Atlantic, St. Lawrence &amp; Grand Banks</h1>
+  <p>
+    A systematic audit of <strong>472 UKHO ADMIRALTY hydrographic records</strong> across Atlantic Canada, the Gulf of St. Lawrence, Nova Scotia, Newfoundland, Labrador, and the Grand Banks (43.0&deg;N&ndash;62.0&deg;N, 71.0&deg;W&ndash;45.0&deg;W; 170 named, <strong>278 live unnamed</strong>). Despite intense WW1 and WW2 U-boat campaigns across Halifax Approaches, Cabot Strait, and the St. Lawrence, UKHO ADMIRALTY contains zero measured offshore steel hulls in Canadian waters &mdash; establishing Pelagos&rsquo;s <strong>14th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">472</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">278</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Why This Theater Audited Cleanly as Honest Null:</strong> Across all <strong>133 offshore live unnamed contacts (&ge;30 m depth)</strong> on the Scotian Shelf, Grand Banks, Placentia Bay, Cabot Strait, and Bay of Fundy, UKHO holds only unmeasured secondary chart copies from Canadian Hydrographic Service (CHS) and USNOO charts. The only three measured contacts are a 1923 peacetime wharf hulk (<code>UKHO_54341</code>) and two 1971 coastal schooners (<code>UKHO_54555</code>, <code>UKHO_54368</code>).
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v31_Operation_Canada_Atlantic_Grand_Banks_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v31_canada_atlantic_10_rejections.csv">Download Theater 27 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 27-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="can-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>CAN-R1</code> &ndash; <code>CAN-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CAN-R1</strong></td><td><code>UKHO_54341</code></td><td>Catalina Harbour / Port Union Wharf 82.3 m Hull (Newfoundland)</td><td>Interwar Peacetime Port Hulk (1923, 5 m Depth)</td><td>The only large measured live unnamed contact in the entire 472-record Canada Atlantic theater (48.5000°N, 53.0500°W, ~270 ft / 82.3 m off Port Union Wharf in 5 m water) is explicitly dated 1923 (UKHO 5069/23); interwar peacetime harbour loss outside WW1/WW2 combat scope.</td></tr>
+<tr><td><strong>CAN-R2</strong></td><td><code>UKHO_54555 / 54368</code></td><td>Newfoundland Stranded Schooners (21.3 m, Pigeoniere Arm & Fogo Island)</td><td>Post-War Coastal Wooden Schooners (1971)</td><td>The only other two measured live unnamed contacts across Canada Atlantic — UKHO_54555 (50.3792°N, 56.5125°W, 21.3 m schooner north of Government Wharf) and UKHO_54368 (49.6083°N, 54.1750°W, 21.3 m schooner off Seldom-Come-By Jetty) — are post-war coastal wooden schooners charted in 1971.</td></tr>
+<tr><td><strong>CAN-R3</strong></td><td><code>UKHO_73040 / 54360</code></td><td>Flemish Cap / Grand Banks Deep Contacts (3,200 m & 250 m)</td><td>Unmeasured Secondary USNOO / CHS Chart Symbols</td><td>Deep offshore contacts UKHO_73040 (44.0000°N, 48.3500°W, 3,200 m, USNOO BC 508, 1970) and UKHO_54360 (47.9167°N, 48.5167°W, 250 m, USNOO BC 509 / CAN 4049) carry zero hull length, beam, or multibeam verification in UKHO.</td></tr>
+<tr><td><strong>CAN-R4</strong></td><td><code>UKHO_54408</code></td><td>Hermitage Bay / South Newfoundland Restricted 'WKS' Zone (600 m)</td><td>Unmeasured 1-Mile Multi-Wreck Restricted Area (CAN 4644)</td><td>Charted at 47.6633°N, 56.1217°W (600 m depth) via Canadian Chart 4644 (NM Block 873/87) as a 1-mile radius restricted area labeled 'WKS' without individual hull coordinates, sonar dimensions, or vessel identity.</td></tr>
+<tr><td><strong>CAN-R5</strong></td><td><code>UKHO_54300 / 54426</code></td><td>Laurentian Channel / Cabot Strait Deep Contacts (380 m & 250 m)</td><td>Unmeasured Offshore Chart Copies in Crowded Convoy Lane</td><td>Deep Cabot Strait / Banquereau contacts UKHO_54300 (44.2583°N, 57.8417°W, 380 m, 1986) and UKHO_54426 (47.6450°N, 58.3900°W, 250 m, CAN NM 806/89) have zero hull dimensions or sonar geometry; cannot be matched to wartime St. Lawrence / Cabot Strait losses.</td></tr>
+<tr><td><strong>CAN-R6</strong></td><td><code>UKHO_54214 / 54254 / 54249 / 54253</code></td><td>Halifax Approaches / Scotian Shelf Deep Cluster (220–260 m)</td><td>Unmeasured CHS Chart Symbols & Conflicting Chart Deletions</td><td>Four deep Scotian Shelf contacts off Halifax (43.71–44.20°N, 62.70–63.86°W, 220–260 m, CAN 4012/8007) carry zero hull dimensions and show conflicting historical chart deletions ('NOT SHOWN ON CANADIAN 4012/4013').</td></tr>
+<tr><td><strong>CAN-R7</strong></td><td><code>UKHO_54330 / 54354 / 54335</code></td><td>Placentia Bay Deep Trio (205–240 m, Newfoundland)</td><td>Unmeasured CHS Chart 4622 Symbols (1986–1989)</td><td>Three deep unnamed contacts in Placentia Bay (46.88–47.03°N, 54.53–54.80°W, 205–240 m, copied from CAN 4622 / NM 116/87) lack hull dimensions, least-depth soundings, or wartime provenance.</td></tr>
+<tr><td><strong>CAN-R8</strong></td><td><code>UKHO_54139 / 54114 / 54122 / 54115</code></td><td>Bay of Fundy / Grand Manan Deep Basin Cluster (190–220 m)</td><td>Unmeasured CHS LC 4011/4012 Offshore Contacts</td><td>Four deep Gulf of Maine / Bay of Fundy contacts (43.45–44.62°N, 66.50–67.05°W, 190–220 m) are unmeasured secondary copies from Canadian charts with zero sonar length/beam data.</td></tr>
+<tr><td><strong>CAN-R9</strong></td><td><code>UKHO_54480 / 54435 / 54436</code></td><td>Sydney Harbour, Nova Scotia Wartime-Dated Wharf Strandings (0–3 m)</td><td>Shallow Intertidal / Wharf Hulks Without Dimensions (1944)</td><td>Wartime-charted contacts UKHO_54480 (46.3083°N, 60.2881°W, 0 m), UKHO_54435 (46.1506°N, 60.1978°W, 2 m), and UKHO_54436 (46.1361°N, 60.1965°W, 3 m, 'STRANDED WKS ALONGSIDE WHARVES', CAN 492, 1944) are shallow harbour hulks lacking vessel dimensions or combat identity.</td></tr>
+<tr><td><strong>CAN-R10</strong></td><td><code>UKHO_72983 / 72984 / 54362</code></td><td>Northumberland Strait Wartime Strandings (1943) & Avalon 190 m Contact</td><td>Unmeasured Secondary CHS Records (CHS National Jurisdiction)</td><td>UKHO_72983 and UKHO_72984 (46.236–46.238°N, 64.525–64.526°W, 0 m, 1943) are shallow unmeasured strandings, while UKHO_54362 (48.0053°N, 51.9528°W, 190 m, CAN NM 575/91) lacks sonar geometry; primary multibeam wreck surveys in Canadian waters reside with the Canadian Hydrographic Service (CHS).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v31.0 · Theater 27 Complete (14th Honest-Null Audit) · Operation Canada Atlantic, St. Lawrence &amp; Grand Banks (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('can-map').setView([46.8, -58.0], 5);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "CAN-R1", "id": "UKHO_54341", "lat": 48.5, "lon": -53.05, "cand": "Catalina Harbour / Port Union Wharf 82.3 m Hull (Newfoundland)", "method": "Interwar Peacetime Port Hulk (1923, 5 m Depth)"}, {"ref": "CAN-R2", "id": "UKHO_54555 / 54368", "lat": 50.3792, "lon": -56.5125, "cand": "Newfoundland Stranded Schooners (21.3 m, Pigeoniere Arm & Fogo Island)", "method": "Post-War Coastal Wooden Schooners (1971)"}, {"ref": "CAN-R3", "id": "UKHO_73040 / 54360", "lat": 44.0, "lon": -48.35, "cand": "Flemish Cap / Grand Banks Deep Contacts (3,200 m & 250 m)", "method": "Unmeasured Secondary USNOO / CHS Chart Symbols"}, {"ref": "CAN-R4", "id": "UKHO_54408", "lat": 47.6633, "lon": -56.1217, "cand": "Hermitage Bay / South Newfoundland Restricted 'WKS' Zone (600 m)", "method": "Unmeasured 1-Mile Multi-Wreck Restricted Area (CAN 4644)"}, {"ref": "CAN-R5", "id": "UKHO_54300 / 54426", "lat": 44.2583, "lon": -57.8417, "cand": "Laurentian Channel / Cabot Strait Deep Contacts (380 m & 250 m)", "method": "Unmeasured Offshore Chart Copies in Crowded Convoy Lane"}, {"ref": "CAN-R6", "id": "UKHO_54214 / 54254 / 54249 / 54253", "lat": 43.9695, "lon": -62.9472, "cand": "Halifax Approaches / Scotian Shelf Deep Cluster (220\u2013260 m)", "method": "Unmeasured CHS Chart Symbols & Conflicting Chart Deletions"}, {"ref": "CAN-R7", "id": "UKHO_54330 / 54354 / 54335", "lat": 46.8833, "lon": -54.8, "cand": "Placentia Bay Deep Trio (205\u2013240 m, Newfoundland)", "method": "Unmeasured CHS Chart 4622 Symbols (1986\u20131989)"}, {"ref": "CAN-R8", "id": "UKHO_54139 / 54114 / 54122 / 54115", "lat": 44.355, "lon": -66.7167, "cand": "Bay of Fundy / Grand Manan Deep Basin Cluster (190\u2013220 m)", "method": "Unmeasured CHS LC 4011/4012 Offshore Contacts"}, {"ref": "CAN-R9", "id": "UKHO_54480 / 54435 / 54436", "lat": 46.1506, "lon": -60.1978, "cand": "Sydney Harbour, Nova Scotia Wartime-Dated Wharf Strandings (0\u20133 m)", "method": "Shallow Intertidal / Wharf Hulks Without Dimensions (1944)"}, {"ref": "CAN-R10", "id": "UKHO_72983 / 72984 / 54362", "lat": 48.0053, "lon": -51.9528, "cand": "Northumberland Strait Wartime Strandings (1943) & Avalon 190 m Contact", "method": "Unmeasured Secondary CHS Records (CHS National Jurisdiction)"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
