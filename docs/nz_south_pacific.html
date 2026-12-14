@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v30.0 — Theater 26: New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/nz_south_pacific.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v30.0 — Theater 26: New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific" />
+  <meta property="og:description" content="13th Honest-Null Audit (0 novel proposals, 10 documented rejections) across 420 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/nz_south_pacific.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v30.0 — Theater 26: New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v30.0 · Operation New Zealand & South Pacific · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #spc-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v30.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">788 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 26 · Pelagos v30.0 · 13th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific</h1>
+  <p>
+    A systematic audit of <strong>420 UKHO ADMIRALTY hydrographic records</strong> across New Zealand, Fiji, Vanuatu, Tonga, Samoa, the Cook Islands, and French Polynesia (52.0&deg;S&ndash;10.0&deg;S, east of 165.0&deg;E to 130.0&deg;W; 127 named, <strong>245 live unnamed</strong>). Every measured unnamed contact resolves to post-war scuttled Port Vila dive wrecks, the Qantas Sandringham flying boat, modern Suva/Tonga/Santo port casualties, or post-war reef strandings &mdash; establishing Pelagos&rsquo;s <strong>13th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">420</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">245</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Why This Theater Audited Cleanly as Honest Null:</strong> South of 28&deg;S (New Zealand, Chatham Rise, and Kermadec Arc), UKHO ADMIRALTY contains <strong>0 live unnamed contacts</strong> (national wreck inventories are maintained by Land Information New Zealand). North of 28&deg;S (Vanuatu, Fiji, Tonga, Samoa, and Cook Islands), all 29 multibeam-measured live unnamed contacts are confirmed post-war losses (1976&ndash;2026), scuttled dive-tourism hulks in Port Vila Harbour, or modern port casualties in Suva and Luganville.
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v30_Operation_NZ_South_Pacific_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v30_nz_south_pacific_10_rejections.csv">Download Theater 26 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 26-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="spc-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>SPC-R1</code> &ndash; <code>SPC-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SPC-R1</strong></td><td><code>UKHO_79209</code></td><td>Port Vila Harbour 32 m × 26 m Flying Boat (38 m depth, Vanuatu)</td><td>Post-War Civil Aviation Wreck (Qantas Sandringham Dive Site)</td><td>Multibeam-confirmed intact aircraft at 17°45.273'S, 168°18.587'E (32 × 26 m wingspan/fuselage, least depth 30.31 m in 38 m water, SPC HI 1465) matches the well-known Port Vila recreational dive site of the post-war Qantas Short S.23/Sandringham flying boat (Tasman, 33 m+ wingspan); non-shipwreck civil aircraft.</td></tr>
+<tr><td><strong>SPC-R2</strong></td><td><code>UKHO_82003 / 101512 / 82725 / 82724</code></td><td>Port Vila Harbour Scuttled Dive-Wreck & Cyclone Cluster (31–42.6 m)</td><td>Post-War Scuttled Inter-Island Traders & Cyclone Losses</td><td>Four multibeam-measured hulls clustered inside Port Vila Harbour (-17.755°S, 168.303–168.311°E, 31–42.6 m lengths, 32–40 m depths, surveyed 2014–2025) correspond to Vanuatu's post-war scuttled artificial-reef traders (Konanda, Semle Federsen, MV Henry Bonneaud) and Cyclone Uma/Pam harbour casualties; zero WW1/WW2 combat losses.</td></tr>
+<tr><td><strong>SPC-R3</strong></td><td><code>UKHO_82100 / 82099</code></td><td>Espiritu Santo / Segond Channel Hulls (47 × 7 m & 24.4 × 7.4 m)</td><td>Post-War Harbour Craft in Surveyed Santo Corridor</td><td>Multibeam contacts UKHO_82100 (15°35.215'S, 167°14.457'E, 47 × 7 m upright, 26.5 m) and UKHO_82099 (15°31.545'S, 167°14.713'E, 24.4 × 7.4 m, 15 m, RVS Turoroa HI 1446) lie in the heavily surveyed Luganville/Segond Channel commercial harbour with no unresolved WW1/WW2 archival match (USS Tucker lies 9.5 nm west at 15°38.5'S, 167°05.3'E).</td></tr>
+<tr><td><strong>SPC-R4</strong></td><td><code>UKHO_79612 / 79613</code></td><td>Suva Harbour Mooring-Collision Pair (54 × 15 m & 41 × 7 m, Fiji)</td><td>Explicitly Modern Port Casualties (2012 Survey)</td><td>UKHO Fiji Navy survey records at 18°08.42'S, 178°24.77'E (15 m depth) explicitly state UKHO_79612 'SANK AT MOORINGS' and UKHO_79613 'SANK FOLLOWING COLLISION WITH SUNKEN WK [79612]'; modern Suva port casualties.</td></tr>
+<tr><td><strong>SPC-R5</strong></td><td><code>UKHO_107930</code></td><td>Suva Approach 74 m Stranded Wreck (Fiji)</td><td>Modern 2026 Casualty (Maritime NZ Nav Warning 133/26)</td><td>Stranded 74 m wreck at 18°06.58'S, 178°23.26'E first reported 20 May 2026 via Maritime New Zealand Navigational Warning 133/26; modern vessel stranding.</td></tr>
+<tr><td><strong>SPC-R6</strong></td><td><code>UKHO_48534</code></td><td>New Caledonia East Coast 76.2 m Stranded Reef Wreck (9 m)</td><td>Post-War Coastal Reef Stranding (French Chart 7073, 1986)</td><td>Visible stranded 76.2 m hull at 21°36.797'S, 166°14.933'E first charted on French Hydrographic Chart 7073 (1986 edn); zero WW1/WW2 naval or merchant combat loss in New Caledonia coastal lagoon.</td></tr>
+<tr><td><strong>SPC-R7</strong></td><td><code>UKHO_48415 / 48424 / 48425</code></td><td>Suva Reef Fishing Vessel (1978), Barge (1984) & Cyclone Eric Yacht (1985)</td><td>Explicitly Post-War Reef Groundings & Cyclone Losses (1978–1985)</td><td>UKHO_48415 is a 30.5 m North Korean fishing vessel grounded 14 Mar 1978 (Lloyd's List); UKHO_48424 is a 20.1 m barge stranded 17 Dec 1984; UKHO_48425 is a 10.6 m wooden yacht driven ashore during Cyclone Eric (18–19 Jan 1985).</td></tr>
+<tr><td><strong>SPC-R8</strong></td><td><code>UKHO_48381</code></td><td>Pukapuka / Danger Island 40 m Inverted Coaster (Cook Islands)</td><td>Post-War Atoll Reef Stranding (Charted 1987)</td><td>Upside-down 40 m coaster hull visible on the southwest reef of Motu Ko, Pukapuka (10°57'S, 165°49.6'W, reported by SS Sea Cloud 1987, Brest NM 92/47/18); post-war inter-island stranding.</td></tr>
+<tr><td><strong>SPC-R9</strong></td><td><code>UKHO_48311 / 48308 / 48337</code></td><td>Nuku'alofa Fishing Vessel (1989), Scuttled Hull (1987) & Samoa Aircraft (1976)</td><td>Post-War Tonga Harbour Wrecks & 1976 Civil Aviation Ditching</td><td>UKHO_48311 (33.5 m fishing vessel off Vuna Wharf, Tonga, 1989), UKHO_48308 (deliberately scuttled vessel off Nuku'alofa, 1987), and UKHO_48337 (civil aircraft ditched 160 mi south of Pago Pago on 12 Feb 1976 in 4,400 m) are confirmed post-war non-combat losses.</td></tr>
+<tr><td><strong>SPC-R10</strong></td><td><code>NZ-UKHO-GAP</code></td><td>New Zealand, Chatham Rise & Kermadec Corridor (28°S–52°S)</td><td>Zero Live Unnamed UKHO Coverage (LINZ National Jurisdiction)</td><td>UKHO ADMIRALTY contains exactly 0 live unnamed contacts south of 28°S across New Zealand, Cook Strait, the Chatham Rise, and the Kermadec Arc because national hydrographic wreck inventories are maintained separately by Land Information New Zealand (LINZ).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v30.0 · Theater 26 Complete (13th Honest-Null Audit) · Operation New Zealand, Fiji, Vanuatu, Tonga &amp; South Pacific (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('spc-map').setView([-19.5, 174.0], 4);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "SPC-R1", "id": "UKHO_79209", "lat": -17.7546, "lon": 168.3098, "cand": "Port Vila Harbour 32 m \u00d7 26 m Flying Boat (38 m depth, Vanuatu)", "method": "Post-War Civil Aviation Wreck (Qantas Sandringham Dive Site)"}, {"ref": "SPC-R2", "id": "UKHO_82003 / 101512 / 82725 / 82724", "lat": -17.7553, "lon": 168.3107, "cand": "Port Vila Harbour Scuttled Dive-Wreck & Cyclone Cluster (31\u201342.6 m)", "method": "Post-War Scuttled Inter-Island Traders & Cyclone Losses"}, {"ref": "SPC-R3", "id": "UKHO_82100 / 82099", "lat": -15.5869, "lon": 167.241, "cand": "Espiritu Santo / Segond Channel Hulls (47 \u00d7 7 m & 24.4 \u00d7 7.4 m)", "method": "Post-War Harbour Craft in Surveyed Santo Corridor"}, {"ref": "SPC-R4", "id": "UKHO_79612 / 79613", "lat": -18.1403, "lon": 178.4128, "cand": "Suva Harbour Mooring-Collision Pair (54 \u00d7 15 m & 41 \u00d7 7 m, Fiji)", "method": "Explicitly Modern Port Casualties (2012 Survey)"}, {"ref": "SPC-R5", "id": "UKHO_107930", "lat": -18.1097, "lon": 178.3877, "cand": "Suva Approach 74 m Stranded Wreck (Fiji)", "method": "Modern 2026 Casualty (Maritime NZ Nav Warning 133/26)"}, {"ref": "SPC-R6", "id": "UKHO_48534", "lat": -21.6133, "lon": 166.2489, "cand": "New Caledonia East Coast 76.2 m Stranded Reef Wreck (9 m)", "method": "Post-War Coastal Reef Stranding (French Chart 7073, 1986)"}, {"ref": "SPC-R7", "id": "UKHO_48415 / 48424 / 48425", "lat": -18.165, "lon": 178.4018, "cand": "Suva Reef Fishing Vessel (1978), Barge (1984) & Cyclone Eric Yacht (1985)", "method": "Explicitly Post-War Reef Groundings & Cyclone Losses (1978\u20131985)"}, {"ref": "SPC-R8", "id": "UKHO_48381", "lat": -10.95, "lon": -165.8267, "cand": "Pukapuka / Danger Island 40 m Inverted Coaster (Cook Islands)", "method": "Post-War Atoll Reef Stranding (Charted 1987)"}, {"ref": "SPC-R9", "id": "UKHO_48311 / 48308 / 48337", "lat": -21.1308, "lon": -175.1959, "cand": "Nuku'alofa Fishing Vessel (1989), Scuttled Hull (1987) & Samoa Aircraft (1976)", "method": "Post-War Tonga Harbour Wrecks & 1976 Civil Aviation Ditching"}, {"ref": "SPC-R10", "id": "NZ-UKHO-GAP", "lat": -36.85, "lon": 175.0, "cand": "New Zealand, Chatham Rise & Kermadec Corridor (28\u00b0S\u201352\u00b0S)", "method": "Zero Live Unnamed UKHO Coverage (LINZ National Jurisdiction)"}];
+  pts.forEach(function(p) {
+    var lon = p.lon < 0 ? p.lon + 360 : p.lon;
+    L.circleMarker([p.lat, lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
