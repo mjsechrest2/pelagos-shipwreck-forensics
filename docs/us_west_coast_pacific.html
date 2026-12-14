@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v22.0 — U.S. West Coast, Alaska &amp; Pacific Approaches Audit</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v18.0 · Operation Southeast Asia, Malacca & South China Sea (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.1pt; line-height: 1.7; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 11px; white-space: nowrap; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8c6a2b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#8c6a2b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">Pelagos</span>
+      <span class="pelagos-brand-ver">v22.0 · 245 Graded</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
+      <a class="pelagos-hide-sm" href="index.html#validation">Validations</a>
+      <a class="pelagos-hide-sm" href="index.html#map">Map</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
+      <a class="pelagos-hide-sm" href="index.html#audit">706 Rejections</a>
+      <details class="pelagos-dropdown">
+        <summary>Regions (18) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+          <a href="index.html" class="active-theater"><span>1. Irish Waters</span><span class="t-badge">154 proposed</span></a>
+          <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33 proposed</span></a>
+          <a href="channel_dover.html"><span>3. English Channel & Dover Strait</span><span class="t-badge">11 proposed</span></a>
+          <a href="north_sea.html"><span>4. North Sea & East Coast UK</span><span class="t-badge">18 proposed</span></a>
+          <a href="northern_isles.html"><span>5. Northern Isles (Orkney & Shetland)</span><span class="t-badge">20 proposed</span></a>
+          <a href="irish_sea.html"><span>6. Irish Sea, Bristol Channel & Wales</span><span class="t-badge">1 proposed</span></a>
+          <a href="bay_of_biscay.html"><span>7. Bay of Biscay & French Atlantic</span><span class="t-badge">2 proposed</span></a>
+          <a href="dutch_german_bight.html"><span>8. Dutch, Belgian & German Bight</span><span class="t-badge">1 proposed</span></a>
+          <a href="skagerrak_norway.html"><span>9. Skagerrak, Kattegat & Norway</span><span class="t-badge">1 proposed</span></a>
+          <a href="iberian_gibraltar.html"><span>10. Iberian Approaches & Gibraltar</span><span class="t-badge">0 proposed</span></a>
+          <a href="us_east_coast.html"><span>11. US East Coast "Torpedo Alley"</span><span class="t-badge">0 proposed</span></a>
+          <a href="central_eastern_med.html"><span>12. Central & Eastern Mediterranean</span><span class="t-badge">1 proposed</span></a>
+          <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">0 proposed</span></a>
+          <a href="se_asia_malacca_scs.html"><span>14. Southeast Asia, Malacca & SCS</span><span class="t-badge">1 proposed</span></a>
+          <a href="west_africa_morocco_canaries.html"><span>15. West Africa, Morocco &amp; Canaries</span><span class="t-badge">1 proposed</span></a>
+          <a href="arctic_northern_norway.html"><span>16. Arctic, N. Norway &amp; Barents</span><span class="t-badge">1 proposed</span></a>
+          <a href="gulf_mexico_caribbean.html"><span>17. Gulf of Mexico &amp; Caribbean</span><span class="t-badge">0 (null)</span></a>
+          <a href="us_west_coast_pacific.html"><span>18. U.S. West Coast &amp; Pacific</span><span class="t-badge">0 (null)</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="pelagos-container" style="max-width:1120px;margin:2rem auto;padding:0 1.25rem;">
+  <div style="margin-bottom:1.5rem;">
+    <span style="display:inline-block;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8c6a2b;font-weight:700;margin-bottom:0.4rem;">Theater 18 · Pelagos v22.0 · Honest-Null Audit &amp; 2 Blind Validations · NOAA AWOIS</span>
+    <h1 style="font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;margin:0 0 0.75rem;color:#1c1917;">U.S. West Coast, Alaska &amp; Pacific Approaches</h1>
+    <p style="font-size:1.05rem;line-height:1.65;color:#44403c;max-width:860px;margin:0;">
+      A systematic audit of <strong>866 NOAA AWOIS hydrographic records</strong> across California, Oregon, Washington, Alaska, and Hawaii (18.0&deg;&ndash;62.0&deg;N, 179.0&deg;&ndash;116.0&deg;W) against <strong>127 WW1 and WW2 regional losses</strong>. Blind screening independently recovered <strong>two known San Diego naval wrecks</strong> listed as <code>UNKNOWN</code> in AWOIS (<strong>ex-USS S-37</strong> and <strong>USS PC-815</strong>, excluded from the novel catalog as already-documented dive sites), while all 8 remaining offshore targets failed red-team falsification &mdash; establishing Pelagos&rsquo;s <strong>5th Honest-Null Region (0 novel proposals)</strong>.
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.9rem;margin:1.5rem 0;">
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Proposed Attributions</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">0 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Honest Null)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Blind Validations</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#8c6a2b;">2 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Excluded)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Total Rejections</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">10</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">NOAA AWOIS Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">866</div>
+    </div>
+  </div>
+
+  <div style="background:#fffbeb;border-left:4px solid #b45309;padding:1rem 1.25rem;border-radius:6px;margin:1.25rem 0;font-size:0.93rem;color:#451a03;line-height:1.6;">
+    <strong>Two Independent Blind Validations Confirmed:</strong> Without using vessel names, Pelagos recovered <em>ex-USS S-37 (SS-142)</em> on unnamed <code>AWOIS_50325</code> within 0.05 nm (90 m) of its known Imperial Beach wreck site, and <em>USS PC-815</em> on unnamed <code>AWOIS_50331</code> off Point Loma. Both are excluded from the 245 novel/graded catalog and logged in the reconciled <strong>10/10 Blind Validation Ledger</strong>.
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0 2rem;">
+    <a href="data/Pelagos_v22_Operation_US_West_Coast_Pacific_Dossier.pdf" style="background:#1c1917;color:#faf9f5;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download Theater 18 PDF Audit</a>
+    <a href="data/pelagos_v22_us_west_coast_pacific_10_rejections.csv" style="background:#ffffff;color:#1c1917;border:1px solid #d6d3d1;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download 10 Rejections CSV</a>
+  </div>
+
+  <section style="background:#ffffff;border:1px solid #e7e5e4;border-radius:10px;padding:1.5rem;margin-bottom:2rem;">
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;margin:0 0 0.75rem;color:#1c1917;">Audited NOAA AWOIS Contacts (2 Blind Validations + 8 Rejections)</h2>
+    <div id="usw-map" style="height:360px;border-radius:8px;border:1px solid #d6d3d1;margin-bottom:1.25rem;"></div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="background:#f5f3ec;border-bottom:2px solid #d6d3d1;text-align:left;">
+            <th style="padding:0.55rem;">Ref</th>
+            <th style="padding:0.55rem;">AWOIS ID</th>
+            <th style="padding:0.55rem;">Candidate / Contact</th>
+            <th style="padding:0.55rem;">Validation / Falsification Method</th>
+            <th style="padding:0.55rem;">Audit Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>USW-R1</strong></td><td><code>AWOIS_50325</code></td><td>ex-USS S-37 (SS-142) — Imperial Beach, CA</td><td>Already-Identified Blind Validation (Diver-Confirmed)</td><td>Blind wartime-provenance screening independently recovered decommissioned S-class submarine ex-USS S-37 (SS-142, lost under tow off Imperial Beach, CA in Feb 1945) on unnamed NOAA record AWOIS_50325 (32°36.30'N, 117°08.24'W, 'SUBMARINE; SUNK 4/25/45; LEAST DEPTH 16 FT') within 0.05 nm (90 m) of its known coordinates (32°36.254'N, 117°08.233'W). Excluded from novel count because the wreck is an already-documented California dive site.</td></tr>
+<tr><td><strong>USW-R2</strong></td><td><code>AWOIS_50331</code></td><td>USS PC-815 — Point Loma / San Diego, CA</td><td>Already-Identified Blind Validation (Diver-Confirmed)</td><td>Blind screening independently recovered PC-461-class submarine chaser USS PC-815 (rammed & sunk 11 Sep 1945 off Point Loma, demolished by US Navy divers 27–28 Sep 1945) on unnamed NOAA record AWOIS_50331 (32°37'33"N, 117°14'14"W, 'NM40/45-- U.S. NAVY, DATED 10/3/45; WRECKAGE MARKED BY TWO BUOYS'). Excluded from novel count because PC-815 is a well-known San Diego dive site.</td></tr>
+<tr><td><strong>USW-R3</strong></td><td><code>AWOIS_50380</code></td><td>Yakutat Bay 1944 Wreck / Barge Saint David (1917)</td><td>Missing Hull Dimensions & Unverified Archival Identity</td><td>NOAA H9686/77-78 and F00435/1997 confirm a large upright/bow-down wreck in Yakutat Bay (59°33'04.1"N, 139°47'03.5"W, 12.7 fm / 23.2 m LD, first charted NM7/44; local tradition cites a 1944 WWII munitions ship). Rejected because NOAA records contain zero hull length or beam measurements and no corresponding 1943–1944 Yakutat munitions-ship sinking exists in official WW2 loss archives (nearest documented loss is 1917 ore barge Saint David 2.98 nm away).</td></tr>
+<tr><td><strong>USW-R4</strong></td><td><code>AWOIS_50349</code></td><td>Point Bonita / San Francisco Approach 1944 Contact</td><td>Discontinued Wartime Buoy & No Modern Contact</td><td>Temporary green can wreck buoy placed 10 Nov 1944 (NM49/44, 73 ft water, 13,190 yds 254.5° from Point Bonita Light) and discontinued in NM6/45 ('WRECK NO LONGER A MENACE TO NAVIGATION'). Zero modern sonar confirmation, hull geometry, or matching wartime loss.</td></tr>
+<tr><td><strong>USW-R5</strong></td><td><code>AWOIS_50352</code></td><td>Point Reyes Offshore Wreck (H11766/2007)</td><td>Missing Hull Dimensions & Zero Wartime Candidates</td><td>NOAA H11766/2007 locates a submerged wreck at 38°00'48.4"N, 122°52'21.4"W (17.29 m LD) from H.O. chart records (24 NO. 1237), but lacks hull length, beam, and heading and has zero coordinated WW1/WW2 losses within 20 nm.</td></tr>
+<tr><td><strong>USW-R6</strong></td><td><code>AWOIS_50418</code></td><td>MV Phyllis S. (Dec 1942, Kodiak, AK)</td><td>Hull Condition & Coastal Stranding Mismatch</td><td>Visible 110 ft hull lying on port side 35–40 yds off Crooked Island (57°46'33.6"N, 152°23'55.3"W, 0.82 nm from MV Phyllis S.'s Dec 1942 collision with USS Hulbert). Phyllis S. was a small coastal vessel nearly cut in half in Kupreanof Strait rather than an intact 110 ft shoreline stranding.</td></tr>
+<tr><td><strong>USW-R7</strong></td><td><code>AWOIS_50428 / 50429</code></td><td>MV Phyllis S. / Kodiak Charted Wrecks</td><td>Negative Sonar & Sounder Search (Fairweather 1982)</td><td>Two co-located awash wrecks charted from 1968 field edit (H9003/68, 1.68 nm from MV Phyllis S.). NOAA Ship Fairweather (21 Aug 1982) returned negative side-scan sonar, echo-sounder, and visual searches and recommended chart deletion.</td></tr>
+<tr><td><strong>USW-R8</strong></td><td><code>AWOIS_53195</code></td><td>FV Victory (Jan 1943, Ketchikan, AK)</td><td>Severe Vessel Type & Size Mismatch</td><td>NOAA H10988 (2000) found an approx. 50 m x 10 m submerged wreck in 14.2 fm near Ketchikan (55°19'55.5"N, 131°37'53.1"W). Nearest wartime loss (FV Victory, 2.97 nm S, Jan 1943) was a small wooden fishing boat destroyed by fire; zero 50 m wartime vessels were lost in Revillagigedo Channel.</td></tr>
+<tr><td><strong>USW-R9</strong></td><td><code>AWOIS_54009</code></td><td>Lost Harbor / Akun Island 300 ft+ Stranded Wreck</td><td>Modern Post-War Grounding (1989)</td><td>Visible 300 ft+ wreck hard aground in Lost Harbor (54°12'32.5"N, 165°37'05.2"W, 4.64 nm from 1918 68-GRT motor vessel Halcyon). Explicitly logged with YEARSUNK 1989 (LNM 51/89, 17th CGD sighting 10/13/89) — modern grounding, not WW1/WW2.</td></tr>
+<tr><td><strong>USW-R10</strong></td><td><code>AWOIS_51911</code></td><td>Knik Arm 100 m Grounded Ship / FV Hero (1916)</td><td>Severe Size Mismatch & Post-War Grounding</td><td>Visible approx. 100 m grounded vessel in Knik Arm, Anchorage (61°17'38.8"N, 149°55'00.1"W, first charted H9440/74). Nearest wartime loss (1916 39.5 ft fishing vessel Hero, 10.34 nm away) is ~88% too small; post-war grounding.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid #e7e5e4;padding:1.5rem 1.25rem;text-align:center;font-size:0.85rem;color:#78716c;">
+  Pelagos Maritime Forensic Hypothesis Registry &middot; Research by Michael Sechrest (<a href="https://x.com/PelagosResearch" target="_blank" rel="noopener" style="color:#8c6a2b;">@PelagosResearch</a>) &middot; <a href="index.html" style="color:#8c6a2b;">Return to Global Portal</a>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var m = L.map('usw-map').setView([46.5, -135.0], 3);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; GEBCO, NOAA, National Geographic', maxZoom: 13
+  }).addTo(m);
+  var pts = [{"ref": "USW-R1", "id": "AWOIS_50325", "lat": 32.6051, "lon": -117.1373, "cand": "ex-USS S-37 (SS-142) \u2014 Imperial Beach, CA", "method": "Already-Identified Blind Validation (Diver-Confirmed)", "blind": true}, {"ref": "USW-R2", "id": "AWOIS_50331", "lat": 32.6259, "lon": -117.2381, "cand": "USS PC-815 \u2014 Point Loma / San Diego, CA", "method": "Already-Identified Blind Validation (Diver-Confirmed)", "blind": true}, {"ref": "USW-R3", "id": "AWOIS_50380", "lat": 59.5511, "lon": -139.7843, "cand": "Yakutat Bay 1944 Wreck / Barge Saint David (1917)", "method": "Missing Hull Dimensions & Unverified Archival Identity", "blind": false}, {"ref": "USW-R4", "id": "AWOIS_50349", "lat": 37.7869, "lon": -122.6614, "cand": "Point Bonita / San Francisco Approach 1944 Contact", "method": "Discontinued Wartime Buoy & No Modern Contact", "blind": false}, {"ref": "USW-R5", "id": "AWOIS_50352", "lat": 38.0134, "lon": -122.8726, "cand": "Point Reyes Offshore Wreck (H11766/2007)", "method": "Missing Hull Dimensions & Zero Wartime Candidates", "blind": false}, {"ref": "USW-R6", "id": "AWOIS_50418", "lat": 57.7754, "lon": -152.4002, "cand": "MV Phyllis S. (Dec 1942, Kodiak, AK)", "method": "Hull Condition & Coastal Stranding Mismatch", "blind": false}, {"ref": "USW-R7", "id": "AWOIS_50428 / 50429", "lat": 57.7772, "lon": -152.4505, "cand": "MV Phyllis S. / Kodiak Charted Wrecks", "method": "Negative Sonar & Sounder Search (Fairweather 1982)", "blind": false}, {"ref": "USW-R8", "id": "AWOIS_53195", "lat": 55.3321, "lon": -131.6314, "cand": "FV Victory (Jan 1943, Ketchikan, AK)", "method": "Severe Vessel Type & Size Mismatch", "blind": false}, {"ref": "USW-R9", "id": "AWOIS_54009", "lat": 54.2082, "lon": -165.6201, "cand": "Lost Harbor / Akun Island 300 ft+ Stranded Wreck", "method": "Modern Post-War Grounding (1989)", "blind": false}, {"ref": "USW-R10", "id": "AWOIS_51911", "lat": 61.2941, "lon": -149.9167, "cand": "Knik Arm 100 m Grounded Ship / FV Hero (1916)", "method": "Severe Size Mismatch & Post-War Grounding", "blind": false}];
+  pts.forEach(function(p){
+    var col = p.blind ? '#8c6a2b' : '#78716c';
+    var fill = p.blind ? '#b45309' : '#a8a29e';
+    L.circleMarker([p.lat, p.lon], {radius: p.blind ? 8 : 6, color: col, fillColor: fill, fillOpacity: 0.85, weight: 1.8})
+      .addTo(m)
+      .bindPopup('<strong>' + p.ref + ' &middot; ' + p.id + '</strong><br>' + p.cand + '<br><em>' + p.method + '</em>');
+  });
+})();
+</script>
+</body>
+</html>
