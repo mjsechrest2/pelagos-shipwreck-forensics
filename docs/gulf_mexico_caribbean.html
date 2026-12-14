@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v21.0 — Gulf of Mexico, Florida Straits &amp; Caribbean Audit</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v18.0 · Operation Southeast Asia, Malacca & South China Sea (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.1pt; line-height: 1.7; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 11px; white-space: nowrap; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8c6a2b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#8c6a2b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">Pelagos</span>
+      <span class="pelagos-brand-ver">v18.0 · 243 Proposed</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
+      <a class="pelagos-hide-sm" href="index.html#validation">Validations</a>
+      <a class="pelagos-hide-sm" href="index.html#map">Map</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
+      <a class="pelagos-hide-sm" href="index.html#audit">696 Rejections</a>
+      <details class="pelagos-dropdown">
+        <summary>Regions (17) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+          <a href="index.html" class="active-theater"><span>1. Irish Waters</span><span class="t-badge">154 proposed</span></a>
+          <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33 proposed</span></a>
+          <a href="channel_dover.html"><span>3. English Channel & Dover Strait</span><span class="t-badge">11 proposed</span></a>
+          <a href="north_sea.html"><span>4. North Sea & East Coast UK</span><span class="t-badge">18 proposed</span></a>
+          <a href="northern_isles.html"><span>5. Northern Isles (Orkney & Shetland)</span><span class="t-badge">20 proposed</span></a>
+          <a href="irish_sea.html"><span>6. Irish Sea, Bristol Channel & Wales</span><span class="t-badge">1 proposed</span></a>
+          <a href="bay_of_biscay.html"><span>7. Bay of Biscay & French Atlantic</span><span class="t-badge">2 proposed</span></a>
+          <a href="dutch_german_bight.html"><span>8. Dutch, Belgian & German Bight</span><span class="t-badge">1 proposed</span></a>
+          <a href="skagerrak_norway.html"><span>9. Skagerrak, Kattegat & Norway</span><span class="t-badge">1 proposed</span></a>
+          <a href="iberian_gibraltar.html"><span>10. Iberian Approaches & Gibraltar</span><span class="t-badge">0 proposed</span></a>
+          <a href="us_east_coast.html"><span>11. US East Coast "Torpedo Alley"</span><span class="t-badge">0 proposed</span></a>
+          <a href="central_eastern_med.html"><span>12. Central & Eastern Mediterranean</span><span class="t-badge">1 proposed</span></a>
+          <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">0 proposed</span></a>
+          <a href="se_asia_malacca_scs.html"><span>14. Southeast Asia, Malacca & SCS</span><span class="t-badge">1 proposed</span></a>
+          <a href="west_africa_morocco_canaries.html"><span>15. West Africa, Morocco &amp; Canaries</span><span class="t-badge">1 proposed</span></a>
+          <a href="arctic_northern_norway.html"><span>16. Arctic, N. Norway &amp; Barents</span><span class="t-badge">1 proposed</span></a>
+          <a href="gulf_mexico_caribbean.html"><span>17. Gulf of Mexico &amp; Caribbean</span><span class="t-badge">0 (null)</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="pelagos-container" style="max-width:1120px;margin:2rem auto;padding:0 1.25rem;">
+  <div style="margin-bottom:1.5rem;">
+    <span style="display:inline-block;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8c6a2b;font-weight:700;margin-bottom:0.4rem;">Theater 17 · Pelagos v21.0 · Honest-Null Audit · NOAA AWOIS + BOEM/MMS</span>
+    <h1 style="font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;margin:0 0 0.75rem;color:#1c1917;">Gulf of Mexico, Florida Straits &amp; Caribbean</h1>
+    <p style="font-size:1.05rem;line-height:1.65;color:#44403c;max-width:860px;margin:0;">
+      A systematic audit of <strong>1,692 NOAA AWOIS hydrographic records</strong> across the Gulf of Mexico, Florida Straits, northern Florida Atlantic approaches, and Puerto Rico / USVI (15.0&deg;&ndash;30.8&deg;N, 98.0&deg;&ndash;64.0&deg;W) against <strong>470 WW1 and WW2 regional losses</strong>. Fourteen prime offshore and WWII-provenance unnamed targets underwent archival, BOEM/MMS, and dimensional red-team falsification; <strong>all 14 were eliminated</strong>, establishing Pelagos&rsquo;s <strong>4th Honest-Null Region (0 novel proposals)</strong>.
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.9rem;margin:1.5rem 0;">
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Proposed Attributions</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">0 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Honest Null)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Red-Team Rejections</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">14</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">NOAA AWOIS Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">1,692</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Wartime Losses Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">470</div>
+    </div>
+  </div>
+
+  <div style="background:#fffbeb;border-left:4px solid #b45309;padding:1rem 1.25rem;border-radius:6px;margin:1.25rem 0;font-size:0.93rem;color:#451a03;line-height:1.6;">
+    <strong>Why Zero Novel Proposals Were Issued:</strong> Intensive Bureau of Ocean Energy Management (BOEM/MMS) offshore oil-lease archaeological surveys and NOAA hydrographic inventories have already located and verified major Gulf of Mexico U-boat losses (including <em>SS R.W. Gallagher</em>, <em>M/V Hamlet</em>, <em>SS Halo</em>, <em>SS Gulfamerica</em>, and <em>USCGC Magnolia</em>). Remaining unnamed AWOIS contacts either failed wire-drag clearance, showed &minus;64% to &minus;85% hull-length mismatches, or lacked hull dimensions in congested coastal approaches. Pelagos does not force attributions where hydrographic geometry cannot sustain them.
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0 2rem;">
+    <a href="data/Pelagos_v21_Operation_Gulf_Mexico_Caribbean_Dossier.pdf" style="background:#1c1917;color:#faf9f5;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download Theater 17 PDF Audit</a>
+    <a href="data/pelagos_v21_gulf_mexico_caribbean_14_rejections.csv" style="background:#ffffff;color:#1c1917;border:1px solid #d6d3d1;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download 14 Rejections CSV</a>
+  </div>
+
+  <section style="background:#ffffff;border:1px solid #e7e5e4;border-radius:10px;padding:1.5rem;margin-bottom:2rem;">
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;margin:0 0 0.75rem;color:#1c1917;">Audited &amp; Rejected NOAA AWOIS Contacts (14 Sites)</h2>
+    <div id="gulf-map" style="height:360px;border-radius:8px;border:1px solid #d6d3d1;margin-bottom:1.25rem;"></div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="background:#f5f3ec;border-bottom:2px solid #d6d3d1;text-align:left;">
+            <th style="padding:0.55rem;">Ref</th>
+            <th style="padding:0.55rem;">AWOIS ID</th>
+            <th style="padding:0.55rem;">Candidate / Contact</th>
+            <th style="padding:0.55rem;">Falsification Method</th>
+            <th style="padding:0.55rem;">Audit Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>GULF-R1</strong></td><td><code>AWOIS_2733</code></td><td>SS R.W. Gallagher / M/V Hamlet (Offshore Louisiana)</td><td>Already-Verified BOEM Wreck / Non-Novel</td><td>MMS Raydist contact (CL1162/82, 28°33'57"N, 90°58'54"W, ~500 ft L x 110–120 ft W, 50 ft mast clearance) sits 1.53 nm N of SS R.W. Gallagher (AWOIS_248, U-67, 13 Jul 1942) and 9.02 nm N of M/V Hamlet (U-753, 27 May 1942). Both vessels have already been located and verified by BOEM/MMS (ESPIS 3595 for R.W. Gallagher; BOEM 2025-014 Phase II ROV survey for M/V Hamlet), and the 110–120 ft beam exceeds standard WW2 tanker widths.</td></tr>
+<tr><td><strong>GULF-R2</strong></td><td><code>AWOIS_3634</code></td><td>USCGC Magnolia (WAGL-231, Mobile Bay)</td><td>Duplicate / Already Cataloged Named Target</td><td>Visible 150 ft E-W wreck (H9109/70, 30°11'55.7"N, 88°04'00.1"W) lies 1.73 nm W of USCGC Magnolia's reported 24 Aug 1945 collision site. Rejected because USCGC Magnolia (173 ft LOA) is already cataloged by name as AWOIS_449 (30.2138°N, 88.0356°W) and was salvaged immediately following sinking.</td></tr>
+<tr><td><strong>GULF-R3</strong></td><td><code>AWOIS_12361</code></td><td>USCGC Magnolia / US Army Minelayer Gildart</td><td>Pre-War Intentional Scuttling (1936)</td><td>AWOIS_12361 (Mobile Bay, 2.09 nm from Magnolia's reported loss) is explicitly documented in NOAA/USCG records as an approx. 100 ft Army minelayer (Gildart) purposely sunk in 1936 to shore up a supply wharf — not a WW2 loss.</td></tr>
+<tr><td><strong>GULF-R4</strong></td><td><code>AWOIS_466</code></td><td>SS Gulfamerica / St. Johns River WWII Wreck</td><td>Missing Hull Dimensions & Known Neighbor</td><td>NOAA FE441/98 single-beam survey confirms a wreck at 30°27'09.7"N, 81°19'19.3"W (65 ft water, 54.2 ft LD) tagged 'SUNK WWII' (HO NM 3/28/43), but provides zero hull length, beam, or heading. Nearest coordinated WWII sinking (SS Gulfamerica, 12.43 nm S at 30°14'N, 81°18'W) is already a documented dive site ('JW' wreck); SS Esparta lies 21.7 nm NNE.</td></tr>
+<tr><td><strong>GULF-R5</strong></td><td><code>AWOIS_10022</code></td><td>SS Esparta (U-123, 9 Apr 1942)</td><td>Severe Hull Length Mismatch (-64%)</td><td>Submerged wreck off Fernandina Beach (30°39'21.5"N, 81°14'06.6"W, 43.3 ft LD) measures 120 ft x 30 ft (36.6 m x 9.1 m). Despite lying 7.17 nm SSW of SS Esparta (30°46'N, 81°11'W), Esparta's 103 m (338 ft) LOA creates a -64% length mismatch, disqualifying the attribution.</td></tr>
+<tr><td><strong>GULF-R6</strong></td><td><code>AWOIS_10073</code></td><td>SS Gulfamerica / Jacksonville Offshore Contact</td><td>Missing Hull Dimensions (Congested Approach)</td><td>NOAA OPR-G354-WH (1998) side-scan contact at 30°12'49"N, 81°05'02"W (67.2 ft / 20.5 m LD, 7.59 nm ESE of SS Gulfamerica's reported loss) records zero hull length, beam, or orientation; SS Gulfamerica is already located and dived at 30°14'N, 81°18'W.</td></tr>
+<tr><td><strong>GULF-R7</strong></td><td><code>AWOIS_10164</code></td><td>SS Gulfamerica / Jacksonville Approach Wreck</td><td>Missing Hull Dimensions (Congested Approach)</td><td>NOAA H10799/98 side-scan and diver inspection (30°23'40"N, 81°10'18"W, 62.6 ft / 19.1 m LD) describes an upright deteriorating wreck on sand without hull length, beam, or superstructure ID inside the busy Jacksonville/Mayport approach.</td></tr>
+<tr><td><strong>GULF-R8</strong></td><td><code>AWOIS_10172</code></td><td>SS Gulfamerica / Jacksonville Approach Wreck</td><td>Missing Hull Dimensions (Congested Approach)</td><td>NOAA H10799/98 side-scan and diver inspection (30°24'47"N, 81°15'36"W, 46.2 ft / 14.1 m LD) describes an upright hull with no superstructure on sand, lacking measured hull length or archival corroboration.</td></tr>
+<tr><td><strong>GULF-R9</strong></td><td><code>AWOIS_11721</code></td><td>SS Manzanillo / SS Santiago de Cuba / USS R-12</td><td>Depth Mismatch & Missing Hull Dimensions</td><td>NOAA H10953/01 SWMB contact off Key West (24°27'30.4"N, 81°48'18.1"W, 110 ft / 33.6 m LD) lacks hull dimensions. Nearest losses (SS Manzanillo and SS Santiago de Cuba, Special Convoy 12, U-508, 12 Aug 1942, 7.67 nm S) sank in 10 fathoms (60 ft / 18 m) and Santiago de Cuba is separately listed as AWOIS_31, while USS R-12 (10.02 nm ESE) lies in 600+ ft deep water (located 2011).</td></tr>
+<tr><td><strong>GULF-R10</strong></td><td><code>AWOIS_152</code></td><td>SS Republic / SS Delisle (Jupiter Inlet, FL)</td><td>Low-Quality Unsurveyed Fix & Non-Sinking / Known Candidates</td><td>US Navy wartime list entry (24 NO. 507, 4/19/43, GP_QUALITY Low, zero depth/length) lies 2.18 nm from SS Republic (U-504, 22 Feb 1942, drifted onto reefs 5 mi E of Hobe Sound and already dived) and 3.11 nm from SS Delisle (U-564, 4 May 1942, towed to Miami and repaired — did not sink).</td></tr>
+<tr><td><strong>GULF-R11</strong></td><td><code>AWOIS_153</code></td><td>SS Republic / SS Delisle (Jupiter Inlet, FL)</td><td>Low-Quality Sound Contact & Non-Sinking / Known Candidates</td><td>US Navy wartime sound contact in 10 fathoms (24 NO. 516, 4/19/43, GP_QUALITY Low, zero hull dimensions) sits 1.44 nm from SS Republic's attack point and 1.91 nm from SS Delisle (repaired). Lacks modern sonar confirmation or hull geometry.</td></tr>
+<tr><td><strong>GULF-R12</strong></td><td><code>AWOIS_59 / 4473</code></td><td>Tennessee Reef / Marathon Key 1943 Contact</td><td>Wire-Drag Disproval (Cleared to 62 ft)</td><td>Co-located US Navy Supplemental Wreck List entries (May 1943 / Mar 1944, 1–3 mile accuracy) off Marathon Key (10.3 nm from July 1942 Tennessee Reef tanker attack). NOAA wire-drag FE281WD/75 searched a 0.5-mile radius and failed to locate any wreck (cleared to 62 ft).</td></tr>
+<tr><td><strong>GULF-R13</strong></td><td><code>AWOIS_14538</code></td><td>U-158 June 1942 Tanker Loss (Offshore Louisiana)</td><td>Severe Hull Length Mismatch (-85%)</td><td>NOAA H11415/2005 survey (28°54'15.1"N, 91°49'38.4"W, 18.7 m LD) measures a 60 ft (18.3 m) wreck — consistent with a modern Gulf shrimp trawler or workboat and ~85% too short for any WW2 ocean-going tanker (nearest U-158 loss is 11.28 nm NW).</td></tr>
+<tr><td><strong>GULF-R14</strong></td><td><code>AWOIS_15054</code></td><td>SS Halo (U-506, 20 May 1942)</td><td>Missing Hull Dimensions & Known BOEM Wreck</td><td>USCG Dist 8 2005 PA report (28°59'04"N, 89°57'44"W, 87 ft) lacks hull length, beam, and sonar imagery; nearest major WW2 loss (SS Halo, 19.3 nm SSW) is already cataloged separately as AWOIS_264 and verified in BOEM Gulf of Mexico inventories.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid #e7e5e4;padding:1.5rem 1.25rem;text-align:center;font-size:0.85rem;color:#78716c;">
+  Pelagos Maritime Forensic Hypothesis Registry &middot; Research by Michael Sechrest (<a href="https://x.com/PelagosResearch" target="_blank" rel="noopener" style="color:#8c6a2b;">@PelagosResearch</a>) &middot; <a href="index.html" style="color:#8c6a2b;">Return to Global Portal</a>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var m = L.map('gulf-map').setView([27.6, -85.5], 5);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; GEBCO, NOAA, National Geographic', maxZoom: 13
+  }).addTo(m);
+  var pts = [{"ref": "GULF-R1", "id": "AWOIS_2733", "lat": 28.5662, "lon": -90.9819, "cand": "SS R.W. Gallagher / M/V Hamlet (Offshore Louisiana)", "method": "Already-Verified BOEM Wreck / Non-Novel"}, {"ref": "GULF-R2", "id": "AWOIS_3634", "lat": 30.199, "lon": -88.0667, "cand": "USCGC Magnolia (WAGL-231, Mobile Bay)", "method": "Duplicate / Already Cataloged Named Target"}, {"ref": "GULF-R3", "id": "AWOIS_12361", "lat": 30.233, "lon": -88.0205, "cand": "USCGC Magnolia / US Army Minelayer Gildart", "method": "Pre-War Intentional Scuttling (1936)"}, {"ref": "GULF-R4", "id": "AWOIS_466", "lat": 30.4527, "lon": -81.322, "cand": "SS Gulfamerica / St. Johns River WWII Wreck", "method": "Missing Hull Dimensions & Known Neighbor"}, {"ref": "GULF-R5", "id": "AWOIS_10022", "lat": 30.656, "lon": -81.2352, "cand": "SS Esparta (U-123, 9 Apr 1942)", "method": "Severe Hull Length Mismatch (-64%)"}, {"ref": "GULF-R6", "id": "AWOIS_10073", "lat": 30.2136, "lon": -81.0838, "cand": "SS Gulfamerica / Jacksonville Offshore Contact", "method": "Missing Hull Dimensions (Congested Approach)"}, {"ref": "GULF-R7", "id": "AWOIS_10164", "lat": 30.3945, "lon": -81.1718, "cand": "SS Gulfamerica / Jacksonville Approach Wreck", "method": "Missing Hull Dimensions (Congested Approach)"}, {"ref": "GULF-R8", "id": "AWOIS_10172", "lat": 30.413, "lon": -81.2601, "cand": "SS Gulfamerica / Jacksonville Approach Wreck", "method": "Missing Hull Dimensions (Congested Approach)"}, {"ref": "GULF-R9", "id": "AWOIS_11721", "lat": 24.4585, "lon": -81.805, "cand": "SS Manzanillo / SS Santiago de Cuba / USS R-12", "method": "Depth Mismatch & Missing Hull Dimensions"}, {"ref": "GULF-R10", "id": "AWOIS_152", "lat": 27.0503, "lon": -80.0664, "cand": "SS Republic / SS Delisle (Jupiter Inlet, FL)", "method": "Low-Quality Unsurveyed Fix & Non-Sinking / Known Candidates"}, {"ref": "GULF-R11", "id": "AWOIS_153", "lat": 27.0698, "lon": -80.0612, "cand": "SS Republic / SS Delisle (Jupiter Inlet, FL)", "method": "Low-Quality Sound Contact & Non-Sinking / Known Candidates"}, {"ref": "GULF-R12", "id": "AWOIS_59 / 4473", "lat": 24.7004, "lon": -80.8665, "cand": "Tennessee Reef / Marathon Key 1943 Contact", "method": "Wire-Drag Disproval (Cleared to 62 ft)"}, {"ref": "GULF-R13", "id": "AWOIS_14538", "lat": 28.9042, "lon": -91.8273, "cand": "U-158 June 1942 Tanker Loss (Offshore Louisiana)", "method": "Severe Hull Length Mismatch (-85%)"}, {"ref": "GULF-R14", "id": "AWOIS_15054", "lat": 28.9844, "lon": -89.9622, "cand": "SS Halo (U-506, 20 May 1942)", "method": "Missing Hull Dimensions & Known BOEM Wreck"}];
+  pts.forEach(function(p){
+    L.circleMarker([p.lat, p.lon], {radius:6, color:'#78716c', fillColor:'#a8a29e', fillOpacity:0.8, weight:1.5})
+      .addTo(m)
+      .bindPopup('<strong>' + p.ref + ' &middot; ' + p.id + '</strong><br>' + p.cand + '<br><em>' + p.method + '</em>');
+  });
+})();
+</script>
+</body>
+</html>
