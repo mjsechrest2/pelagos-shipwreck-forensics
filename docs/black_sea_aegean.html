@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v24.0 — Black Sea, Sea of Marmara &amp; Aegean Audit</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v18.0 · Operation Southeast Asia, Malacca & South China Sea (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.1pt; line-height: 1.7; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 11px; white-space: nowrap; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8c6a2b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#8c6a2b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">Pelagos</span>
+      <span class="pelagos-brand-ver">v24.0 · 245 Graded</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
+      <a class="pelagos-hide-sm" href="index.html#validation">Validations</a>
+      <a class="pelagos-hide-sm" href="index.html#map">Map</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
+      <a class="pelagos-hide-sm" href="index.html#audit">728 Rejections</a>
+      <details class="pelagos-dropdown">
+        <summary>Regions (20) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+          <a href="index.html" class="active-theater"><span>1. Irish Waters</span><span class="t-badge">154 proposed</span></a>
+          <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33 proposed</span></a>
+          <a href="channel_dover.html"><span>3. English Channel & Dover Strait</span><span class="t-badge">11 proposed</span></a>
+          <a href="north_sea.html"><span>4. North Sea & East Coast UK</span><span class="t-badge">18 proposed</span></a>
+          <a href="northern_isles.html"><span>5. Northern Isles (Orkney & Shetland)</span><span class="t-badge">20 proposed</span></a>
+          <a href="irish_sea.html"><span>6. Irish Sea, Bristol Channel & Wales</span><span class="t-badge">1 proposed</span></a>
+          <a href="bay_of_biscay.html"><span>7. Bay of Biscay & French Atlantic</span><span class="t-badge">2 proposed</span></a>
+          <a href="dutch_german_bight.html"><span>8. Dutch, Belgian & German Bight</span><span class="t-badge">1 proposed</span></a>
+          <a href="skagerrak_norway.html"><span>9. Skagerrak, Kattegat & Norway</span><span class="t-badge">1 proposed</span></a>
+          <a href="iberian_gibraltar.html"><span>10. Iberian Approaches & Gibraltar</span><span class="t-badge">0 proposed</span></a>
+          <a href="us_east_coast.html"><span>11. US East Coast "Torpedo Alley"</span><span class="t-badge">0 proposed</span></a>
+          <a href="central_eastern_med.html"><span>12. Central & Eastern Mediterranean</span><span class="t-badge">1 proposed</span></a>
+          <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">0 proposed</span></a>
+          <a href="se_asia_malacca_scs.html"><span>14. Southeast Asia, Malacca & SCS</span><span class="t-badge">1 proposed</span></a>
+          <a href="west_africa_morocco_canaries.html"><span>15. West Africa, Morocco &amp; Canaries</span><span class="t-badge">1 proposed</span></a>
+          <a href="arctic_northern_norway.html"><span>16. Arctic, N. Norway &amp; Barents</span><span class="t-badge">1 proposed</span></a>
+          <a href="gulf_mexico_caribbean.html"><span>17. Gulf of Mexico &amp; Caribbean</span><span class="t-badge">0 (null)</span></a>
+          <a href="us_west_coast_pacific.html"><span>18. U.S. West Coast &amp; Pacific</span><span class="t-badge">0 (null)</span></a>
+          <a href="red_sea_arabian_gulf.html"><span>19. Red Sea, Arabian Sea &amp; Gulf</span><span class="t-badge">0 (null)</span></a>
+          <a href="black_sea_aegean.html"><span>20. Black Sea, Marmara &amp; Aegean</span><span class="t-badge">0 (null)</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="pelagos-container" style="max-width:1120px;margin:2rem auto;padding:0 1.25rem;">
+  <div style="margin-bottom:1.5rem;">
+    <span style="display:inline-block;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8c6a2b;font-weight:700;margin-bottom:0.4rem;">Theater 20 &middot; Pelagos v24.0 &middot; Honest-Null Audit &amp; Blind Validation #11 &middot; UKHO ADMIRALTY</span>
+    <h1 style="font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;margin:0 0 0.75rem;color:#1c1917;">Black Sea, Sea of Marmara &amp; Aegean</h1>
+    <p style="font-size:1.05rem;line-height:1.65;color:#44403c;max-width:860px;margin:0;">
+      A systematic audit of <strong>1,943 live UKHO ADMIRALTY wreck records</strong> across the Black Sea, Sea of Azov, Sea of Marmara, Dardanelles, and Aegean Sea (1,664 unnamed; zero overlap with Theater 12 Central &amp; Eastern Mediterranean). Blind wartime-provenance screening independently recovered Romanian cargo ship <strong>SS Sulina</strong> (1942) on unnamed <code>UKHO_40425</code> off Odessa (excluded as an already-documented dive site and logged as Blind Validation #11), while all 9 remaining contacts failed red-team falsification &mdash; establishing Pelagos&rsquo;s <strong>7th Honest-Null Region (0 novel proposals)</strong>.
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.9rem;margin:1.5rem 0;">
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Proposed Attributions</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">0 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Honest Null)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Blind Validations</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#8c6a2b;">1 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Excluded)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Total Rejections</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">10</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">UKHO Records Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">1,943</div>
+    </div>
+  </div>
+
+  <div style="background:#fffbeb;border-left:4px solid #b45309;padding:1rem 1.25rem;border-radius:6px;margin:1.25rem 0;font-size:0.93rem;color:#451a03;line-height:1.6;">
+    <strong>Independent Blind Validation #11 Confirmed:</strong> Without using vessel names, Pelagos recovered Romanian cargo ship <em>SS Sulina</em> (torpedoed 29 May 1942 by Soviet submarine <em>A-3</em>) on unnamed <code>UKHO_40425</code> (46&deg;30.3&prime;N, 30&deg;52.05&prime;E, 20 m depth, first charted Jul 1947) within 0.70 nm of its known Odessa dive site. Excluded from the 245 novel/graded catalog and logged in the reconciled <strong>11/11 Blind Validation Ledger</strong>.
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0 2rem;">
+    <a href="data/Pelagos_v24_Operation_Black_Sea_Aegean_Dossier.pdf" style="background:#1c1917;color:#faf9f5;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download Theater 20 PDF Audit</a>
+    <a href="data/pelagos_v24_black_sea_aegean_10_rejections.csv" style="background:#ffffff;color:#1c1917;border:1px solid #d6d3d1;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download 10 Rejections CSV</a>
+  </div>
+
+  <section style="background:#ffffff;border:1px solid #e7e5e4;border-radius:10px;padding:1.5rem;margin-bottom:2rem;">
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;margin:0 0 0.75rem;color:#1c1917;">Audited UKHO ADMIRALTY Contacts (1 Blind Validation + 9 Rejections)</h2>
+    <div id="bs-map" style="height:360px;border-radius:8px;border:1px solid #d6d3d1;margin-bottom:1.25rem;"></div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="background:#f5f3ec;border-bottom:2px solid #d6d3d1;text-align:left;">
+            <th style="padding:0.55rem;">Ref</th>
+            <th style="padding:0.55rem;">UKHO ID</th>
+            <th style="padding:0.55rem;">Candidate / Contact</th>
+            <th style="padding:0.55rem;">Validation / Falsification Method</th>
+            <th style="padding:0.55rem;">Audit Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>BS-R1</strong></td><td><code>UKHO_40425</code></td><td>SS Sulina (29 May 1942, Soviet sub A-3, Odessa)</td><td>Already-Identified Blind Validation (Diver-Confirmed)</td><td>Blind wartime-provenance screening independently recovered Romanian cargo ship SS Sulina (3,495 GRT, 110 m LBP / ~120 m LOA, torpedoed 29 May 1942 by Soviet submarine A-3) on completely unnamed UKHO record UKHO_40425 (46°30.3'N, 30°52.05'E, 20 m depth, 8.3 m LD, first charted Jul 1947 via Leningrad NM 5/183/47 with 150 m SW/NE danger outline) within 0.70 nm of its known dive position (46°31'N, 30°52'E). Excluded from novel count because SS Sulina is Odessa's best-known recreational dive site.</td></tr>
+<tr><td><strong>BS-R2</strong></td><td><code>UKHO_40088</code></td><td>Constanta 400 m Submerged Structure (Romanian NM 8028/85)</td><td>Non-Wreck Breakwater Foundation</td><td>UKHO_40088 (44°07.27'N, 28°41.55'E, 400 m long, 18 m depth, 5 m LD) is explicitly documented in UKHO survey records as 'THE FOUNDATION OF A NEW BREAKWATER' (Romanian NM 8028(T)/85), not a shipwreck.</td></tr>
+<tr><td><strong>BS-R3</strong></td><td><code>UKHO_39231</code></td><td>Salamis / Piraeus 120 m x 40 m Contact (Greek NM 6/129/96)</td><td>Post-War Floating-Structure / 40 m Width Exclusion</td><td>First charted in 1996 (Greek NM 6/129/96, 37°56.22'N, 23°34.30'E, 28 m depth, 10.4 m LD). Its 40 m beam/width is incompatible with any WW1/WW2 merchant or naval hull and indicates a post-war floating drydock, caisson, or harbour hulk.</td></tr>
+<tr><td><strong>BS-R4</strong></td><td><code>UKHO_40414</code></td><td>Chornomorsk / Ilyichevsk South Breakwater Stranded Hull</td><td>Modern Post-War Shoreline Stranding (1983)</td><td>Stranded wreck in 1 m water (46°19.33'N, 30°40.68'E, 120 m x 25 m) first reported via USSR NM 934/83 off the South Breakwater. Its 25 m beam and 1983 first appearance identify a modern post-war vessel.</td></tr>
+<tr><td><strong>BS-R5</strong></td><td><code>UKHO_40413</code></td><td>Chornomorsk / Ilyichevsk 65 m Shallow Hulk</td><td>Post-War Shallow Shoreline Hulk (1983 Chart)</td><td>Shallow stranded wreck (1 m depth, 65 m length, 46°20.45'N, 30°39.67'E) first appearing on 1983 Russian chart 535 with zero matching WW1/WW2 archival sinkings.</td></tr>
+<tr><td><strong>BS-R6</strong></td><td><code>UKHO_40407</code></td><td>Ilyichevsky Lighthouse 60 m Stranded Hull</td><td>Post-War Harbour Stranding (1984)</td><td>Stranded 60 m x 16 m wreck in 3 m water off Ilyichevsky Lighthouse (46°18.93'N, 30°40.86'E), first reported via USSR NM 1646/84 — modern post-war harbour stranding.</td></tr>
+<tr><td><strong>BS-R7</strong></td><td><code>UKHO_71931</code></td><td>Sirtlan Burnu / Foça 49.3 m Gearless Coaster</td><td>Modern Stranded Coaster (Removed by 2013)</td><td>Reported July 2008 (MT Palanimalai) as a modern brown-hulled gearless two-hatch cargo ship stranded against the coastal cliff in 5 m water (38°47.27'N, 26°54.94'E); absent from 2013 imagery and assumed lifted.</td></tr>
+<tr><td><strong>BS-R8</strong></td><td><code>UKHO_39597 / 77280</code></td><td>Fethiye Gulf 27.5–28 m Coastal Wrecks</td><td>Modern Post-1989 / 2010 Small Wrecks</td><td>Two small coastal contacts in Fethiye Gulf (12–24 m depth, 27.5–28 m x 8–8.5 m) explicitly logged in UKHO as 'RECENT WK STRANDED' (Dec 1989) and Turkish NM 45/270/10 (Nov 2010).</td></tr>
+<tr><td><strong>BS-R9</strong></td><td><code>UKHO_40229</code></td><td>Gallipoli / Imbros 1915 Wartime Wreck (Survey C7321)</td><td>Salvaged & Removed (1925–1956)</td><td>Charted as 'WK (1915)' in 4 m water (40°09.75'N, 26°00.50'E) on Admiralty survey C7321, sold to a Greek salvage firm in 1925 (H3929/25), and confirmed 'WK REMOVED' in August 1956 (H1970/56).</td></tr>
+<tr><td><strong>BS-R10</strong></td><td><code>UKHO_40147–40151</code></td><td>Dardanelles Narrows 1948 Charted Wreck Cluster</td><td>Missing Hull Dimensions & Unresolvable Multi-Loss Overlap</td><td>Five legacy wrecks in the Dardanelles Narrows (17–35 m depth, first charted on 1948 Turkish charts, NC 2429) lack sonar length, beam, orientation, and magnetic data; cannot be uniquely discriminated among overlapping 1915 Gallipoli campaign losses without multibeam hull geometry.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid #e7e5e4;padding:1.5rem 1.25rem;text-align:center;font-size:0.85rem;color:#78716c;">
+  Pelagos Maritime Forensic Hypothesis Registry &middot; Research by Michael Sechrest (<a href="https://x.com/PelagosResearch" target="_blank" rel="noopener" style="color:#8c6a2b;">@PelagosResearch</a>) &middot; <a href="index.html" style="color:#8c6a2b;">Return to Global Portal</a>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var m = L.map('bs-map').setView([42.0, 29.0], 5);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; GEBCO, NOAA, National Geographic', maxZoom: 13
+  }).addTo(m);
+  var pts = [{"ref": "BS-R1", "id": "UKHO_40425", "lat": 46.505, "lon": 30.8675, "cand": "SS Sulina (29 May 1942, Soviet sub A-3, Odessa)", "method": "Already-Identified Blind Validation (Diver-Confirmed)", "blind": true}, {"ref": "BS-R2", "id": "UKHO_40088", "lat": 44.1211, "lon": 28.6925, "cand": "Constanta 400 m Submerged Structure (Romanian NM 8028/85)", "method": "Non-Wreck Breakwater Foundation", "blind": false}, {"ref": "BS-R3", "id": "UKHO_39231", "lat": 37.937, "lon": 23.5716, "cand": "Salamis / Piraeus 120 m x 40 m Contact (Greek NM 6/129/96)", "method": "Post-War Floating-Structure / 40 m Width Exclusion", "blind": false}, {"ref": "BS-R4", "id": "UKHO_40414", "lat": 46.3221, "lon": 30.6779, "cand": "Chornomorsk / Ilyichevsk South Breakwater Stranded Hull", "method": "Modern Post-War Shoreline Stranding (1983)", "blind": false}, {"ref": "BS-R5", "id": "UKHO_40413", "lat": 46.3408, "lon": 30.6612, "cand": "Chornomorsk / Ilyichevsk 65 m Shallow Hulk", "method": "Post-War Shallow Shoreline Hulk (1983 Chart)", "blind": false}, {"ref": "BS-R6", "id": "UKHO_40407", "lat": 46.3154, "lon": 30.681, "cand": "Ilyichevsky Lighthouse 60 m Stranded Hull", "method": "Post-War Harbour Stranding (1984)", "blind": false}, {"ref": "BS-R7", "id": "UKHO_71931", "lat": 38.7878, "lon": 26.9156, "cand": "Sirtlan Burnu / Fo\u00e7a 49.3 m Gearless Coaster", "method": "Modern Stranded Coaster (Removed by 2013)", "blind": false}, {"ref": "BS-R8", "id": "UKHO_39597 / 77280", "lat": 36.6383, "lon": 29.0969, "cand": "Fethiye Gulf 27.5\u201328 m Coastal Wrecks", "method": "Modern Post-1989 / 2010 Small Wrecks", "blind": false}, {"ref": "BS-R9", "id": "UKHO_40229", "lat": 40.1625, "lon": 26.0083, "cand": "Gallipoli / Imbros 1915 Wartime Wreck (Survey C7321)", "method": "Salvaged & Removed (1925\u20131956)", "blind": false}, {"ref": "BS-R10", "id": "UKHO_40147\u201340151", "lat": 40.064, "lon": 26.3422, "cand": "Dardanelles Narrows 1948 Charted Wreck Cluster", "method": "Missing Hull Dimensions & Unresolvable Multi-Loss Overlap", "blind": false}];
+  pts.forEach(function(p){
+    var col = p.blind ? '#8c6a2b' : '#78716c';
+    var fill = p.blind ? '#b45309' : '#a8a29e';
+    L.circleMarker([p.lat, p.lon], {radius: p.blind ? 8 : 6, color: col, fillColor: fill, fillOpacity: 0.85, weight: 1.8})
+      .addTo(m)
+      .bindPopup('<strong>' + p.ref + ' &middot; ' + p.id + '</strong><br>' + p.cand + '<br><em>' + p.method + '</em>');
+  });
+})();
+</script>
+</body>
+</html>
