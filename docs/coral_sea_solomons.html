@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v27.0 — Theater 23: Coral Sea, Solomon Islands &amp; Lesser Sundas</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/coral_sea_solomons.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v27.0 — Theater 23: Coral Sea, Solomon Islands &amp; Lesser Sundas" />
+  <meta property="og:description" content="10th Honest-Null Audit + Blind Validation #12 (USAT Liberty on unnamed UKHO_48125) across 764 UKHO records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/coral_sea_solomons.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v27.0 — Theater 23: Coral Sea, Solomon Islands &amp; Lesser Sundas" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v27.0 · Operation Coral Sea, Solomon Islands & Lesser Sundas · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #swp-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v27.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">758 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 23 · Pelagos v27.0 · 10th Honest-Null Audit &amp; Blind Validation #12 · UKHO ADMIRALTY</span>
+  <h1>Operation Coral Sea, Solomon Islands &amp; Lesser Sundas</h1>
+  <p>
+    A systematic audit of <strong>764 live UKHO ADMIRALTY hydrographic records</strong> across the Coral Sea, Solomon Islands (Iron Bottom Sound &amp; Kula Gulf), New Caledonia, and Lesser Sundas (45.0&deg;S&ndash;6.0&deg;S, 110.0&deg;E&ndash;165.0&deg;E; 231 named, <strong>306 live unnamed</strong>). Blind screening independently recovered <strong><em>USAT Liberty</em> (1942)</strong> on unnamed <code>UKHO_48125</code> off Tulamben, Bali (excluded as already diver-confirmed, establishing <strong>Blind Validation #12</strong>), while all remaining contacts failed red-team falsification &mdash; establishing Pelagos&rsquo;s <strong>10th Honest-Null Ocean Region (0 novel proposals)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">764</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">306</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">1</div><div class="l">Blind Validation (#12)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Independent Blind Validation #12 Confirmed:</strong> Without using vessel names, Pelagos recovered 120 m US Army cargo steamer <em>USAT Liberty</em> (torpedoed 11 Jan 1942 by <em>I-166</em>, beached at Tulamben, and slid onto the 5&ndash;30 m volcanic sand slope during the 1963 Mount Agung eruption) on unnamed <code>UKHO_48125</code> within <strong>0.62 nm</strong> of its dive site. Excluded from the novel proposal catalog and logged in the reconciled <strong>12/12 Blind Validation Ledger</strong>.
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v27_Operation_Coral_Sea_Solomons_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v27_coral_sea_solomons_10_rejections.csv">Download Theater 23 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 23-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (1 Blind Validation + 9 Rejections)</h2>
+  <div id="swp-map"></div>
+
+  <h2>Red-Team Falsification &amp; Blind Validation Ledger (<code>SWP-R1</code> &ndash; <code>SWP-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification / Validation Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SWP-R1</strong></td><td><code>UKHO_48125</code></td><td>USAT Liberty (1942) — Tulamben, Bali (Lombok Strait)</td><td>Already-Identified Blind Validation #12 (Diver-Confirmed)</td><td>Blind wartime-provenance screening independently recovered 120 m US Army transport USAT Liberty (torpedoed 11 Jan 1942 by Japanese submarine I-166, beached at Tulamben, slid into 5–30 m during the 1963 Mount Agung eruption) on unnamed UKHO record UKHO_48125 (08°16'00"S, 115°36'00"E, 'POSSIBLY A LIBERTY SHIP... LYING ON ITS SIDE ON AN UNDERWATER SHELF IN 5-20FMS') within 0.62 nm of its world-famous dive site (-8.2739, 115.5926). Excluded from novel catalog as already diver-confirmed.</td></tr>
+<tr><td><strong>SWP-R2</strong></td><td><code>UKHO_93613 / 93614 / 93615</code></td><td>Iron Bottom Sound Deep Cluster (398–605 m, UK NM 746/20)</td><td>Missing Hull Dimensions & Already-Surveyed War-Grave Field</td><td>Three deep unnamed contacts off Guadalcanal (-9.337 to -9.381°S, 159.938 to 159.961°E, 398–605 m, added via UK NM 746/20) lack UKHO hull dimensions and overlap the extensively ROV-surveyed Iron Bottom Sound warship field (Ballard 1992, R/V Petrel 2018–2019, E/V Nautilus NA173 2025).</td></tr>
+<tr><td><strong>SWP-R3</strong></td><td><code>UKHO_105446 / 93609 / 105442 / 105440 / 105445</code></td><td>Lunga Point / Honiara Approaches Cluster (184–313 m)</td><td>Extreme Multi-Vessel Crowding & Unmeasured Contacts</td><td>Five unmeasured UKHO contacts (-9.384 to -9.408°S, 159.956 to 160.026°E, 184–313 m) lie in the dense 50+ warship Iron Bottom Sound corridor adjacent to USS Atlanta (9°23'S, 159°58'E) and USS Aaron Ward; cannot be uniquely attributed from chart metadata alone.</td></tr>
+<tr><td><strong>SWP-R4</strong></td><td><code>UKHO_93617 / 93618</code></td><td>Kula Gulf / New Georgia Deep Pair (291–329 m, UK NM 746/20)</td><td>Missing Hull Dimensions & Prior Deep ROV Exploration</td><td>Two deep unnamed contacts in Kula Gulf (-8.127 to -8.146°S, 157.222 to 157.226°E, 291–329 m) lack UKHO length/beam geometry and fall in the July 1943 Battle of Kula Gulf zone previously explored by R/V Petrel (USS Helena, IJN Niizuki).</td></tr>
+<tr><td><strong>SWP-R5</strong></td><td><code>UKHO_48267 / 48268</code></td><td>New Georgia / Vella Gulf Deep Bathymetric Peaks (900–1,300 m)</td><td>Unconfirmed Bathymetric Pinnacles (No Hull Geometry)</td><td>Legacy 1973 echo-sounder notes (H3569/73, 'SMALL PEAK OF 10MTRS HEIGHT, POSSIBLE WRECK') at 900–1,300 m depth (-7.452, 156.667 and -7.757, 157.158) lack sonar confirmation or hull dimensions.</td></tr>
+<tr><td><strong>SWP-R6</strong></td><td><code>UKHO_58560</code></td><td>Sumbawa / Flores Sea 30 m Upright Tug (25 m depth)</td><td>Small Coastal Tug & Zero Wartime Candidate Match</td><td>Diver-inspected 30 m upright tug in 25 m depth (-8.3913, 117.4495, machinery and railway cargo nearby, logged June 2000) has no matching WW1/WW2 archival sinking.</td></tr>
+<tr><td><strong>SWP-R7</strong></td><td><code>UKHO_58563</code></td><td>Lombok Strait 25 m Stern-Ramp Craft (45 m depth)</td><td>Small Post-War Utility / Landing Craft (25 m)</td><td>Intact 25 m vessel with stern ramp resting upright at 45 m depth (-8.3925, 116.0700, logged June 2000) does not match any unresolved WW1/WW2 major naval or merchant loss.</td></tr>
+<tr><td><strong>SWP-R8</strong></td><td><code>UKHO_57756 / 58508 / 58507</code></td><td>Dili Harbour, Timor-Leste Coastal Debris (1–17 m)</td><td>Post-War Harbour Infrastructure & Barge Debris</td><td>RAN 1999 hydrographic survey in Dili Harbour (-8.551 to -8.553°S, 125.575 to 125.578°E) confirmed a 20 m sunken ship's gangway, a 20 × 8 m steel barge aground by the seawall, and a 40 m port obstruction.</td></tr>
+<tr><td><strong>SWP-R9</strong></td><td><code>UKHO_48164</code></td><td>Alor / Lesser Sundas 1944 Japanese Patrol Vessel Remains (6 m)</td><td>Salvaged Nearshore Remains & Missing Archival Identity</td><td>Mostly sand-buried remains in 6 m nearshore water (-8.3932, 124.6857, propeller previously salvaged) lack measurable hull dimensions or an unambiguous archival vessel identity.</td></tr>
+<tr><td><strong>SWP-R10</strong></td><td><code>UKHO_48281 – UKHO_48286</code></td><td>New Caledonia & Coral Sea Shallow Reef Wrecks (0–8 m)</td><td>Post-War Coastal / Fishing Reef Strandings (1958–1988)</td><td>Six shallow reef strandings off New Caledonia (-19.26 to -20.89°S, 163.12 to 164.37°E) first charted via 1958–1988 French/US Notices to Mariners; zero WW1/WW2 combat candidates.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v27.0 · Theater 23 Complete (10th Honest-Null Audit + Blind Validation #12) · Operation Coral Sea, Solomon Islands &amp; Lesser Sundas (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('swp-map').setView([-12.5, 140.0], 4);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "SWP-R1", "id": "UKHO_48125", "lat": -8.2667, "lon": 115.6, "cand": "USAT Liberty (1942) \u2014 Tulamben, Bali (Lombok Strait)", "method": "Already-Identified Blind Validation #12 (Diver-Confirmed)", "blind": true}, {"ref": "SWP-R2", "id": "UKHO_93613 / 93614 / 93615", "lat": -9.3614, "lon": 159.9606, "cand": "Iron Bottom Sound Deep Cluster (398\u2013605 m, UK NM 746/20)", "method": "Missing Hull Dimensions & Already-Surveyed War-Grave Field", "blind": false}, {"ref": "SWP-R3", "id": "UKHO_105446 / 93609 / 105442 / 105440 / 105445", "lat": -9.3957, "lon": 159.9656, "cand": "Lunga Point / Honiara Approaches Cluster (184\u2013313 m)", "method": "Extreme Multi-Vessel Crowding & Unmeasured Contacts", "blind": false}, {"ref": "SWP-R4", "id": "UKHO_93617 / 93618", "lat": -8.1265, "lon": 157.226, "cand": "Kula Gulf / New Georgia Deep Pair (291\u2013329 m, UK NM 746/20)", "method": "Missing Hull Dimensions & Prior Deep ROV Exploration", "blind": false}, {"ref": "SWP-R5", "id": "UKHO_48267 / 48268", "lat": -7.4517, "lon": 156.6667, "cand": "New Georgia / Vella Gulf Deep Bathymetric Peaks (900\u20131,300 m)", "method": "Unconfirmed Bathymetric Pinnacles (No Hull Geometry)", "blind": false}, {"ref": "SWP-R6", "id": "UKHO_58560", "lat": -8.3913, "lon": 117.4495, "cand": "Sumbawa / Flores Sea 30 m Upright Tug (25 m depth)", "method": "Small Coastal Tug & Zero Wartime Candidate Match", "blind": false}, {"ref": "SWP-R7", "id": "UKHO_58563", "lat": -8.3925, "lon": 116.07, "cand": "Lombok Strait 25 m Stern-Ramp Craft (45 m depth)", "method": "Small Post-War Utility / Landing Craft (25 m)", "blind": false}, {"ref": "SWP-R8", "id": "UKHO_57756 / 58508 / 58507", "lat": -8.5507, "lon": 125.5747, "cand": "Dili Harbour, Timor-Leste Coastal Debris (1\u201317 m)", "method": "Post-War Harbour Infrastructure & Barge Debris", "blind": false}, {"ref": "SWP-R9", "id": "UKHO_48164", "lat": -8.3932, "lon": 124.6857, "cand": "Alor / Lesser Sundas 1944 Japanese Patrol Vessel Remains (6 m)", "method": "Salvaged Nearshore Remains & Missing Archival Identity", "blind": false}, {"ref": "SWP-R10", "id": "UKHO_48281 \u2013 UKHO_48286", "lat": -20.4883, "lon": 164.17, "cand": "New Caledonia & Coral Sea Shallow Reef Wrecks (0\u20138 m)", "method": "Post-War Coastal / Fishing Reef Strandings (1958\u20131988)", "blind": false}];
+  pts.forEach(function(p) {
+    var col = p.blind ? '#8c6a2b' : '#78716c';
+    var fill = p.blind ? '#b45309' : '#a8a29e';
+    L.circleMarker([p.lat, p.lon], { radius: p.blind ? 8 : 6.5, color: col, fillColor: fill, fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
