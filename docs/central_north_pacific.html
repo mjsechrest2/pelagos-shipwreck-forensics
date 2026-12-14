@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v32.0 — Theater 28: Central &amp; North Pacific (Micronesia, Hawaii &amp; Aleutians)</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/central_north_pacific.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v32.0 — Theater 28: Central &amp; North Pacific (Micronesia, Hawaii &amp; Aleutians)" />
+  <meta property="og:description" content="15th Honest-Null Audit (0 novel proposals, 10 documented rejections -> 808 total) across 374 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/central_north_pacific.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v32.0 — Theater 28: Central &amp; North Pacific" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v32.0 · Operation Central & North Pacific · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #cnp-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v32.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">808 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 28 · Pelagos v32.0 · 15th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation Central &amp; North Pacific (Micronesia, Hawaii &amp; Aleutians)</h1>
+  <p>
+    A systematic audit of <strong>374 UKHO ADMIRALTY hydrographic records</strong> across Micronesia, the Marianas (Guam &amp; Saipan), Palau, Chuuk (Truk Lagoon), Kiribati (Tarawa), Hawaii, Midway, Wake, Kamchatka/Kurils, and the Aleutians (106 named, <strong>241 live unnamed</strong>). All measured contacts resolve to known Guam active-berth obstructions, 2023&ndash;2024 Tarawa/Betio Lagoon aircraft relics and local port wrecks, or post-war reef strandings &mdash; establishing Pelagos&rsquo;s <strong>15th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong> and surpassing <strong>800+ published red-team rejections</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">374</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">241</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Why This Theater Audited Cleanly as Honest Null:</strong> Across Micronesia and Kiribati, 73 measured live unnamed contacts cluster almost entirely inside Betio Anchorage (Tarawa) from the 2023&ndash;2024 UKHO/IIC Technologies LIDAR &amp; multibeam survey (5 submerged aircraft relics, drying intertidal hulks, and modern local vessels), plus a known Pier F-1 berth obstruction in Apra Harbor, Guam (<code>UKHO_50031</code>). Meanwhile, Hawaii, Midway, Wake, and the Aleutians fall under US NOAA jurisdiction (only 1 unnamed UKHO contact in the entire central basin), and Kamchatka/Kuril entries are unmeasured secondary Soviet chart copies.
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v32_Operation_Central_North_Pacific_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v32_central_north_pacific_10_rejections.csv">Download Theater 28 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 28-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="cnp-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>CNP-R1</code> &ndash; <code>CNP-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CNP-R1</strong></td><td><code>UKHO_50031</code></td><td>Apra Harbor Jetty F-1 152.4 m Cargo Obstruction (17 m, Guam)</td><td>Active Port Berth Obstruction in Surveyed US Navy Harbor</td><td>Pilot-reported ~500 ft submerged hull at 13°27.475'N, 144°39.567'E (17 m depth) lying directly across the eastern face of GORCO Oil Berth Pier F-1 (Guam Guide to Tanker Ports, Nov 1991); already-known active berth obstruction inside heavily surveyed Apra Harbor (distinct from NRHP-listed Tokai Maru / SMS Cormoran II 0.3 nm west in 37 m).</td></tr>
+<tr><td><strong>CNP-R2</strong></td><td><code>UKHO_70805</code></td><td>Chuuk (Truk) Lagoon Operation Hailstone Contact (40 m depth)</td><td>Unmeasured Legacy Filing-Only Entry in Surveyed Sanctuary</td><td>Legacy 1976 filing-only entry at 7°22.9'N, 151°55.2'E (40 m, sourced from National Geographic May 1976: 'SUNK DURING OPERATION HAILSTONE... 17.2.44') carries zero hull dimensions and sits inside the exhaustively dived and mapped 60+ wreck Chuuk Lagoon sanctuary.</td></tr>
+<tr><td><strong>CNP-R3</strong></td><td><code>UKHO_102775 / 102843 / 102774 / 102839 / 102848</code></td><td>Tarawa / Betio Lagoon Submerged Aircraft Cluster (5 Contacts, 10–21 m)</td><td>Non-Shipwreck WW2 Aviation Relics (2023 Multibeam Survey)</td><td>Five intact/partly intact submerged aircraft wrecks in Tarawa Lagoon (1.398°–1.429°N, 172.940°–172.963°E, 6.2–12.5 m fuselage/wingspans, 10–21 m depth, IIC Technologies HI1838 Nov–Dec 2023); non-shipwreck aviation relics.</td></tr>
+<tr><td><strong>CNP-R4</strong></td><td><code>UKHO_102770 / 103491 / 103348 / 48931</code></td><td>Betio Anchorage Drying Shoreline Hulks (40.2–71.7 m, Tarawa)</td><td>Visible Intertidal / Drying Harbour Wrecks (2023–2024 LIDAR/MBES)</td><td>Four degraded drying hulks in Betio Anchorage (1.367°–1.386°N, 172.924°–172.987°E, drying -0.1 m to -8.6 m above LAT, surveyed by HMS Cook 1959 and IIC Technologies 2023–2024); visible nearshore/intertidal abandoned vessels lacking offshore wartime attribution.</td></tr>
+<tr><td><strong>CNP-R5</strong></td><td><code>UKHO_74048 / 102782 / 102767 / 102764</code></td><td>Tarawa / Betio Modern Intact Small Cargo & Barge Cluster (25.5–35.1 m)</td><td>Post-War Local Port Casualties (2009–2023 Surveys)</td><td>Intact small general cargo vessels and barge in Betio Anchorage (25.5–35.1 m, 3–27 m depth, including UKHO_74048 with intact standing masts and rigging 431 m off Eastern Wharf, surveyed 2009 and 2023); modern local port losses.</td></tr>
+<tr><td><strong>CNP-R6</strong></td><td><code>UKHO_49982</code></td><td>Guam Glass Breakwater 61 m Sunken Barge (10 m depth)</td><td>Explicitly Post-War Barge Loss (Nov 1986)</td><td>61 m barge sunk on the seaward side of Glass Breakwater, Apra Harbor (13°27.3'N, 144°37.3'E, HYDROPAC 1285/86, Nov 1986); modern non-wartime loss.</td></tr>
+<tr><td><strong>CNP-R7</strong></td><td><code>UKHO_48985 / 48986 / 49005</code></td><td>Oroluk Lagoon & West Carolines Reef Fishing Vessels (21.3–25 m)</td><td>Post-War Atoll Reef Fishing Strandings (1962–1991)</td><td>Shallow reef-stranded fishing vessels on Oroluk North Reef (7.60°–7.61°N, 155.20°–155.26°E, 25 × 8 m, 1962/1987) and West Carolines (8.07°N, 146.71°E, 21.3 m white-hulled FV, 1981/1991); post-war commercial fishing losses.</td></tr>
+<tr><td><strong>CNP-R8</strong></td><td><code>UKHO_48922 / 49014 / 70867 / 70775</code></td><td>Kapingamarangi, Yap, Pohnpei (1913) & Palau Intertidal Strandings</td><td>Pre-War / Post-War Reef Debris & Unmeasured Pontoon Remains</td><td>Unmeasured 0–2 m intertidal contacts: pre-WW1 Pohnpei wreck symbol (1913, UKHO_70867), Yap pontoon remains (1988, UKHO_49014), Kapingamarangi small fishing/inter-island wreck (1957, UKHO_48922), and Palau reef stranding (1972, UKHO_70775).</td></tr>
+<tr><td><strong>CNP-R9</strong></td><td><code>UKHO_51037 – 51044 / 56965</code></td><td>Kamchatka & Kuril Offshore Cluster (10–135 m depth)</td><td>Unmeasured Secondary Soviet / Interwar Tokyo Chart Copies</td><td>Nine contacts off Kamchatka and the Kurils (49.87°–58.40°N, 155.94°–163.48°E, 10–135 m) are unmeasured secondary copies from Russian chart 1081, NAVAREA XIII (1990), and interwar Tokyo Notices (1922, 1936) with zero hull dimensions.</td></tr>
+<tr><td><strong>CNP-R10</strong></td><td><code>UKHO_51048 – 51054 / HI-AK-GAP</code></td><td>Hawaii, Midway, Wake & Aleutian / Bering Sea Corridor</td><td>US NOAA Jurisdiction & Unmeasured Secondary Chart Copies</td><td>UKHO ADMIRALTY holds only 1 live unnamed contact across the entire Hawaii/Midway/Wake basin and zero measured Aleutian/Bering Sea hulls (US Pacific waters are maintained under NOAA AWOIS/ENC rather than UKHO, while UKHO_51048–51054 are unmeasured Canadian chart copies).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v32.0 · Theater 28 Complete (15th Honest-Null Audit) · Operation Central &amp; North Pacific (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('cnp-map').setView([15.0, 165.0], 3);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "CNP-R1", "id": "UKHO_50031", "lat": 13.4579, "lon": 144.6595, "cand": "Apra Harbor Jetty F-1 152.4 m Cargo Obstruction (17 m, Guam)", "method": "Active Port Berth Obstruction in Surveyed US Navy Harbor"}, {"ref": "CNP-R2", "id": "UKHO_70805", "lat": 7.3817, "lon": 151.92, "cand": "Chuuk (Truk) Lagoon Operation Hailstone Contact (40 m depth)", "method": "Unmeasured Legacy Filing-Only Entry in Surveyed Sanctuary"}, {"ref": "CNP-R3", "id": "UKHO_102775 / 102843 / 102774 / 102839 / 102848", "lat": 1.4258, "lon": 172.9404, "cand": "Tarawa / Betio Lagoon Submerged Aircraft Cluster (5 Contacts, 10\u201321 m)", "method": "Non-Shipwreck WW2 Aviation Relics (2023 Multibeam Survey)"}, {"ref": "CNP-R4", "id": "UKHO_102770 / 103491 / 103348 / 48931", "lat": 1.3768, "lon": 172.9277, "cand": "Betio Anchorage Drying Shoreline Hulks (40.2\u201371.7 m, Tarawa)", "method": "Visible Intertidal / Drying Harbour Wrecks (2023\u20132024 LIDAR/MBES)"}, {"ref": "CNP-R5", "id": "UKHO_74048 / 102782 / 102767 / 102764", "lat": 1.3716, "lon": 172.9294, "cand": "Tarawa / Betio Modern Intact Small Cargo & Barge Cluster (25.5\u201335.1 m)", "method": "Post-War Local Port Casualties (2009\u20132023 Surveys)"}, {"ref": "CNP-R6", "id": "UKHO_49982", "lat": 13.455, "lon": 144.6217, "cand": "Guam Glass Breakwater 61 m Sunken Barge (10 m depth)", "method": "Explicitly Post-War Barge Loss (Nov 1986)"}, {"ref": "CNP-R7", "id": "UKHO_48985 / 48986 / 49005", "lat": 7.61, "lon": 155.1967, "cand": "Oroluk Lagoon & West Carolines Reef Fishing Vessels (21.3\u201325 m)", "method": "Post-War Atoll Reef Fishing Strandings (1962\u20131991)"}, {"ref": "CNP-R8", "id": "UKHO_48922 / 49014 / 70867 / 70775", "lat": 7.02, "lon": 158.3058, "cand": "Kapingamarangi, Yap, Pohnpei (1913) & Palau Intertidal Strandings", "method": "Pre-War / Post-War Reef Debris & Unmeasured Pontoon Remains"}, {"ref": "CNP-R9", "id": "UKHO_51037 \u2013 51044 / 56965", "lat": 52.482, "lon": 156.0375, "cand": "Kamchatka & Kuril Offshore Cluster (10\u2013135 m depth)", "method": "Unmeasured Secondary Soviet / Interwar Tokyo Chart Copies"}, {"ref": "CNP-R10", "id": "UKHO_51048 \u2013 51054 / HI-AK-GAP", "lat": 21.3, "lon": -157.85, "cand": "Hawaii, Midway, Wake & Aleutian / Bering Sea Corridor", "method": "US NOAA Jurisdiction & Unmeasured Secondary Chart Copies"}];
+  pts.forEach(function(p) {
+    var lon = p.lon < 0 ? p.lon + 360 : p.lon;
+    L.circleMarker([p.lat, lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>
