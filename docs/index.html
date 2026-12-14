@@ -613,7 +613,7 @@
         </svg>
       </span>
       <span class="pelagos-brand-title">Pelagos</span>
-      <span class="pelagos-brand-ver">v21.0 · 245 Proposed</span>
+      <span class="pelagos-brand-ver">v21.0 · 245 Graded</span>
     </a>
     <nav class="pelagos-nav" aria-label="Primary">
       <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
@@ -669,11 +669,11 @@
       <div class="stat-strip">
         <div class="stat-card accent">
           <div class="stat-val">245</div>
-          <div class="stat-lbl"><strong>Proposed wreck attributions</strong><br/>186 WWI · 54 WWII · 3 controls (graded by confidence tier)</div>
+          <div class="stat-lbl"><strong>Proposed wreck attributions</strong><br/>186 WWI · 56 WWII · 3 controls (graded by confidence tier)</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">14</div>
-          <div class="stat-lbl"><strong>Ocean regions screened</strong><br/>11 with proposals · 3 honest-null regions (0 finds)</div>
+          <div class="stat-val">17</div>
+          <div class="stat-lbl"><strong>Ocean regions screened</strong><br/>13 with proposals · 4 honest-null regions (0 finds)</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">8</div>
@@ -864,7 +864,7 @@
           <p>Posterior P ≥ 70%, or INFOMAR 3D sonar match with decisive compass odds (log BF ≥ +5.0).</p>
         </div>
         <div class="tier-box">
-          <span class="tag tag-t2">Tier 2 (85)</span>
+          <span class="tag tag-t2">Tier 2 (87)</span>
           <h4>Moderate Proposal</h4>
           <p>Posterior 50% ≤ P &lt; 70% with consistent hull dimensions; pending seabed confirmation.</p>
         </div>
@@ -1000,7 +1000,7 @@
         <div class="btn-group" id="map-era-filters">
           <button class="pill-btn active" data-era="all">All (245)</button>
           <button class="pill-btn" data-era="WW1">WWI (186)</button>
-          <button class="pill-btn" data-era="WW2">WWII (54)</button>
+          <button class="pill-btn" data-era="WW2">WWII (56)</button>
           <button class="pill-btn" data-era="Blind/Control">Controls (3)</button>
           <button class="pill-btn" id="toggle-vectors">Compass Shifts</button>
           <button class="pill-btn" id="toggle-basemap">Switch to OSM</button>
@@ -1011,19 +1011,19 @@
       <div class="map-legend">
         <span><span class="legend-dot" style="background:#2d6a4f;"></span>Confirmed Control (3)</span>
         <span><span class="legend-dot" style="background:#8c6a2b;"></span>Tier 1 Strong Proposal (86)</span>
-        <span><span class="legend-dot" style="background:#b45309;"></span>Tier 2 Moderate Proposal (85)</span>
+        <span><span class="legend-dot" style="background:#b45309;"></span>Tier 2 Moderate Proposal (87)</span>
         <span><span class="legend-dot" style="background:#78716c;"></span>Tier 3 Exploratory Hypothesis (69)</span>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 5: 14 OCEAN REGIONS -->
+  <!-- SECTION 5: 17 OCEAN REGIONS -->
   <section id="regions">
     <div class="container">
       <div class="kicker">Regional Dossiers</div>
       <h2>All 17 Surveyed Ocean Regions</h2>
       <p class="sec-intro">
-        Every region has a complete dossier and downloadable CSV—including the three honest-null regions (Iberia, US East Coast, and Baltic Sea) where screening produced zero new proposals.
+        Every region has a complete dossier and downloadable CSV—including the four honest-null regions (Iberia, US East Coast, Baltic Sea, and Gulf of Mexico &amp; Caribbean) where screening produced zero new proposals.
       </p>
       <div class="regions-grid">
       <article class="region-card">
@@ -1206,6 +1206,45 @@
         <div class="region-actions">
           <a class="region-primary" href="se_asia_malacca_scs.html">Open Regional Dossier →</a>
           <a class="region-csv" href="data/pelagos_v18_se_asia_malacca_scs_1_wreck.csv" download>CSV</a>
+        </div>
+      </article>
+      <article class="region-card">
+        <div class="region-top">
+          <span class="mono region-num">Region 15 · UKHO ADMIRALTY</span>
+          <span class="r-pill r-pill-ok">1 Proposed</span>
+        </div>
+        <h3>West Africa, Morocco &amp; Canary Islands</h3>
+        <p>Proposed USS Edward Rutledge (AP-52 / ex-SS Exeter), U.S. Navy transport torpedoed by U-130 at Fedala Roads (Operation Torch, 1942).</p>
+        <div class="region-meta">14 false leads ruled out · War grave</div>
+        <div class="region-actions">
+          <a class="region-primary" href="west_africa_morocco_canaries.html">Open Regional Dossier →</a>
+          <a class="region-csv" href="data/pelagos_v19_west_africa_1_wreck.csv" download>CSV</a>
+        </div>
+      </article>
+      <article class="region-card">
+        <div class="region-top">
+          <span class="mono region-num">Region 16 · UKHO ADMIRALTY</span>
+          <span class="r-pill r-pill-ok">1 Proposed</span>
+        </div>
+        <h3>Arctic, Northern Norway &amp; Barents Sea</h3>
+        <p>Proposed Type VIIC submarine U-990 in 273 m off Vikna / Haltenbank, reconciled against U-990&rsquo;s 4th Patrol KTB transit kinematics (May 1944).</p>
+        <div class="region-meta">8 false leads ruled out · War grave</div>
+        <div class="region-actions">
+          <a class="region-primary" href="arctic_northern_norway.html">Open Regional Dossier →</a>
+          <a class="region-csv" href="data/pelagos_v20_arctic_northern_norway_1_wreck.csv" download>CSV</a>
+        </div>
+      </article>
+      <article class="region-card">
+        <div class="region-top">
+          <span class="mono region-num">Region 17 · NOAA AWOIS</span>
+          <span class="r-pill r-pill-null">Honest Null (0 new)</span>
+        </div>
+        <h3>Gulf of Mexico, Florida Straits &amp; Caribbean</h3>
+        <p>Honest null audit across 1,692 NOAA AWOIS records and 470 wartime losses; BOEM/MMS already verified key U-boat tankers (R.W. Gallagher, Hamlet, Halo).</p>
+        <div class="region-meta">14 false leads ruled out</div>
+        <div class="region-actions">
+          <a class="region-primary" href="gulf_mexico_caribbean.html">Open Regional Audit →</a>
+          <a class="region-csv" href="data/pelagos_v21_gulf_mexico_caribbean_14_rejections.csv" download>CSV</a>
         </div>
       </article>
       </div>
