@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v23.0 — Red Sea, Gulf of Aden, Arabian Sea &amp; Persian Gulf Audit</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v18.0 · Operation Southeast Asia, Malacca & South China Sea (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.1pt; line-height: 1.7; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 11px; white-space: nowrap; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8c6a2b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#8c6a2b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">Pelagos</span>
+      <span class="pelagos-brand-ver">v23.0 · 245 Graded</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
+      <a class="pelagos-hide-sm" href="index.html#validation">Validations</a>
+      <a class="pelagos-hide-sm" href="index.html#map">Map</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
+      <a class="pelagos-hide-sm" href="index.html#audit">718 Rejections</a>
+      <details class="pelagos-dropdown">
+        <summary>Regions (19) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+          <a href="index.html" class="active-theater"><span>1. Irish Waters</span><span class="t-badge">154 proposed</span></a>
+          <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33 proposed</span></a>
+          <a href="channel_dover.html"><span>3. English Channel & Dover Strait</span><span class="t-badge">11 proposed</span></a>
+          <a href="north_sea.html"><span>4. North Sea & East Coast UK</span><span class="t-badge">18 proposed</span></a>
+          <a href="northern_isles.html"><span>5. Northern Isles (Orkney & Shetland)</span><span class="t-badge">20 proposed</span></a>
+          <a href="irish_sea.html"><span>6. Irish Sea, Bristol Channel & Wales</span><span class="t-badge">1 proposed</span></a>
+          <a href="bay_of_biscay.html"><span>7. Bay of Biscay & French Atlantic</span><span class="t-badge">2 proposed</span></a>
+          <a href="dutch_german_bight.html"><span>8. Dutch, Belgian & German Bight</span><span class="t-badge">1 proposed</span></a>
+          <a href="skagerrak_norway.html"><span>9. Skagerrak, Kattegat & Norway</span><span class="t-badge">1 proposed</span></a>
+          <a href="iberian_gibraltar.html"><span>10. Iberian Approaches & Gibraltar</span><span class="t-badge">0 proposed</span></a>
+          <a href="us_east_coast.html"><span>11. US East Coast "Torpedo Alley"</span><span class="t-badge">0 proposed</span></a>
+          <a href="central_eastern_med.html"><span>12. Central & Eastern Mediterranean</span><span class="t-badge">1 proposed</span></a>
+          <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">0 proposed</span></a>
+          <a href="se_asia_malacca_scs.html"><span>14. Southeast Asia, Malacca & SCS</span><span class="t-badge">1 proposed</span></a>
+          <a href="west_africa_morocco_canaries.html"><span>15. West Africa, Morocco &amp; Canaries</span><span class="t-badge">1 proposed</span></a>
+          <a href="arctic_northern_norway.html"><span>16. Arctic, N. Norway &amp; Barents</span><span class="t-badge">1 proposed</span></a>
+          <a href="gulf_mexico_caribbean.html"><span>17. Gulf of Mexico &amp; Caribbean</span><span class="t-badge">0 (null)</span></a>
+          <a href="us_west_coast_pacific.html"><span>18. U.S. West Coast &amp; Pacific</span><span class="t-badge">0 (null)</span></a>
+          <a href="red_sea_arabian_gulf.html"><span>19. Red Sea, Arabian Sea &amp; Gulf</span><span class="t-badge">0 (null)</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="pelagos-container" style="max-width:1120px;margin:2rem auto;padding:0 1.25rem;">
+  <div style="margin-bottom:1.5rem;">
+    <span style="display:inline-block;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8c6a2b;font-weight:700;margin-bottom:0.4rem;">Theater 19 &middot; Pelagos v23.0 &middot; Honest-Null Audit &middot; UKHO ADMIRALTY</span>
+    <h1 style="font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;margin:0 0 0.75rem;color:#1c1917;">Red Sea, Gulf of Aden, Arabian Sea &amp; Persian Gulf</h1>
+    <p style="font-size:1.05rem;line-height:1.65;color:#44403c;max-width:860px;margin:0;">
+      A systematic audit of <strong>2,561 live UKHO ADMIRALTY wreck records</strong> across the Red Sea, Gulf of Suez, Bab-el-Mandeb Strait, Gulf of Aden, Arabian Sea, Gulf of Oman, and Persian Gulf (10.0&deg;&ndash;30.5&deg;N, 32.0&deg;&ndash;60.0&deg;E; 1,797 unnamed, 166 unnamed with measured length &ge; 30 m) against <strong>329 WW1 and WW2 regional losses</strong>. All 12 prime offshore and shipping-lane targets failed red-team falsification on beam/length mismatches, damage-location contradictions, non-magnetic wooden/barge signatures, already-known Gulf of Suez dive sites, or post-war groundings &mdash; establishing Pelagos&rsquo;s <strong>6th Honest-Null Region (0 novel proposals)</strong>.
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.9rem;margin:1.5rem 0;">
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Proposed Attributions</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">0 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Honest Null)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Red-Team Rejections</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">12</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">UKHO Records Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">2,561</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">WW1/WW2 Losses Audited</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">329</div>
+    </div>
+  </div>
+
+  <div style="background:#f5f3ec;border-left:4px solid #8c6a2b;padding:1rem 1.25rem;border-radius:6px;margin:1.25rem 0;font-size:0.93rem;color:#292524;line-height:1.6;">
+    <strong>Key Red-Team Elimination:</strong> The deepest intact Bab-el-Mandeb target (<code>UKHO_59961</code>, 138 m &times; 25 m in 149 m water) initially aligned spatially near Liberty ship <em>SS Sambo</em> (134.6 m &times; 17.3 m, torpedoed aft by <em>I-27</em> on 10 Nov 1943), but Gardline HI 881 sonar explicitly logged <code>BOW DAMAGED</code> and a 25.0 m beam (+44.5% wider than a Liberty ship) inside the modern TSS &mdash; falsifying the wartime match.
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0 2rem;">
+    <a href="data/Pelagos_v23_Operation_Red_Sea_Arabian_Dossier.pdf" style="background:#1c1917;color:#faf9f5;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download Theater 19 PDF Audit</a>
+    <a href="data/pelagos_v23_red_sea_arabian_12_rejections.csv" style="background:#ffffff;color:#1c1917;border:1px solid #d6d3d1;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download 12 Rejections CSV</a>
+  </div>
+
+  <section style="background:#ffffff;border:1px solid #e7e5e4;border-radius:10px;padding:1.5rem;margin-bottom:2rem;">
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;margin:0 0 0.75rem;color:#1c1917;">Audited UKHO ADMIRALTY Contacts (12 Red-Team Rejections)</h2>
+    <div id="rsg-map" style="height:360px;border-radius:8px;border:1px solid #d6d3d1;margin-bottom:1.25rem;"></div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="background:#f5f3ec;border-bottom:2px solid #d6d3d1;text-align:left;">
+            <th style="padding:0.55rem;">Ref</th>
+            <th style="padding:0.55rem;">UKHO ID</th>
+            <th style="padding:0.55rem;">Candidate / Contact</th>
+            <th style="padding:0.55rem;">Falsification Method</th>
+            <th style="padding:0.55rem;">Audit Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>RSG-R1</strong></td><td><code>UKHO_59961</code></td><td>SS Sambo (Liberty Ship, 10 Nov 1943, I-27)</td><td>Damage-Location & +44.5% Beam Contradiction</td><td>Gardline HI 881 (May 2001) mapped a 138.0 m x 25.0 m upright steel wreck in 149 m water in the Bab-el-Mandeb TSS (12°38.85'N, 43°20.01'E, 15.27 nm NW of SS Sambo). Rejected because SS Sambo (134.6 m x 17.3 m) was torpedoed aft in holds 4–5 with an after magazine explosion, whereas UKHO_59961 exhibits 'BOW DAMAGED' with intact superstructure and a 25.0 m beam (+44.5% wider than a Liberty ship, consistent with a post-war bulk/ro-ro hull).</td></tr>
+<tr><td><strong>RSG-R2</strong></td><td><code>UKHO_98466</code></td><td>SS San Juan (28 Jul 1941, Gulf of Suez)</td><td>Severe -42.0% Length & -60.9% Beam Mismatch</td><td>Although UKHO_98466 (28°31.29'N, 33°02.64'E, 56 m depth) lies only 0.77 nm from SS San Juan's reported collision coordinates, its sonar footprint (56.0 m x 5.0 m) is 42.0% shorter and 60.9% narrower than the 1900 Harlan & Hollingsworth steamer SS San Juan (96.6 m x 12.8 m), which is already documented upright in 64 m north of Ras Gharib.</td></tr>
+<tr><td><strong>RSG-R3</strong></td><td><code>UKHO_96847</code></td><td>MV Cape Clear (21 Aug 1944, Gulf of Suez)</td><td>Already-Cataloged Nearby Wreck & -66.6% Length Mismatch</td><td>SHOM/UKHO target UKHO_96847 (45.0 m x 10.0 m, 60 m depth, 1.35 nm from MV Cape Clear) is 66.6% shorter than the 134.6 m x 17.3 m cargo ship MV Cape Clear, which is already cataloged 0.48 nm from its loss site as UKHO_43170 ('CAPE CLEAR (POSSIBLY)', 140 m x 18 m, 61 m depth) and dived off Ras Gharib.</td></tr>
+<tr><td><strong>RSG-R4</strong></td><td><code>UKHO_43220</code></td><td>SS Zeitieh (26 Jan 1915, Strait of Gubal)</td><td>Already-Known Shallow Wreck & +75.7% Length Mismatch</td><td>UKHO_43220 (65.0 m x 14.0 m, 68 m depth, 6.61 nm from SS Zeitieh) is 75.7% longer and 56 m deeper than the 37.0 m x 6.7 m British steamer SS Zeitieh, which is already known and 3D-scanned in 12 m of water at 27°42.0'N, 33°41.6'E.</td></tr>
+<tr><td><strong>RSG-R5</strong></td><td><code>UKHO_59973</code></td><td>R. Smg. Evangelista Torricelli / HMS Khartoum (23 Jun 1940)</td><td>No Magnetic Anomaly & Spatial/Dimensional Mismatch</td><td>Gardline HI 881 mapped an intact 101 m contact lying hard on one side in 195 m water (12°52.55'N, 43°11.49'E, 19.0 nm NNW of Perim) with explicitly 'NO MAGNETIC ANOMALY'. Incompatible with the 72.5 m steel Brin-class submarine Torricelli (-28% shorter) and HMS Khartoum (beached inside Perim Harbour).</td></tr>
+<tr><td><strong>RSG-R6</strong></td><td><code>UKHO_59965 / 59971 / 59969</code></td><td>HMS Khartoum (F45, 23 Jun 1940, off Perim)</td><td>Surveyed as Barges & -69% to -71% Length Mismatch</td><td>Three co-located Gardline HI 881 contacts (31–34 m x 7.5–12 m, 57–66 m depth, 0.8–2.2 nm off Perim) are explicitly classified in UKHO records as 'PROBABLE BARGE, HOLDS VISIBLE, NO MAGNETIC ANOMALY' and are 69–71% shorter than the 108.7 m K-class destroyer HMS Khartoum.</td></tr>
+<tr><td><strong>RSG-R7</strong></td><td><code>UKHO_44046</code></td><td>Offshore Masirah Island Wreck (HMS Herald 1982)</td><td>Zero Coordinated WW1/WW2 Losses Within 50 nm</td><td>HMS Herald (Jan 1982) located a 99 m ('325MTRS (?FT)') contact lying nearly flush with the seabed in 102 m water off Masirah Island, Oman (20°01.97'N, 58°36.83'E). Zero coordinated WW1 or WW2 sinkings occurred within 50 nm (SS Montanan sank 150 nm south; SS Baron Innerdale sank in the Red Sea).</td></tr>
+<tr><td><strong>RSG-R8</strong></td><td><code>UKHO_92324</code></td><td>MV Grena (21 Mar 1944, Arabian Sea off Oman)</td><td>Severe -54.5% Length Mismatch & 21.3 nm Offset</td><td>UKHO_92324 (65.0 m x 10.0 m, 84 m depth, first detected 2019 off Ras al Hadd) lies 21.3 nm NW of the 8,117 GRT Norwegian motor tanker MV Grena (~143 m LOA) and is 54.5% too short to match the tanker.</td></tr>
+<tr><td><strong>RSG-R9</strong></td><td><code>UKHO_44035</code></td><td>German Submarine U-533 (16 Oct 1943, Strait of Hormuz)</td><td>Wooden/Non-Magnetic Hull & -41.4% Length Mismatch</td><td>HMS Bulldog (1996) and HMS Enterprise (2008) confirmed UKHO_44035 (45–50 m x 15 m, 97 m depth) has 'NO MAGNETIC ANOMALY ... PROBABLY WOODEN'. Cannot be the 76.8 m steel Type IXC/40 submarine U-533, which was already discovered by divers off Fujairah in 2009.</td></tr>
+<tr><td><strong>RSG-R10</strong></td><td><code>UKHO_80249–80260 / 80745</code></td><td>MV James Stove (16 Jun 1940, off Aden)</td><td>Modern Shallow Harbour Hulks & 13–15 nm Offset</td><td>Seven stranded Aden Inner Harbour wrecks (33–126 m, 0–3 m water, digitized from 2011–2012 PG2883 satellite imagery as modern dhows/barges/harbour hulks) lie 13.2–15.5 nm north of MV James Stove, which was torpedoed in deep water south of Aden by Galileo Galilei.</td></tr>
+<tr><td><strong>RSG-R11</strong></td><td><code>UKHO_43089–43095</code></td><td>Suez Bay 190–204 m Shallow Hulks (1978–1980 Surveys)</td><td>Post-War Suez Bay Hulks & 50–60 m Width Exclusion</td><td>Five co-located shallow (1–4 m) wrecks/structures in Suez Bay (29°56'N, 32°30'E, 190–204 m x 50–60 m, first charted K8027/3 in 1978–1980) have extreme 50–60 m widths incompatible with any WW1/WW2 vessel and represent post-war harbour/canal hulks.</td></tr>
+<tr><td><strong>RSG-R12</strong></td><td><code>UKHO_42984</code></td><td>Rabigh Reef 130 m Stranded Freighter (Saudi Red Sea)</td><td>Post-1980 Modern Reef Grounding</td><td>LiDAR-mapped 130 m x 22 m reef wreck (7.7 m LD, 22°23.48'N, 38°51.20'E). UKHO explicitly notes 'NOT SHOWN ON SAUDI 19 [1983 EDN]. DRAWN FROM 1980 SURVEYS' and first radar-conspicuous 1982–1984 — a modern post-1980 stranding with zero wartime losses nearby.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid #e7e5e4;padding:1.5rem 1.25rem;text-align:center;font-size:0.85rem;color:#78716c;">
+  Pelagos Maritime Forensic Hypothesis Registry &middot; Research by Michael Sechrest (<a href="https://x.com/PelagosResearch" target="_blank" rel="noopener" style="color:#8c6a2b;">@PelagosResearch</a>) &middot; <a href="index.html" style="color:#8c6a2b;">Return to Global Portal</a>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var m = L.map('rsg-map').setView([21.5, 45.5], 4);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; GEBCO, NOAA, National Geographic', maxZoom: 13
+  }).addTo(m);
+  var pts = [{"ref": "RSG-R1", "id": "UKHO_59961", "lat": 12.6475, "lon": 43.3334, "cand": "SS Sambo (Liberty Ship, 10 Nov 1943, I-27)", "method": "Damage-Location & +44.5% Beam Contradiction"}, {"ref": "RSG-R2", "id": "UKHO_98466", "lat": 28.5216, "lon": 33.044, "cand": "SS San Juan (28 Jul 1941, Gulf of Suez)", "method": "Severe -42.0% Length & -60.9% Beam Mismatch"}, {"ref": "RSG-R3", "id": "UKHO_96847", "lat": 28.3281, "lon": 33.1863, "cand": "MV Cape Clear (21 Aug 1944, Gulf of Suez)", "method": "Already-Cataloged Nearby Wreck & -66.6% Length Mismatch"}, {"ref": "RSG-R4", "id": "UKHO_43220", "lat": 27.8015, "lon": 33.7332, "cand": "SS Zeitieh (26 Jan 1915, Strait of Gubal)", "method": "Already-Known Shallow Wreck & +75.7% Length Mismatch"}, {"ref": "RSG-R5", "id": "UKHO_59973", "lat": 12.8759, "lon": 43.1916, "cand": "R. Smg. Evangelista Torricelli / HMS Khartoum (23 Jun 1940)", "method": "No Magnetic Anomaly & Spatial/Dimensional Mismatch"}, {"ref": "RSG-R6", "id": "UKHO_59965 / 59971 / 59969", "lat": 12.6228, "lon": 43.4085, "cand": "HMS Khartoum (F45, 23 Jun 1940, off Perim)", "method": "Surveyed as Barges & -69% to -71% Length Mismatch"}, {"ref": "RSG-R7", "id": "UKHO_44046", "lat": 20.0328, "lon": 58.6138, "cand": "Offshore Masirah Island Wreck (HMS Herald 1982)", "method": "Zero Coordinated WW1/WW2 Losses Within 50 nm"}, {"ref": "RSG-R8", "id": "UKHO_92324", "lat": 21.0247, "lon": 59.3394, "cand": "MV Grena (21 Mar 1944, Arabian Sea off Oman)", "method": "Severe -54.5% Length Mismatch & 21.3 nm Offset"}, {"ref": "RSG-R9", "id": "UKHO_44035", "lat": 26.2705, "lon": 55.9942, "cand": "German Submarine U-533 (16 Oct 1943, Strait of Hormuz)", "method": "Wooden/Non-Magnetic Hull & -41.4% Length Mismatch"}, {"ref": "RSG-R10", "id": "UKHO_80249\u201380260 / 80745", "lat": 12.8045, "lon": 45.016, "cand": "MV James Stove (16 Jun 1940, off Aden)", "method": "Modern Shallow Harbour Hulks & 13\u201315 nm Offset"}, {"ref": "RSG-R11", "id": "UKHO_43089\u201343095", "lat": 29.9411, "lon": 32.5014, "cand": "Suez Bay 190\u2013204 m Shallow Hulks (1978\u20131980 Surveys)", "method": "Post-War Suez Bay Hulks & 50\u201360 m Width Exclusion"}, {"ref": "RSG-R12", "id": "UKHO_42984", "lat": 22.3913, "lon": 38.8533, "cand": "Rabigh Reef 130 m Stranded Freighter (Saudi Red Sea)", "method": "Post-1980 Modern Reef Grounding"}];
+  pts.forEach(function(p){
+    L.circleMarker([p.lat, p.lon], {radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8})
+      .addTo(m)
+      .bindPopup('<strong>' + p.ref + ' &middot; ' + p.id + '</strong><br>' + p.cand + '<br><em>' + p.method + '</em>');
+  });
+})();
+</script>
+</body>
+</html>
