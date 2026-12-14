@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v28.0 — Theater 24: Japan, East China Sea, Taiwan Strait &amp; Philippine Sea</title>
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/japan_east_china_sea.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v28.0 — Theater 24: Japan, East China Sea, Taiwan Strait &amp; Philippine Sea" />
+  <meta property="og:description" content="11th Honest-Null Audit (0 novel proposals, 10 documented red-team rejections) across 1,301 UKHO ADMIRALTY records." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/japan_east_china_sea.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v28.0 — Theater 24: Japan, East China Sea, Taiwan Strait &amp; Philippine Sea" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v28.0 · Operation Japan, East China Sea & Taiwan Strait · Page " counter(page); font-size: 8pt; color: #78716c; } }
+    body { margin: 0; background: #faf9f5; color: #1c1917; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1, h2 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .kicker { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8c6a2b; font-weight: 700; margin-bottom: 8px; display: inline-block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+    .kpi { background: #ffffff; border: 1px solid #e6e2d8; border-radius: 10px; padding: 16px 18px; }
+    .kpi .v { font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #1c1917; line-height: 1.1; }
+    .kpi .l { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: #78716c; margin-top: 4px; }
+    .notice { background: #f4f1ea; border-left: 4px solid #8c6a2b; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; font-size: 0.94rem; }
+    #ecs-map { height: 420px; width: 100%; border-radius: 10px; border: 1px solid #e6e2d8; margin: 20px 0 32px; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e2d8; font-weight: 600; }
+    td { padding: 10px 12px; border-bottom: 1px solid #efeae0; vertical-align: top; }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.82rem; background: #f4f1ea; padding: 2px 5px; border-radius: 4px; }
+    .dl-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .dl-btn { display: inline-block; padding: 9px 15px; border-radius: 6px; background: #1c1917; color: #faf9f5; text-decoration: none; font-size: 0.86rem; font-weight: 600; }
+    .dl-btn:hover { background: #8c6a2b; }
+    .dl-btn.sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .dl-btn.sec:hover { background: #f4f1ea; }
+    .meta { margin-top: 36px; font-size: 0.84rem; color: #78716c; border-top: 1px solid #e6e2d8; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v28.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">768 Rejections</a>
+      <a href="methodology.html">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <span class="kicker">Theater 24 · Pelagos v28.0 · 11th Honest-Null Audit · UKHO ADMIRALTY</span>
+  <h1>Operation Japan, East China Sea, Taiwan Strait &amp; Philippine Sea</h1>
+  <p>
+    A systematic audit of <strong>1,301 UKHO ADMIRALTY hydrographic records</strong> across Japan, the East China Sea, Taiwan Strait, Yellow Sea, Ryukyu Arc, and Philippine Sea (20.0&deg;N&ndash;46.0&deg;N, 118.0&deg;E&ndash;150.0&deg;E; 385 named, <strong>730 live unnamed</strong>). Despite intense WW2 submarine and air campaigns across these waters, UKHO hydrographic metadata cannot support a single defensible novel attribution &mdash; establishing Pelagos&rsquo;s <strong>11th Honest-Null Ocean Region (0 novel proposals, 10 documented rejections)</strong>.
+  </p>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="v">1,301</div><div class="l">UKHO Records Screened</div></div>
+    <div class="kpi"><div class="v">730</div><div class="l">Live Unnamed Contacts</div></div>
+    <div class="kpi"><div class="v">0</div><div class="l">Novel Proposals (Null)</div></div>
+    <div class="kpi"><div class="v">10</div><div class="l">Documented Rejections</div></div>
+  </div>
+
+  <div class="notice">
+    <strong>Why This Theater Audited Cleanly as Honest Null:</strong> Across all <strong>487 live unnamed contacts north of 25.0&deg;N</strong> (Japan Home Islands, Tsushima, Okinawa/Ryukyu, East China Sea, Yellow Sea, and Philippine Sea), <strong>zero steel-hull contacts</strong> carry UKHO length or beam measurements (the sole measured contact north of 25&deg;N is a 12.8 m wooden vessel, <code>UKHO_50755</code>). South of 25.0&deg;N, newly charted Taiwan Strait multibeam wrecks (2016&ndash;2025) exhibit wide-beam modern bulk-carrier and dredger footprints (21.6&ndash;43 m beam) in the world&rsquo;s busiest modern commercial lane with zero wartime provenance, sitting alongside explicitly post-war casualties (1983, 1989, 2011).
+  </div>
+
+  <div class="dl-bar">
+    <a class="dl-btn" href="data/Pelagos_v28_Operation_Japan_East_China_Sea_Dossier.pdf">Download PDF Dossier</a>
+    <a class="dl-btn sec" href="data/pelagos_v28_japan_east_china_sea_10_rejections.csv">Download Theater 24 Rejections CSV</a>
+    <a class="dl-btn sec" href="index.html">&larr; Back to 24-Region Portal</a>
+  </div>
+
+  <h2>Audited UKHO Contact Map (10 Documented Red-Team Rejections)</h2>
+  <div id="ecs-map"></div>
+
+  <h2>Red-Team Falsification Ledger (<code>ECS-R1</code> &ndash; <code>ECS-R10</code>)</h2>
+  <table>
+    <thead><tr><th>Ref</th><th>UKHO ID</th><th>Candidate / Contact</th><th>Falsification Status</th><th>Audit Rationale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ECS-R1</strong></td><td><code>UKHO_94410</code></td><td>Penghu Channel 157 m × 23 m Modern Multibeam Hull (30 m depth)</td><td>Wide-Beam Modern Commercial Corridor & Zero Historical Provenance</td><td>First detected in 2020 (resurveyed 2023) at 23.2551°N, 119.3555°E (WD=30 m, least depth 27.6 m) with sonar dimensions 157 m × 23 m and zero historical remarks. Its 23 m beam exceeds standard WW2 Japanese cargo vessels (15–19 m) and sits in the high-traffic modern Taiwan Strait bulk-carrier/offshore-wind corridor.</td></tr>
+<tr><td><strong>ECS-R2</strong></td><td><code>UKHO_102909</code></td><td>Central Taiwan Strait 131.3 m × 43 m Footprint (36 m depth)</td><td>Extreme 3:1 Beam Ratio Incompatible with WW2 Hulls</td><td>Charted in 2023 (amended 2026) at 24.2987°N, 119.7043°E (WD=36 m, least depth 35.6 m, northeast oriented). The 131.3 m × 43 m footprint is physically incompatible with intact WW1/WW2 merchantmen or naval escorts and reflects a modern wide-beam dredger, barge, or dispersed debris swath.</td></tr>
+<tr><td><strong>ECS-R3</strong></td><td><code>UKHO_95867</code></td><td>Changhua Offshore Wind Corridor 130 m × 22 m Hull (44 m depth)</td><td>Modern Multibeam Contact Without Archival Dating</td><td>First detected in 2020 (resurveyed 2025) at 23.9347°N, 119.9762°E (WD=44 m, least depth 41.3 m, 12 m shadow height) with zero wartime provenance. Wide 22 m beam and high modern shipping-lane background preclude defensible WW2 attribution.</td></tr>
+<tr><td><strong>ECS-R4</strong></td><td><code>UKHO_107750 / 98832</code></td><td>Taiwan Strait Modern Multibeam Pair (113.7 × 21.6 m & 100 × 25 m)</td><td>Modern Wide-Beam / High-Relief Commercial Profiles</td><td>Newly charted Taiwan Strait contacts UKHO_107750 (24.0952°N, 119.8771°E, 113.7 × 21.6 m, WD=50 m, detected 2025) and UKHO_98832 (23.7132°N, 119.8906°E, 100 × 25 m, 35 m shadow height in 84 m water, detected 2021) display modern commercial hull/superstructure geometry with zero historical provenance.</td></tr>
+<tr><td><strong>ECS-R5</strong></td><td><code>UKHO_107355 / 86473</code></td><td>Penghu (80 × 40 m) & Kinmen Approach (100 m) Survey Contacts</td><td>Barge/Scour Geometry & Unmeasured Beam in Active Lane</td><td>UKHO_107355 (23.5051°N, 119.4296°E, 80 × 40 m 2:1 barge/scour footprint, WD=55 m, detected 2025) and UKHO_86473 (24.3609°N, 118.5321°E off Xiamen/Kinmen, 100 m length with unmeasured beam, WD=29 m, detected 2016) lack wartime dating or diagnostic hull geometry.</td></tr>
+<tr><td><strong>ECS-R6</strong></td><td><code>UKHO_50117</code></td><td>Luzon Strait / South Taiwan 106.7 m × 27.4 m Carrier (3,100 m)</td><td>Explicitly Post-War Commercial Loss (21 Nov 1983)</td><td>UKHO record at 21.0333°N, 119.9167°E explicitly documents a modern carrier (106.7 × 27.4 m) that took on water in heavy weather and sank on 21 Nov 1983 while on passage from Sabah to Kaohsiung (Lloyd's List).</td></tr>
+<tr><td><strong>ECS-R7</strong></td><td><code>UKHO_50071 / 77866</code></td><td>Taiwan Strait Catamaran (1989) & Bashi Channel Fishing Boat (2011)</td><td>Explicitly Post-War Non-Combat Losses (1989 & 2011)</td><td>UKHO_50071 (24.3367°N, 120.4000°E, 53.3 × 4.6 m catamaran/floating-box structure sunk 26 Jun 1989) and UKHO_77866 (20.7167°N, 119.0333°E, 30 × 5 m blue wooden fishing vessel sunk 25 Jan 2011, crew of 4) are confirmed modern non-wartime losses.</td></tr>
+<tr><td><strong>ECS-R8</strong></td><td><code>UKHO_50399 / 50603</code></td><td>Zhejiang & Zhoushan Wartime-Dated Contacts (1945, 30 m depth)</td><td>Missing Hull Dimensions in Crowded Coastal Corridor</td><td>Both wartime-dated East China Sea contacts — UKHO_50399 (28.3917°N, 122.0514°E, first detected 1945) and UKHO_50603 (30.2892°N, 121.9450°E, date sunk 1945) — carry zero hull length or beam measurements in UKHO and cannot be uniquely matched among dense wartime coastal losses.</td></tr>
+<tr><td><strong>ECS-R9</strong></td><td><code>UKHO_50764 / 50201 / 50755</code></td><td>Shandong, Xiamen & Japan/Yellow Sea Unmeasured Belt (487 Contacts)</td><td>Systemic UKHO Dimensional Absence North of 25°N</td><td>Across all 487 live unnamed UKHO contacts north of 25°N (Japan Home Islands, Tsushima, Okinawa/Ryukyu, East China Sea, Yellow Sea, Philippine Sea), zero steel hulls carry length/beam measurements: UKHO_50764 (1944, Shandong) and UKHO_50201 (1943, Xiamen) are unmeasured, and the sole measured contact north of 25°N is a 12.8 m wooden vessel (UKHO_50755 off Weihai).</td></tr>
+<tr><td><strong>ECS-R10</strong></td><td><code>UKHO_50862</code></td><td>Yellow Sea / Incheon Approach Ordnance Contact (11 m depth)</td><td>Non-Shipwreck UXO / Sea Mine Hazard</td><td>UKHO_50862 (37.4675°N, 125.4667°E, WD=11 m, detected 1982) is explicitly annotated 'MINE' in UKHO remarks; excluded as non-vessel ordnance alongside unmeasured Japan and Philippine Sea hydrographic obstructions.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="meta">Pelagos v28.0 · Theater 24 Complete (11th Honest-Null Audit) · Operation Japan, East China Sea, Taiwan Strait &amp; Philippine Sea (UKHO) · Research by Michael Sechrest</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  var map = L.map('ecs-map').setView([28.5, 123.5], 5);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+  }).addTo(map);
+  var pts = [{"ref": "ECS-R1", "id": "UKHO_94410", "lat": 23.2551, "lon": 119.3555, "cand": "Penghu Channel 157 m \u00d7 23 m Modern Multibeam Hull (30 m depth)", "method": "Wide-Beam Modern Commercial Corridor & Zero Historical Provenance"}, {"ref": "ECS-R2", "id": "UKHO_102909", "lat": 24.2987, "lon": 119.7043, "cand": "Central Taiwan Strait 131.3 m \u00d7 43 m Footprint (36 m depth)", "method": "Extreme 3:1 Beam Ratio Incompatible with WW2 Hulls"}, {"ref": "ECS-R3", "id": "UKHO_95867", "lat": 23.9347, "lon": 119.9762, "cand": "Changhua Offshore Wind Corridor 130 m \u00d7 22 m Hull (44 m depth)", "method": "Modern Multibeam Contact Without Archival Dating"}, {"ref": "ECS-R4", "id": "UKHO_107750 / 98832", "lat": 24.0952, "lon": 119.8771, "cand": "Taiwan Strait Modern Multibeam Pair (113.7 \u00d7 21.6 m & 100 \u00d7 25 m)", "method": "Modern Wide-Beam / High-Relief Commercial Profiles"}, {"ref": "ECS-R5", "id": "UKHO_107355 / 86473", "lat": 23.5051, "lon": 119.4296, "cand": "Penghu (80 \u00d7 40 m) & Kinmen Approach (100 m) Survey Contacts", "method": "Barge/Scour Geometry & Unmeasured Beam in Active Lane"}, {"ref": "ECS-R6", "id": "UKHO_50117", "lat": 21.0333, "lon": 119.9167, "cand": "Luzon Strait / South Taiwan 106.7 m \u00d7 27.4 m Carrier (3,100 m)", "method": "Explicitly Post-War Commercial Loss (21 Nov 1983)"}, {"ref": "ECS-R7", "id": "UKHO_50071 / 77866", "lat": 24.3367, "lon": 120.4, "cand": "Taiwan Strait Catamaran (1989) & Bashi Channel Fishing Boat (2011)", "method": "Explicitly Post-War Non-Combat Losses (1989 & 2011)"}, {"ref": "ECS-R8", "id": "UKHO_50399 / 50603", "lat": 28.3917, "lon": 122.0514, "cand": "Zhejiang & Zhoushan Wartime-Dated Contacts (1945, 30 m depth)", "method": "Missing Hull Dimensions in Crowded Coastal Corridor"}, {"ref": "ECS-R9", "id": "UKHO_50764 / 50201 / 50755", "lat": 36.9044, "lon": 122.5703, "cand": "Shandong, Xiamen & Japan/Yellow Sea Unmeasured Belt (487 Contacts)", "method": "Systemic UKHO Dimensional Absence North of 25\u00b0N"}, {"ref": "ECS-R10", "id": "UKHO_50862", "lat": 37.4675, "lon": 125.4667, "cand": "Yellow Sea / Incheon Approach Ordnance Contact (11 m depth)", "method": "Non-Shipwreck UXO / Sea Mine Hazard"}];
+  pts.forEach(function(p) {
+    L.circleMarker([p.lat, p.lon], { radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8 })
+      .bindPopup('<strong>' + p.ref + ' · ' + p.id + '</strong><br/>' + p.cand + '<br/><em>' + p.method + '</em>')
+      .addTo(map);
+  });
+</script>
+</body>
+</html>

@@ -1,14 +1,14 @@
-# Pelagos v27.0 — Multi-Theater Maritime Forensic Shipwreck Registry
+# Pelagos v28.0 — Multi-Theater Maritime Forensic Shipwreck Registry
 
-**[Explore the Live 23-Region Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** · **[Methodology, Blind Validation Protocol & Changelog →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html)** · **Follow on X: [@PelagosResearch](https://x.com/PelagosResearch)**
+**[Explore the Live 24-Region Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** · **[Methodology, Blind Validation Protocol & Changelog →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html)** · **Follow on X: [@PelagosResearch](https://x.com/PelagosResearch)**
 
-**Research by Michael Sechrest** · **245 Registry Entries (242 Proposed Attributions + 3 Confirmed Controls, Pending Physical Confirmation) · 12/12 Independent Blind Validations · 758 Published Red-Team Rejections · 23 Ocean Regions (13 Active + 10 Honest-Null) · 0 Collisions**
+**Research by Michael Sechrest** · **245 Registry Entries (242 Proposed Attributions + 3 Confirmed Controls, Pending Physical Confirmation) · 12/12 Independent Blind Validations · 768 Published Red-Team Rejections · 24 Ocean Regions (13 Active + 11 Honest-Null) · 0 Collisions**
 
 Pelagos is an open-source maritime forensic shipwreck hypothesis registry combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 
 The live portal includes an interactive **IGRF-14 Compass Declination & Bearing Simulator**, an animated **Red-Team Forensic Funnel**, a clickable **Confidence-Tier & Regional Evidence Dashboard**, and full downloadable CSV, GeoJSON, JSON, and PDF dossiers.
 
-## 23-Region Exhausted & Audited Registry (`Pelagos v27.0`)
+## 24-Region Exhausted & Audited Registry (`Pelagos v28.0`)
 
 | # | Ocean Region / Theater | Hydrographic Source | Graded Proposals | Red-Team Rejections | Live Dossier |
 |---|---|---|---:|---:|---|
@@ -35,16 +35,18 @@ The live portal includes an interactive **IGRF-14 Compass Declination & Bearing 
 | 21 | **South Atlantic, Brazil, River Plate & Falklands (`v25.0`)** | UKHO ADMIRALTY | 0 *(honest null)* | 10 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_atlantic_falklands.html) |
 | 22 | **South Africa, Cape of Good Hope & Agulhas Bank (`v26.0`)** | UKHO ADMIRALTY | 0 *(honest null)* | 10 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/south_africa_cape.html) |
 | 23 | **Coral Sea, Solomon Islands & Lesser Sundas (`v27.0`)** | UKHO ADMIRALTY | 0 *(honest null; 1 blind validation)* | 10 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/coral_sea_solomons.html) |
-| | **Combined 23-Region Total** | **INFOMAR + UKHO + NOAA** | **245 Strictly Unique** | **758** | **0 Collisions** |
+| 24 | **Japan, East China Sea, Taiwan Strait & Philippine Sea (`v28.0`)** | UKHO ADMIRALTY | 0 *(honest null)* | 10 | [Dossier](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/japan_east_china_sea.html) |
+| | **Combined 24-Region Total** | **INFOMAR + UKHO + NOAA** | **245 Strictly Unique** | **768** | **0 Collisions** |
 
 ## Confidence Tier & Blind Validation Accounting
 
 - **245 Strictly Unique Graded Entries (`186 WW1 · 56 WW2 · 3 Controls`):** `3` Confirmed Controls · `86` Tier 1 Strong Proposals · `87` Tier 2 Moderate Proposals · `69` Tier 3 Exploratory Hypotheses.
 - **12/12 Independent Blind Validations:** `2` in-catalog blind locks + `10` excluded from the novel catalog because they were independently recovered on unnamed hydrographic records and subsequently verified as already-dived/known wrecks (including *ex-USS S-37* within 90 m off San Diego, *USS PC-815* off Point Loma, and *SS Sulina* within 0.70 nm off Odessa).
-- **758 Documented Red-Team Rejections (`75.6%` rejection rate across `1,003` audited prime targets):** Every ruled-out lead is published with its hydrographic ID, candidate name, rejection method, and falsification rationale.
+- **768 Documented Red-Team Rejections (`75.8%` rejection rate across `1,013` audited prime targets):** Every ruled-out lead is published with its hydrographic ID, candidate name, rejection method, and falsification rationale.
 
-## Latest Expansion Highlights (`v18.0` – `v27.0`)
+## Latest Expansion Highlights (`v18.0` – `v28.0`)
 
+- **Theater 24 — Japan, East China Sea, Taiwan Strait & Philippine Sea (`v28.0`, UKHO ADMIRALTY):** Screened `1,301` UKHO records (`730` live unnamed) -> 11th Honest-Null Audit (`0` novel proposals) + `10` documented rejections (`ECS-R1`–`ECS-R10`: zero measured steel hulls across `487` live unnamed contacts north of 25°N, modern wide-beam 2016–2025 Taiwan Strait bulk-carrier/dredger contacts, post-war 1983/1989/2011 casualties, unmeasured wartime contacts, and Yellow Sea UXO mine).
 - **Theater 23 — Coral Sea, Solomon Islands & Lesser Sundas (`v27.0`, UKHO ADMIRALTY):** Screened `764` live UKHO records (`306` live unnamed) -> 10th Honest-Null Audit (`0` novel proposals) + **Blind Validation #12** excluded as already known (*USAT Liberty* 1942 on unnamed `UKHO_48125` within `0.62 nm` off Tulamben, Bali) + `9` additional rejections (`SWP-R2`–`SWP-R10`: Iron Bottom Sound & Kula Gulf unmeasured/surveyed warship clusters, Dili harbour debris, and post-war New Caledonia reef strandings).
 - **Theater 22 — South Africa, Cape of Good Hope & Agulhas Bank (`v26.0`, UKHO ADMIRALTY):** Screened `452` live UKHO records (`123` live unnamed) across South Africa, Namibia, and southern Mozambique -> 9th Honest-Null Audit (`0` novel proposals) + `10` documented rejections (`ZAF-R1`–`ZAF-R10`: Maputo harbour approaches, Table Bay post-war scuttling zone, Algoa Bay unmeasured reef contact, concrete caisson, artificial-reef trawlers, and offshore wellheads).
 - **Theater 21 — South Atlantic, Brazil, River Plate & Falklands (`v25.0`, UKHO ADMIRALTY):** Screened `1,422` live UKHO records (`542` unnamed) -> 8th Honest-Null Audit (`0` novel proposals) + `10` documented rejections (`SAT-R1`–`SAT-R10`).
@@ -56,15 +58,15 @@ The live portal includes an interactive **IGRF-14 Compass Declination & Bearing 
 - **Theater 15 — West Africa, Morocco & Canary Islands (`v19.0`, UKHO ADMIRALTY):** `1` Tier 2 Moderate Proposal (*USS Edward Rutledge (AP-52)* -> `UKHO_40854`, Fedala Roads, `P = 76.8%`, NHHC War Damage Report No. 32) + `14` rejections (`WAFR-R1`–`WAFR-R14`).
 - **Theater 14 — Southeast Asia, Malacca Strait & South China Sea (`v18.0`, UKHO ADMIRALTY):** Screened `4,631` UKHO records against `1,519` WW1/WW2 losses -> `1` Tier 1 Strong Proposal (**`UKHO_64565 → MV Hosei Maru (ex-MV Poseidon)`**, BP Indonesia 2004 survey `58.0 × 9.0 m` vs. registered `58.46 × 9.27 m`, `2.83 nm`) + `5` rejections (`SEA-R1`–`SEA-R5`).
 
-## Unified 23-Region Master Datasets (`Pelagos v27.0`)
+## Unified 24-Region Master Datasets (`Pelagos v28.0`)
 
-All **245 strictly unique graded entries** and **758 red-team rejections** across all 23 ocean regions are published in unified, zero-collision machine-readable formats:
+All **245 strictly unique graded entries** and **768 red-team rejections** across all 24 ocean regions are published in unified, zero-collision machine-readable formats:
 
-- **Master CSV (245 entries):** [`docs/data/pelagos_v27_master_245_wrecks.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v27_master_245_wrecks.csv)
-- **Master GeoJSON (245 features):** [`docs/data/pelagos_v27_master_245_wrecks.geojson`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v27_master_245_wrecks.geojson)
-- **Master JSON (245 records):** [`docs/data/pelagos_v27_master_245_wrecks.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v27_master_245_wrecks.json)
-- **All 758 Red-Team Rejections (CSV):** [`docs/data/pelagos_v27_all_758_rejections.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v27_all_758_rejections.csv)
-- **All 758 Red-Team Rejections (JSON):** [`docs/data/pelagos_v27_all_758_rejections.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v27_all_758_rejections.json)
+- **Master CSV (245 entries):** [`docs/data/pelagos_v28_master_245_wrecks.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v28_master_245_wrecks.csv)
+- **Master GeoJSON (245 features):** [`docs/data/pelagos_v28_master_245_wrecks.geojson`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v28_master_245_wrecks.geojson)
+- **Master JSON (245 records):** [`docs/data/pelagos_v28_master_245_wrecks.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v28_master_245_wrecks.json)
+- **All 768 Red-Team Rejections (CSV):** [`docs/data/pelagos_v28_all_768_rejections.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v28_all_768_rejections.csv)
+- **All 768 Red-Team Rejections (JSON):** [`docs/data/pelagos_v28_all_768_rejections.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v28_all_768_rejections.json)
 
 ## Integrity Guarantee
 
@@ -72,4 +74,4 @@ Every release passes an automated cross-theater zero-collision audit enforcing:
 - **0** duplicate hydrographic wreck IDs
 - **0** duplicate normalized vessel names
 - **0** cross-theater spatial collisions (`≤ 0.5 nm`)
-- **0** broken local links, missing DOM targets, or JS syntax errors across all 23 portal pages, PDFs, GeoJSONs, and CSVs
+- **0** broken local links, missing DOM targets, or JS syntax errors across all 24 portal pages, PDFs, GeoJSONs, and CSVs
