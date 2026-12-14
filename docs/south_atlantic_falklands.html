@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pelagos v25.0 — South Atlantic, Brazil, River Plate &amp; Falklands Audit</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 12mm 14mm 12mm; @bottom-right { content: "Pelagos v18.0 · Operation Southeast Asia, Malacca & South China Sea (UKHO) · Page " counter(page) " of " counter(pages); font-size: 7.5pt; color: #5b6b7c; } @bottom-left { content: "Research by Michael Sechrest · Strictly Unique 1-to-1 Attribution Catalog"; font-size: 7.5pt; color: #5b6b7c; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #162333; margin: 0; padding: 18px 24px; font-size: 8.5pt; line-height: 1.35; }
+  .hero { background: linear-gradient(135deg, #0b1e36 0%, #163a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 14px; border-bottom: 4px solid #c9a24b; }
+  .hero h1 { margin: 0 0 4px 0; font-size: 17pt; } .hero .subtitle { color: #d8e4f0; font-size: 9.5pt; margin: 0 0 8px 0; } .hero .meta { font-size: 8pt; color: #c9a24b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+  .nav-bar { margin-bottom: 12px; font-size: 8.1pt; line-height: 1.7; }
+  .nav-bar a { color: #163a5f; text-decoration: none; font-weight: 600; margin-right: 11px; white-space: nowrap; }
+  .kpis { display: table; width: 100%; table-layout: fixed; border-spacing: 8px 0; margin: 0 -8px 14px -8px; }
+  .kpi { display: table-cell; background: #f4f7fa; border: 1px solid #d7e1ec; border-top: 3px solid #163a5f; border-radius: 6px; padding: 9px 11px; }
+  .kpi.gold { border-top-color: #c9a24b; background: #fdfaf2; } .kpi .val { font-size: 15pt; font-weight: 700; color: #0b1e36; } .kpi .lbl { font-size: 7.3pt; color: #4e6073; text-transform: uppercase; margin-top: 3px; }
+  .note-box { background: #f8fafc; border-left: 4px solid #163a5f; padding: 9px 12px; margin-bottom: 12px; font-size: 8pt; color: #243447; border-radius: 0 4px 4px 0; }
+  h2 { font-size: 11.5pt; color: #0b1e36; border-bottom: 2px solid #c9a24b; padding-bottom: 3px; margin: 14px 0 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 7.5pt; }
+  th { background: #0b1e36; color: #fff; text-align: left; padding: 5px 6px; font-size: 7.2pt; text-transform: uppercase; }
+  td { padding: 4.5px 6px; border-bottom: 1px solid #e1e8ef; vertical-align: top; } tr:nth-child(even) td { background: #f9fbfd; }
+  .num { text-align: right; white-space: nowrap; } .mono { font-family: monospace; font-size: 7.1pt; white-space: nowrap; }
+  .sub { color: #5b6b7c; font-size: 6.9pt; } .notes { font-size: 7.2pt; color: #243447; }
+  .tag { display: inline-block; background: #fdecec; color: #8b1e1e; border: 1px solid #f5c2c2; border-radius: 3px; padding: 1px 5px; font-size: 6.7pt; font-weight: 600; }
+  @media print { .nav-bar { display: none; } body { padding: 0; } }
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+</head>
+<body class="pelagos-subpage">
+<!-- PELAGOS_V18_TOPBAR -->
+<header class="pelagos-topbar">
+  <div class="pelagos-topbar-inner">
+    <a class="pelagos-brand" href="index.html">
+      <span class="pelagos-brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8c6a2b" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,5 14.5,12 12,19 9.5,12" fill="#8c6a2b"/>
+        </svg>
+      </span>
+      <span class="pelagos-brand-title">Pelagos</span>
+      <span class="pelagos-brand-ver">v25.0 · 245 Graded</span>
+    </a>
+    <nav class="pelagos-nav" aria-label="Primary">
+      <a class="pelagos-hide-sm" href="index.html#discoveries">Sonar Examples</a>
+      <a class="pelagos-hide-sm" href="index.html#validation">Validations</a>
+      <a class="pelagos-hide-sm" href="index.html#map">Map</a>
+      <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
+      <a class="pelagos-hide-sm" href="index.html#audit">738 Rejections</a>
+      <details class="pelagos-dropdown">
+        <summary>Regions (21) ▾</summary>
+        <div class="pelagos-dropdown-menu">
+          <a href="index.html" class="active-theater"><span>1. Irish Waters</span><span class="t-badge">154 proposed</span></a>
+          <a href="western_approaches.html"><span>2. Western Approaches</span><span class="t-badge">33 proposed</span></a>
+          <a href="channel_dover.html"><span>3. English Channel & Dover Strait</span><span class="t-badge">11 proposed</span></a>
+          <a href="north_sea.html"><span>4. North Sea & East Coast UK</span><span class="t-badge">18 proposed</span></a>
+          <a href="northern_isles.html"><span>5. Northern Isles (Orkney & Shetland)</span><span class="t-badge">20 proposed</span></a>
+          <a href="irish_sea.html"><span>6. Irish Sea, Bristol Channel & Wales</span><span class="t-badge">1 proposed</span></a>
+          <a href="bay_of_biscay.html"><span>7. Bay of Biscay & French Atlantic</span><span class="t-badge">2 proposed</span></a>
+          <a href="dutch_german_bight.html"><span>8. Dutch, Belgian & German Bight</span><span class="t-badge">1 proposed</span></a>
+          <a href="skagerrak_norway.html"><span>9. Skagerrak, Kattegat & Norway</span><span class="t-badge">1 proposed</span></a>
+          <a href="iberian_gibraltar.html"><span>10. Iberian Approaches & Gibraltar</span><span class="t-badge">0 proposed</span></a>
+          <a href="us_east_coast.html"><span>11. US East Coast "Torpedo Alley"</span><span class="t-badge">0 proposed</span></a>
+          <a href="central_eastern_med.html"><span>12. Central & Eastern Mediterranean</span><span class="t-badge">1 proposed</span></a>
+          <a href="baltic_sea.html"><span>13. Baltic Sea</span><span class="t-badge">0 proposed</span></a>
+          <a href="se_asia_malacca_scs.html"><span>14. Southeast Asia, Malacca & SCS</span><span class="t-badge">1 proposed</span></a>
+          <a href="west_africa_morocco_canaries.html"><span>15. West Africa, Morocco &amp; Canaries</span><span class="t-badge">1 proposed</span></a>
+          <a href="arctic_northern_norway.html"><span>16. Arctic, N. Norway &amp; Barents</span><span class="t-badge">1 proposed</span></a>
+          <a href="gulf_mexico_caribbean.html"><span>17. Gulf of Mexico &amp; Caribbean</span><span class="t-badge">0 (null)</span></a>
+          <a href="us_west_coast_pacific.html"><span>18. U.S. West Coast &amp; Pacific</span><span class="t-badge">0 (null)</span></a>
+          <a href="red_sea_arabian_gulf.html"><span>19. Red Sea, Arabian Sea &amp; Gulf</span><span class="t-badge">0 (null)</span></a>
+          <a href="black_sea_aegean.html"><span>20. Black Sea, Marmara &amp; Aegean</span><span class="t-badge">0 (null)</span></a>
+          <a href="south_atlantic_falklands.html"><span>21. South Atlantic &amp; Falklands</span><span class="t-badge">0 (null)</span></a>
+        </div>
+      </details>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="pelagos-container" style="max-width:1120px;margin:2rem auto;padding:0 1.25rem;">
+  <div style="margin-bottom:1.5rem;">
+    <span style="display:inline-block;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8c6a2b;font-weight:700;margin-bottom:0.4rem;">Theater 21 &middot; Pelagos v25.0 &middot; Honest-Null Audit &middot; UKHO ADMIRALTY</span>
+    <h1 style="font-family:Georgia,serif;font-size:2.1rem;line-height:1.2;margin:0 0 0.75rem;color:#1c1917;">South Atlantic, Brazil, River Plate &amp; Falklands</h1>
+    <p style="font-size:1.05rem;line-height:1.65;color:#44403c;max-width:860px;margin:0;">
+      A systematic audit of <strong>1,422 live UKHO ADMIRALTY wreck records</strong> across the South Atlantic, Brazilian coast, River Plate, Patagonian shelf, Falkland Islands, and South Georgia (&minus;56.0&deg; to &minus;5.0&deg;S, &minus;70.0&deg; to &minus;25.0&deg;W; 542 unnamed). All 8 measured unnamed contacts (&ge; 25 m) were explicitly non-wartime structures (South Georgia whaling-station floating docks, five scuttled whale catchers, and a Puerto Belgrano harbour obstruction), while legacy 1943&ndash;1948 Brazilian and Falklands entries lacked hull geometry &mdash; establishing Pelagos&rsquo;s <strong>8th Honest-Null Region (0 novel proposals)</strong>.
+    </p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.9rem;margin:1.5rem 0;">
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Proposed Attributions</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">0 <span style="font-size:0.85rem;font-weight:400;color:#57534e;">(Honest Null)</span></div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Red-Team Rejections</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">10</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">UKHO Records Screened</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">1,422</div>
+    </div>
+    <div style="background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;">Unnamed Contacts</div>
+      <div style="font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:#1c1917;">542</div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin:1.25rem 0 2rem;">
+    <a href="data/Pelagos_v25_Operation_South_Atlantic_Falklands_Dossier.pdf" style="background:#1c1917;color:#faf9f5;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download Theater 21 PDF Audit</a>
+    <a href="data/pelagos_v25_south_atlantic_falklands_10_rejections.csv" style="background:#ffffff;color:#1c1917;border:1px solid #d6d3d1;padding:0.6rem 1rem;border-radius:6px;text-decoration:none;font-size:0.9rem;font-weight:600;">Download 10 Rejections CSV</a>
+  </div>
+
+  <section style="background:#ffffff;border:1px solid #e7e5e4;border-radius:10px;padding:1.5rem;margin-bottom:2rem;">
+    <h2 style="font-family:Georgia,serif;font-size:1.4rem;margin:0 0 0.75rem;color:#1c1917;">Audited UKHO ADMIRALTY Contacts (10 Red-Team Rejections)</h2>
+    <div id="sat-map" style="height:360px;border-radius:8px;border:1px solid #d6d3d1;margin-bottom:1.25rem;"></div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="background:#f5f3ec;border-bottom:2px solid #d6d3d1;text-align:left;">
+            <th style="padding:0.55rem;">Ref</th>
+            <th style="padding:0.55rem;">UKHO ID</th>
+            <th style="padding:0.55rem;">Candidate / Contact</th>
+            <th style="padding:0.55rem;">Falsification Method</th>
+            <th style="padding:0.55rem;">Audit Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SAT-R1</strong></td><td><code>UKHO_51595</code></td><td>Puerto Belgrano 112 m Submerged Obstruction (ARG H256)</td><td>Non-Wreck Harbour Obstruction</td><td>UKHO_51595 (38°55.87'S, 62°04.42'W, 112 m long, 8 m depth, lying 118°/298°) is explicitly charted on Argentine H256 (1978) and BA 3755 as a submerged harbour obstruction (OBSTN / OBP) inside the Puerto Belgrano approach, not a wartime shipwreck.</td></tr>
+<tr><td><strong>SAT-R2</strong></td><td><code>UKHO_56654</code></td><td>Stromness / Leith Harbour 50 m Submerged Structure (South Georgia)</td><td>Submerged Whaling-Station Floating Dock</td><td>Explicitly logged by HMS Endurance (1982 survey K8981) at 54°09.64'S, 36°42.56'W (50 m x 15 m, 28 m depth) as 'FLOATING DOCK (SUBMERGED), OBSCURED BY KELP' at the abandoned South Georgia whaling station.</td></tr>
+<tr><td><strong>SAT-R3</strong></td><td><code>UKHO_56645</code></td><td>Grytviken King Edward Cove 35.1 m Structure (South Georgia)</td><td>Sunken 600-Ton Floating Dock</td><td>Explicitly logged by HMS Endurance (Nov 1974 aerial survey) at 54°16.94'S, 36°30.47'W (35.1 m x 9.1 m, 6 m depth) as 'FLOATING DOCK, LIFTING CAPACITY OF 600TONS, AT GRYTVIKEN, KING EDWARD COVE, SUNK AT MOORINGS'.</td></tr>
+<tr><td><strong>SAT-R4</strong></td><td><code>UKHO_80366–80370</code></td><td>Stromness Bay 5-Wreck Cluster (40–49 m, HMS Protector 2013)</td><td>Scuttled Whaling-Station Whale Catchers</td><td>Five intact upright hulls (40–49 m x 8–12 m, 46–74 m depth) mapped by HMS Protector (SNT 05-13, Mar 2013) directly off the abandoned South Georgia whaling stations. UKHO explicitly annotates these as 'PROBABLY A WHALER' — scuttled/abandoned 20th-century whale catchers, not WW1/WW2 losses.</td></tr>
+<tr><td><strong>SAT-R5</strong></td><td><code>UKHO_52224</code></td><td>São Sebastião / Ilhabela 1943 Offshore Contact (Brazil)</td><td>Unmeasured Legacy NDWPA Contact</td><td>Legacy wartime entry from Brazilian chart 1600 (H2171/43, Feb 1943, 65 m depth, 24°11'S, 45°25'W) downgraded to NDWPA (Position Approximate) with zero sonar length, beam, orientation, or modern multibeam confirmation.</td></tr>
+<tr><td><strong>SAT-R6</strong></td><td><code>UKHO_52151</code></td><td>Ilha Grande 1943 Offshore Contact (Rio de Janeiro, Brazil)</td><td>Unmeasured Legacy NDWPA Contact</td><td>Legacy wartime entry from US NM 176/43 (H575/43, Feb 1943, 25 m depth, 23°07.67'S, 44°01.89'W) carried as NDWPA with zero hull dimensions, orientation, or modern sonar survey.</td></tr>
+<tr><td><strong>SAT-R7</strong></td><td><code>UKHO_52247 / 52262</code></td><td>Aracaju & Natal 1944–1945 Shallow Coastal Wrecks (NE Brazil)</td><td>Unmeasured Shallow Surf Strandings</td><td>Two 1944–1945 Brazilian chart stranded-wreck entries in 1–2 m coastal surf (10°57.68'S, 37°01.11'W and 05°22.37'S, 35°19.67'W) lacking hull dimensions, sonar geometry, or verifiable wartime loss provenance.</td></tr>
+<tr><td><strong>SAT-R8</strong></td><td><code>UKHO_52157 / 52169</code></td><td>Vitória & Rio de Janeiro 1946–1948 Approach Wrecks (Brazil)</td><td>Unmeasured Post-War Harbour Approach Wrecks</td><td>Legacy 1946–1948 Brazilian NM dangerous-wreck entries in 11–16 m harbour approaches lacking hull length, beam, orientation, and modern multibeam confirmation.</td></tr>
+<tr><td><strong>SAT-R9</strong></td><td><code>UKHO_56769 / 56772</code></td><td>Falkland Islands / Sea Lion Islands Unverified Reports</td><td>Unverified Filing-Only Legacy Entries</td><td>Two unverified legacy reports (1881 and 1949, 20–290 m depth) explicitly annotated in UKHO as 'AUTHORITY NOT STATED ... FOR FILING ONLY', with zero hydrographic detection or hull geometry.</td></tr>
+<tr><td><strong>SAT-R10</strong></td><td><code>UKHO_51525 / 51712</code></td><td>River Plate & Golfo Nuevo 1921–1924 Obstructions (Argentina/Uruguay)</td><td>Unmeasured Interwar PA Obstructions</td><td>Two 1921–1924 Argentine NM Position Approximate entries in 10 m water lacking hull dimensions and predating WWII (outside WWI 1914–1918 battlefields).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid #e7e5e4;padding:1.5rem 1.25rem;text-align:center;font-size:0.85rem;color:#78716c;">
+  Pelagos Maritime Forensic Hypothesis Registry &middot; Research by Michael Sechrest (<a href="https://x.com/PelagosResearch" target="_blank" rel="noopener" style="color:#8c6a2b;">@PelagosResearch</a>) &middot; <a href="index.html" style="color:#8c6a2b;">Return to Global Portal</a>
+</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var m = L.map('sat-map').setView([-34.0, -48.0], 3);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; GEBCO, NOAA, National Geographic', maxZoom: 13
+  }).addTo(m);
+  var pts = [{"ref": "SAT-R1", "id": "UKHO_51595", "lat": -38.9314, "lon": -62.0736, "cand": "Puerto Belgrano 112 m Submerged Obstruction (ARG H256)", "method": "Non-Wreck Harbour Obstruction"}, {"ref": "SAT-R2", "id": "UKHO_56654", "lat": -54.1606, "lon": -36.7094, "cand": "Stromness / Leith Harbour 50 m Submerged Structure (South Georgia)", "method": "Submerged Whaling-Station Floating Dock"}, {"ref": "SAT-R3", "id": "UKHO_56645", "lat": -54.2824, "lon": -36.5079, "cand": "Grytviken King Edward Cove 35.1 m Structure (South Georgia)", "method": "Sunken 600-Ton Floating Dock"}, {"ref": "SAT-R4", "id": "UKHO_80366\u201380370", "lat": -54.1615, "lon": -36.6901, "cand": "Stromness Bay 5-Wreck Cluster (40\u201349 m, HMS Protector 2013)", "method": "Scuttled Whaling-Station Whale Catchers"}, {"ref": "SAT-R5", "id": "UKHO_52224", "lat": -24.1833, "lon": -45.4167, "cand": "S\u00e3o Sebasti\u00e3o / Ilhabela 1943 Offshore Contact (Brazil)", "method": "Unmeasured Legacy NDWPA Contact"}, {"ref": "SAT-R6", "id": "UKHO_52151", "lat": -23.1278, "lon": -44.0315, "cand": "Ilha Grande 1943 Offshore Contact (Rio de Janeiro, Brazil)", "method": "Unmeasured Legacy NDWPA Contact"}, {"ref": "SAT-R7", "id": "UKHO_52247 / 52262", "lat": -10.9613, "lon": -37.0185, "cand": "Aracaju & Natal 1944\u20131945 Shallow Coastal Wrecks (NE Brazil)", "method": "Unmeasured Shallow Surf Strandings"}, {"ref": "SAT-R8", "id": "UKHO_52157 / 52169", "lat": -20.3153, "lon": -40.2565, "cand": "Vit\u00f3ria & Rio de Janeiro 1946\u20131948 Approach Wrecks (Brazil)", "method": "Unmeasured Post-War Harbour Approach Wrecks"}, {"ref": "SAT-R9", "id": "UKHO_56769 / 56772", "lat": -52.4292, "lon": -58.875, "cand": "Falkland Islands / Sea Lion Islands Unverified Reports", "method": "Unverified Filing-Only Legacy Entries"}, {"ref": "SAT-R10", "id": "UKHO_51525 / 51712", "lat": -35.05, "lon": -56.0667, "cand": "River Plate & Golfo Nuevo 1921\u20131924 Obstructions (Argentina/Uruguay)", "method": "Unmeasured Interwar PA Obstructions"}];
+  pts.forEach(function(p){
+    L.circleMarker([p.lat, p.lon], {radius: 6.5, color: '#78716c', fillColor: '#a8a29e', fillOpacity: 0.85, weight: 1.8})
+      .addTo(m)
+      .bindPopup('<strong>' + p.ref + ' &middot; ' + p.id + '</strong><br>' + p.cand + '<br><em>' + p.method + '</em>');
+  });
+})();
+</script>
+</body>
+</html>
