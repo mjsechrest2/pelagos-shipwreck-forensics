@@ -23,7 +23,10 @@
     ],
     "posterior": 72.6,
     "gain_nm": 10.69,
-    "log_bf": 2.52
+    "log_bf": 2.52,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 2,
@@ -49,7 +52,10 @@
     ],
     "posterior": 91.2,
     "gain_nm": 3.67,
-    "log_bf": 2.04
+    "log_bf": 2.04,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 3,
@@ -75,7 +81,10 @@
     ],
     "posterior": 99.7,
     "gain_nm": 2.51,
-    "log_bf": 2.63
+    "log_bf": 2.63,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 4,
@@ -101,7 +110,10 @@
     ],
     "posterior": 92.8,
     "gain_nm": 8.94,
-    "log_bf": 5.4
+    "log_bf": 5.4,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 5,
@@ -127,7 +139,10 @@
     ],
     "posterior": 85.0,
     "gain_nm": 5.99,
-    "log_bf": 2.18
+    "log_bf": 2.18,
+    "confidence_tier": "Confirmed Control",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 6,
@@ -150,7 +165,10 @@
     "proj_true": null,
     "posterior": null,
     "gain_nm": 15.49,
-    "log_bf": null
+    "log_bf": null,
+    "confidence_tier": "Confirmed Control",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 7,
@@ -176,7 +194,10 @@
     ],
     "posterior": 85.6,
     "gain_nm": 0.54,
-    "log_bf": 0.5
+    "log_bf": 0.5,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 8,
@@ -199,7 +220,10 @@
     "proj_true": null,
     "posterior": 99.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 9,
@@ -225,7 +249,10 @@
     ],
     "posterior": 42.2,
     "gain_nm": 14.83,
-    "log_bf": 5.18
+    "log_bf": 5.18,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 10,
@@ -251,7 +278,10 @@
     ],
     "posterior": 65.3,
     "gain_nm": 8.44,
-    "log_bf": 4.22
+    "log_bf": 4.22,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 11,
@@ -277,7 +307,10 @@
     ],
     "posterior": 98.6,
     "gain_nm": 1.88,
-    "log_bf": 3.25
+    "log_bf": 3.25,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 12,
@@ -303,7 +336,10 @@
     ],
     "posterior": 60.9,
     "gain_nm": 10.67,
-    "log_bf": 12.38
+    "log_bf": 12.38,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 13,
@@ -329,7 +365,10 @@
     ],
     "posterior": 67.6,
     "gain_nm": 23.78,
-    "log_bf": 12.02
+    "log_bf": 12.02,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 14,
@@ -355,7 +394,10 @@
     ],
     "posterior": 57.5,
     "gain_nm": 9.43,
-    "log_bf": 13.24
+    "log_bf": 13.24,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 15,
@@ -381,7 +423,10 @@
     ],
     "posterior": 69.7,
     "gain_nm": 1.01,
-    "log_bf": 1.63
+    "log_bf": 1.63,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 16,
@@ -407,7 +452,10 @@
     ],
     "posterior": 64.2,
     "gain_nm": 1.83,
-    "log_bf": 18.33
+    "log_bf": 18.33,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 17,
@@ -433,7 +481,10 @@
     ],
     "posterior": 96.0,
     "gain_nm": 0.31,
-    "log_bf": 0.97
+    "log_bf": 0.97,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 18,
@@ -459,7 +510,10 @@
     ],
     "posterior": 48.9,
     "gain_nm": 10.18,
-    "log_bf": 7.02
+    "log_bf": 7.02,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 19,
@@ -485,7 +539,10 @@
     ],
     "posterior": 61.7,
     "gain_nm": 6.53,
-    "log_bf": 5.33
+    "log_bf": 5.33,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 20,
@@ -511,7 +568,10 @@
     ],
     "posterior": 85.0,
     "gain_nm": 7.47,
-    "log_bf": 10.06
+    "log_bf": 10.06,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 21,
@@ -537,7 +597,10 @@
     ],
     "posterior": 45.2,
     "gain_nm": 5.89,
-    "log_bf": 1.07
+    "log_bf": 1.07,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 22,
@@ -563,7 +626,10 @@
     ],
     "posterior": 71.9,
     "gain_nm": 7.68,
-    "log_bf": 9.61
+    "log_bf": 9.61,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 23,
@@ -589,7 +655,10 @@
     ],
     "posterior": 54.3,
     "gain_nm": 10.65,
-    "log_bf": 9.58
+    "log_bf": 9.58,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 24,
@@ -612,7 +681,10 @@
     "proj_true": null,
     "posterior": 66.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 25,
@@ -638,7 +710,10 @@
     ],
     "posterior": 56.6,
     "gain_nm": 9.91,
-    "log_bf": 5.44
+    "log_bf": 5.44,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 26,
@@ -664,7 +739,10 @@
     ],
     "posterior": 64.1,
     "gain_nm": 7.41,
-    "log_bf": 6.7
+    "log_bf": 6.7,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 27,
@@ -690,7 +768,10 @@
     ],
     "posterior": 86.3,
     "gain_nm": 3.8,
-    "log_bf": 5.65
+    "log_bf": 5.65,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 28,
@@ -716,7 +797,10 @@
     ],
     "posterior": 54.6,
     "gain_nm": 7.38,
-    "log_bf": 2.38
+    "log_bf": 2.38,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 29,
@@ -742,7 +826,10 @@
     ],
     "posterior": 24.1,
     "gain_nm": 13.23,
-    "log_bf": 13.47
+    "log_bf": 13.47,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 30,
@@ -768,7 +855,10 @@
     ],
     "posterior": 94.7,
     "gain_nm": -2.08,
-    "log_bf": -12.13
+    "log_bf": -12.13,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 31,
@@ -791,7 +881,10 @@
     "proj_true": null,
     "posterior": 81.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 32,
@@ -817,7 +910,10 @@
     ],
     "posterior": 58.2,
     "gain_nm": 1.52,
-    "log_bf": 1.94
+    "log_bf": 1.94,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 33,
@@ -840,7 +936,10 @@
     "proj_true": null,
     "posterior": 58.7,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 34,
@@ -863,7 +962,10 @@
     "proj_true": null,
     "posterior": 57.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 35,
@@ -889,7 +991,10 @@
     ],
     "posterior": 96.9,
     "gain_nm": 1.24,
-    "log_bf": 3.2
+    "log_bf": 3.2,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 36,
@@ -915,7 +1020,10 @@
     ],
     "posterior": 63.4,
     "gain_nm": 1.35,
-    "log_bf": 3.07
+    "log_bf": 3.07,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 37,
@@ -941,7 +1049,10 @@
     ],
     "posterior": 67.1,
     "gain_nm": 0.61,
-    "log_bf": 0.17
+    "log_bf": 0.17,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 38,
@@ -967,7 +1078,10 @@
     ],
     "posterior": 24.6,
     "gain_nm": 14.2,
-    "log_bf": 6.25
+    "log_bf": 6.25,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 39,
@@ -993,7 +1107,10 @@
     ],
     "posterior": 29.1,
     "gain_nm": 14.9,
-    "log_bf": 12.14
+    "log_bf": 12.14,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 40,
@@ -1019,7 +1136,10 @@
     ],
     "posterior": 15.6,
     "gain_nm": 19.0,
-    "log_bf": 3.86
+    "log_bf": 3.86,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 41,
@@ -1045,7 +1165,10 @@
     ],
     "posterior": 60.1,
     "gain_nm": -1.53,
-    "log_bf": -3.05
+    "log_bf": -3.05,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 42,
@@ -1068,7 +1191,10 @@
     "proj_true": null,
     "posterior": 99.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 43,
@@ -1091,7 +1217,10 @@
     "proj_true": null,
     "posterior": 70.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 44,
@@ -1117,7 +1246,10 @@
     ],
     "posterior": 64.1,
     "gain_nm": 0.1,
-    "log_bf": 0.14
+    "log_bf": 0.14,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 45,
@@ -1143,7 +1275,10 @@
     ],
     "posterior": 31.1,
     "gain_nm": 18.21,
-    "log_bf": 4.13
+    "log_bf": 4.13,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 46,
@@ -1169,7 +1304,10 @@
     ],
     "posterior": 60.3,
     "gain_nm": 22.06,
-    "log_bf": 8.47
+    "log_bf": 8.47,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 47,
@@ -1195,7 +1333,10 @@
     ],
     "posterior": 62.1,
     "gain_nm": -1.42,
-    "log_bf": -0.79
+    "log_bf": -0.79,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 48,
@@ -1218,7 +1359,10 @@
     "proj_true": null,
     "posterior": 70.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 49,
@@ -1241,7 +1385,10 @@
     "proj_true": null,
     "posterior": 62.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 50,
@@ -1267,7 +1414,10 @@
     ],
     "posterior": 57.2,
     "gain_nm": -5.18,
-    "log_bf": -2.74
+    "log_bf": -2.74,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 51,
@@ -1293,7 +1443,10 @@
     ],
     "posterior": 47.0,
     "gain_nm": -3.86,
-    "log_bf": -0.75
+    "log_bf": -0.75,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 52,
@@ -1316,7 +1469,10 @@
     "proj_true": null,
     "posterior": 46.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 53,
@@ -1342,7 +1498,10 @@
     ],
     "posterior": 54.4,
     "gain_nm": -17.58,
-    "log_bf": -7.58
+    "log_bf": -7.58,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 54,
@@ -1365,7 +1524,10 @@
     "proj_true": null,
     "posterior": 56.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 55,
@@ -1388,7 +1550,10 @@
     "proj_true": null,
     "posterior": 63.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 56,
@@ -1411,7 +1576,10 @@
     "proj_true": null,
     "posterior": 99.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Confirmed Control",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 57,
@@ -1434,7 +1602,10 @@
     "proj_true": null,
     "posterior": 98.0,
     "gain_nm": -0.63,
-    "log_bf": -1.07
+    "log_bf": -1.07,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 58,
@@ -1457,7 +1628,10 @@
     "proj_true": null,
     "posterior": 62.2,
     "gain_nm": 0.95,
-    "log_bf": 0.72
+    "log_bf": 0.72,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 59,
@@ -1480,7 +1654,10 @@
     "proj_true": null,
     "posterior": 96.2,
     "gain_nm": -0.55,
-    "log_bf": -0.95
+    "log_bf": -0.95,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 60,
@@ -1503,7 +1680,10 @@
     "proj_true": null,
     "posterior": 62.0,
     "gain_nm": -10.14,
-    "log_bf": -7.15
+    "log_bf": -7.15,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 61,
@@ -1526,7 +1706,10 @@
     "proj_true": null,
     "posterior": 61.6,
     "gain_nm": -8.21,
-    "log_bf": -63.7
+    "log_bf": -63.7,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 62,
@@ -1549,7 +1732,10 @@
     "proj_true": null,
     "posterior": 45.1,
     "gain_nm": 14.36,
-    "log_bf": 7.7
+    "log_bf": 7.7,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 63,
@@ -1572,7 +1758,10 @@
     "proj_true": null,
     "posterior": 45.0,
     "gain_nm": 0.27,
-    "log_bf": 0.2
+    "log_bf": 0.2,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 64,
@@ -1595,7 +1784,10 @@
     "proj_true": null,
     "posterior": 47.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 65,
@@ -1618,7 +1810,10 @@
     "proj_true": null,
     "posterior": 47.9,
     "gain_nm": -2.85,
-    "log_bf": -3.13
+    "log_bf": -3.13,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 66,
@@ -1641,7 +1836,10 @@
     "proj_true": null,
     "posterior": 46.8,
     "gain_nm": -6.4,
-    "log_bf": -14.79
+    "log_bf": -14.79,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 67,
@@ -1664,7 +1862,10 @@
     "proj_true": null,
     "posterior": 42.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 68,
@@ -1687,7 +1888,10 @@
     "proj_true": null,
     "posterior": 95.7,
     "gain_nm": -3.79,
-    "log_bf": -7.37
+    "log_bf": -7.37,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 69,
@@ -1710,7 +1914,10 @@
     "proj_true": null,
     "posterior": 54.8,
     "gain_nm": -6.08,
-    "log_bf": -2.91
+    "log_bf": -2.91,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 70,
@@ -1733,7 +1940,10 @@
     "proj_true": null,
     "posterior": 44.2,
     "gain_nm": 1.21,
-    "log_bf": 6.63
+    "log_bf": 6.63,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 71,
@@ -1756,7 +1966,10 @@
     "proj_true": null,
     "posterior": 49.6,
     "gain_nm": 0.6,
-    "log_bf": 1.0
+    "log_bf": 1.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 72,
@@ -1779,7 +1992,10 @@
     "proj_true": null,
     "posterior": 45.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 73,
@@ -1802,7 +2018,10 @@
     "proj_true": null,
     "posterior": 40.8,
     "gain_nm": 22.16,
-    "log_bf": 6.24
+    "log_bf": 6.24,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 74,
@@ -1825,7 +2044,10 @@
     "proj_true": null,
     "posterior": 59.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 75,
@@ -1848,7 +2070,10 @@
     "proj_true": null,
     "posterior": 48.8,
     "gain_nm": 8.15,
-    "log_bf": 2.55
+    "log_bf": 2.55,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 76,
@@ -1871,7 +2096,10 @@
     "proj_true": null,
     "posterior": 75.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 77,
@@ -1894,7 +2122,10 @@
     "proj_true": null,
     "posterior": 65.5,
     "gain_nm": 1.02,
-    "log_bf": 2.01
+    "log_bf": 2.01,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 78,
@@ -1917,7 +2148,10 @@
     "proj_true": null,
     "posterior": 45.8,
     "gain_nm": 3.71,
-    "log_bf": 5.95
+    "log_bf": 5.95,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 79,
@@ -1940,7 +2174,10 @@
     "proj_true": null,
     "posterior": 56.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 80,
@@ -1963,7 +2200,10 @@
     "proj_true": null,
     "posterior": 59.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 81,
@@ -1989,7 +2229,10 @@
     ],
     "posterior": 47.7,
     "gain_nm": 4.59,
-    "log_bf": 11.2
+    "log_bf": 11.2,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 82,
@@ -2012,7 +2255,10 @@
     "proj_true": null,
     "posterior": 92.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 83,
@@ -2035,7 +2281,10 @@
     "proj_true": null,
     "posterior": 70.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 84,
@@ -2058,7 +2307,10 @@
     "proj_true": null,
     "posterior": 45.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 85,
@@ -2084,7 +2336,10 @@
     ],
     "posterior": 59.4,
     "gain_nm": -4.49,
-    "log_bf": -2.3
+    "log_bf": -2.3,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 86,
@@ -2107,7 +2362,10 @@
     "proj_true": null,
     "posterior": 92.0,
     "gain_nm": -4.42,
-    "log_bf": -5.68
+    "log_bf": -5.68,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 87,
@@ -2130,7 +2388,10 @@
     "proj_true": null,
     "posterior": 56.9,
     "gain_nm": -13.37,
-    "log_bf": -7.68
+    "log_bf": -7.68,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 88,
@@ -2153,7 +2414,10 @@
     "proj_true": null,
     "posterior": 61.7,
     "gain_nm": -9.31,
-    "log_bf": -1.25
+    "log_bf": -1.25,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 89,
@@ -2179,7 +2443,10 @@
     ],
     "posterior": 31.8,
     "gain_nm": 3.2,
-    "log_bf": 6.84
+    "log_bf": 6.84,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 90,
@@ -2205,7 +2472,10 @@
     ],
     "posterior": 32.1,
     "gain_nm": 6.4,
-    "log_bf": 2.92
+    "log_bf": 2.92,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 91,
@@ -2231,7 +2501,10 @@
     ],
     "posterior": 53.0,
     "gain_nm": -2.84,
-    "log_bf": -2.17
+    "log_bf": -2.17,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 92,
@@ -2257,7 +2530,10 @@
     ],
     "posterior": 34.2,
     "gain_nm": -4.41,
-    "log_bf": -1.89
+    "log_bf": -1.89,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 93,
@@ -2283,7 +2559,10 @@
     ],
     "posterior": 33.0,
     "gain_nm": -9.52,
-    "log_bf": -5.48
+    "log_bf": -5.48,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 94,
@@ -2306,7 +2585,10 @@
     "proj_true": null,
     "posterior": 56.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 95,
@@ -2329,7 +2611,10 @@
     "proj_true": null,
     "posterior": 58.8,
     "gain_nm": -1.1,
-    "log_bf": -1.54
+    "log_bf": -1.54,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 96,
@@ -2352,7 +2637,10 @@
     "proj_true": null,
     "posterior": 76.5,
     "gain_nm": -3.75,
-    "log_bf": -4.26
+    "log_bf": -4.26,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 97,
@@ -2375,7 +2663,10 @@
     "proj_true": null,
     "posterior": 68.6,
     "gain_nm": 12.32,
-    "log_bf": 6.64
+    "log_bf": 6.64,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 98,
@@ -2398,7 +2689,10 @@
     "proj_true": null,
     "posterior": 54.0,
     "gain_nm": -4.67,
-    "log_bf": -2.67
+    "log_bf": -2.67,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 99,
@@ -2421,7 +2715,10 @@
     "proj_true": null,
     "posterior": 68.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 100,
@@ -2444,7 +2741,10 @@
     "proj_true": null,
     "posterior": 54.5,
     "gain_nm": -0.53,
-    "log_bf": -0.26
+    "log_bf": -0.26,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 101,
@@ -2470,7 +2770,10 @@
     ],
     "posterior": 46.9,
     "gain_nm": 5.98,
-    "log_bf": 1.24
+    "log_bf": 1.24,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 102,
@@ -2493,7 +2796,10 @@
     "proj_true": null,
     "posterior": 49.5,
     "gain_nm": -13.56,
-    "log_bf": -7.55
+    "log_bf": -7.55,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 103,
@@ -2516,7 +2822,10 @@
     "proj_true": null,
     "posterior": 51.8,
     "gain_nm": -0.97,
-    "log_bf": -0.41
+    "log_bf": -0.41,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 104,
@@ -2539,7 +2848,10 @@
     "proj_true": null,
     "posterior": 49.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 105,
@@ -2565,7 +2877,10 @@
     ],
     "posterior": 45.5,
     "gain_nm": 4.56,
-    "log_bf": 3.04
+    "log_bf": 3.04,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 106,
@@ -2591,7 +2906,10 @@
     ],
     "posterior": 45.6,
     "gain_nm": 4.38,
-    "log_bf": 3.97
+    "log_bf": 3.97,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 107,
@@ -2617,7 +2935,10 @@
     ],
     "posterior": 61.0,
     "gain_nm": 2.23,
-    "log_bf": 6.11
+    "log_bf": 6.11,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 108,
@@ -2643,7 +2964,10 @@
     ],
     "posterior": 69.9,
     "gain_nm": 2.51,
-    "log_bf": 6.57
+    "log_bf": 6.57,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 109,
@@ -2669,7 +2993,10 @@
     ],
     "posterior": 40.8,
     "gain_nm": -2.54,
-    "log_bf": -0.48
+    "log_bf": -0.48,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 110,
@@ -2695,7 +3022,10 @@
     ],
     "posterior": 29.0,
     "gain_nm": 3.73,
-    "log_bf": 1.49
+    "log_bf": 1.49,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 111,
@@ -2721,7 +3051,10 @@
     ],
     "posterior": 45.7,
     "gain_nm": -17.55,
-    "log_bf": -8.65
+    "log_bf": -8.65,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 112,
@@ -2747,7 +3080,10 @@
     ],
     "posterior": 45.5,
     "gain_nm": -16.46,
-    "log_bf": -3.68
+    "log_bf": -3.68,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 113,
@@ -2773,7 +3109,10 @@
     ],
     "posterior": 32.7,
     "gain_nm": 16.34,
-    "log_bf": 3.38
+    "log_bf": 3.38,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 114,
@@ -2799,7 +3138,10 @@
     ],
     "posterior": 43.2,
     "gain_nm": -4.24,
-    "log_bf": -5.54
+    "log_bf": -5.54,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 115,
@@ -2822,7 +3164,10 @@
     "proj_true": null,
     "posterior": 39.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 116,
@@ -2848,7 +3193,10 @@
     ],
     "posterior": 44.0,
     "gain_nm": -9.76,
-    "log_bf": -9.41
+    "log_bf": -9.41,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 117,
@@ -2874,7 +3222,10 @@
     ],
     "posterior": 23.6,
     "gain_nm": 8.04,
-    "log_bf": 4.13
+    "log_bf": 4.13,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 118,
@@ -2900,7 +3251,10 @@
     ],
     "posterior": 28.7,
     "gain_nm": 8.23,
-    "log_bf": 2.93
+    "log_bf": 2.93,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 119,
@@ -2926,7 +3280,10 @@
     ],
     "posterior": 36.1,
     "gain_nm": -11.89,
-    "log_bf": -3.57
+    "log_bf": -3.57,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 120,
@@ -2952,7 +3309,10 @@
     ],
     "posterior": 40.1,
     "gain_nm": -6.37,
-    "log_bf": -3.91
+    "log_bf": -3.91,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 121,
@@ -2978,7 +3338,10 @@
     ],
     "posterior": 36.2,
     "gain_nm": -19.57,
-    "log_bf": -9.01
+    "log_bf": -9.01,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 122,
@@ -3004,7 +3367,10 @@
     ],
     "posterior": 38.4,
     "gain_nm": 1.54,
-    "log_bf": 2.61
+    "log_bf": 2.61,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 123,
@@ -3030,7 +3396,10 @@
     ],
     "posterior": 32.2,
     "gain_nm": -4.58,
-    "log_bf": -2.26
+    "log_bf": -2.26,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 124,
@@ -3056,7 +3425,10 @@
     ],
     "posterior": 34.1,
     "gain_nm": -10.27,
-    "log_bf": -7.03
+    "log_bf": -7.03,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 125,
@@ -3082,7 +3454,10 @@
     ],
     "posterior": 26.7,
     "gain_nm": 14.19,
-    "log_bf": 1.77
+    "log_bf": 1.77,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 126,
@@ -3108,7 +3483,10 @@
     ],
     "posterior": 23.1,
     "gain_nm": 6.49,
-    "log_bf": 0.95
+    "log_bf": 0.95,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 127,
@@ -3134,7 +3512,10 @@
     ],
     "posterior": 17.4,
     "gain_nm": -6.17,
-    "log_bf": -4.4
+    "log_bf": -4.4,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 128,
@@ -3160,7 +3541,10 @@
     ],
     "posterior": 7.0,
     "gain_nm": -4.1,
-    "log_bf": -4.19
+    "log_bf": -4.19,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 129,
@@ -3186,7 +3570,10 @@
     ],
     "posterior": 56.2,
     "gain_nm": 13.59,
-    "log_bf": 4.68
+    "log_bf": 4.68,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 130,
@@ -3212,7 +3599,10 @@
     ],
     "posterior": 51.0,
     "gain_nm": -5.01,
-    "log_bf": -8.41
+    "log_bf": -8.41,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 131,
@@ -3238,7 +3628,10 @@
     ],
     "posterior": 35.7,
     "gain_nm": -17.26,
-    "log_bf": -3.17
+    "log_bf": -3.17,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 132,
@@ -3264,7 +3657,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": -2.02,
-    "log_bf": -3.34
+    "log_bf": -3.34,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 133,
@@ -3290,7 +3686,10 @@
     ],
     "posterior": 60.2,
     "gain_nm": 6.41,
-    "log_bf": 5.52
+    "log_bf": 5.52,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 134,
@@ -3316,7 +3715,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": 0.47,
-    "log_bf": 0.73
+    "log_bf": 0.73,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 135,
@@ -3342,7 +3744,10 @@
     ],
     "posterior": 72.8,
     "gain_nm": -4.63,
-    "log_bf": -9.09
+    "log_bf": -9.09,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 136,
@@ -3368,7 +3773,10 @@
     ],
     "posterior": 29.1,
     "gain_nm": -18.21,
-    "log_bf": -6.45
+    "log_bf": -6.45,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 137,
@@ -3391,7 +3799,10 @@
     "proj_true": null,
     "posterior": 68.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 138,
@@ -3414,7 +3825,10 @@
     "proj_true": null,
     "posterior": 57.7,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 139,
@@ -3440,7 +3854,10 @@
     ],
     "posterior": 49.2,
     "gain_nm": 10.64,
-    "log_bf": 4.43
+    "log_bf": 4.43,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 140,
@@ -3466,7 +3883,10 @@
     ],
     "posterior": 45.5,
     "gain_nm": 5.54,
-    "log_bf": 2.64
+    "log_bf": 2.64,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 141,
@@ -3492,7 +3912,10 @@
     ],
     "posterior": 35.6,
     "gain_nm": 11.63,
-    "log_bf": 8.68
+    "log_bf": 8.68,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 142,
@@ -3518,7 +3941,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": -6.29,
-    "log_bf": -8.2
+    "log_bf": -8.2,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 143,
@@ -3541,7 +3967,10 @@
     "proj_true": null,
     "posterior": 45.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 144,
@@ -3567,7 +3996,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": -3.39,
-    "log_bf": -5.97
+    "log_bf": -5.97,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 145,
@@ -3593,7 +4025,10 @@
     ],
     "posterior": 86.2,
     "gain_nm": 18.34,
-    "log_bf": 8.89
+    "log_bf": 8.89,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 146,
@@ -3616,7 +4051,10 @@
     "proj_true": null,
     "posterior": 79.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 147,
@@ -3642,7 +4080,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": 0.46,
-    "log_bf": 0.45
+    "log_bf": 0.45,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 148,
@@ -3668,7 +4109,10 @@
     ],
     "posterior": 62.8,
     "gain_nm": -2.32,
-    "log_bf": -1.52
+    "log_bf": -1.52,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 149,
@@ -3691,7 +4135,10 @@
     "proj_true": null,
     "posterior": 92.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 150,
@@ -3717,7 +4164,10 @@
     ],
     "posterior": 92.0,
     "gain_nm": -2.98,
-    "log_bf": -6.65
+    "log_bf": -6.65,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 151,
@@ -3740,7 +4190,10 @@
     "proj_true": null,
     "posterior": 92.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 152,
@@ -3766,7 +4219,10 @@
     ],
     "posterior": 65.2,
     "gain_nm": 3.07,
-    "log_bf": 6.29
+    "log_bf": 6.29,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 153,
@@ -3789,7 +4245,10 @@
     "proj_true": null,
     "posterior": 56.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 154,
@@ -3812,7 +4271,10 @@
     "proj_true": null,
     "posterior": 65.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "INFOMAR 3D Multibeam Sonar + Archival/Geomagnetic",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/index.html#catalog"
   },
   {
     "id": 155,
@@ -3835,7 +4297,10 @@
     "proj_true": null,
     "posterior": 81.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 156,
@@ -3858,7 +4323,10 @@
     "proj_true": null,
     "posterior": 77.4,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 157,
@@ -3881,7 +4349,10 @@
     "proj_true": null,
     "posterior": 60.0,
     "gain_nm": 3.12,
-    "log_bf": 1.39
+    "log_bf": 1.39,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 158,
@@ -3904,7 +4375,10 @@
     "proj_true": null,
     "posterior": 59.5,
     "gain_nm": 6.3,
-    "log_bf": 2.85
+    "log_bf": 2.85,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 159,
@@ -3927,7 +4401,10 @@
     "proj_true": null,
     "posterior": 86.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 160,
@@ -3950,7 +4427,10 @@
     "proj_true": null,
     "posterior": 66.9,
     "gain_nm": 8.02,
-    "log_bf": 3.75
+    "log_bf": 3.75,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 161,
@@ -3973,7 +4453,10 @@
     "proj_true": null,
     "posterior": 64.60000000000001,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 162,
@@ -3996,7 +4479,10 @@
     "proj_true": null,
     "posterior": 96.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 163,
@@ -4019,7 +4505,10 @@
     "proj_true": null,
     "posterior": 42.199999999999996,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 164,
@@ -4042,7 +4531,10 @@
     "proj_true": null,
     "posterior": 94.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 165,
@@ -4065,7 +4557,10 @@
     "proj_true": null,
     "posterior": 55.00000000000001,
     "gain_nm": 2.79,
-    "log_bf": 1.6
+    "log_bf": 1.6,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 166,
@@ -4088,7 +4583,10 @@
     "proj_true": null,
     "posterior": 85.39999999999999,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 167,
@@ -4111,7 +4609,10 @@
     "proj_true": null,
     "posterior": 54.300000000000004,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 168,
@@ -4134,7 +4635,10 @@
     "proj_true": null,
     "posterior": 54.900000000000006,
     "gain_nm": 3.0,
-    "log_bf": 0.88
+    "log_bf": 0.88,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 169,
@@ -4157,7 +4661,10 @@
     "proj_true": null,
     "posterior": 47.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 170,
@@ -4180,7 +4687,10 @@
     "proj_true": null,
     "posterior": 51.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 171,
@@ -4203,7 +4713,10 @@
     "proj_true": null,
     "posterior": 58.4,
     "gain_nm": 8.72,
-    "log_bf": 3.53
+    "log_bf": 3.53,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 172,
@@ -4226,7 +4739,10 @@
     "proj_true": null,
     "posterior": 44.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 173,
@@ -4249,7 +4765,10 @@
     "proj_true": null,
     "posterior": 42.699999999999996,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 174,
@@ -4272,7 +4791,10 @@
     "proj_true": null,
     "posterior": 63.3,
     "gain_nm": 2.99,
-    "log_bf": 2.26
+    "log_bf": 2.26,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 175,
@@ -4295,7 +4817,10 @@
     "proj_true": null,
     "posterior": 47.4,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 176,
@@ -4318,7 +4843,10 @@
     "proj_true": null,
     "posterior": 42.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 177,
@@ -4341,7 +4869,10 @@
     "proj_true": null,
     "posterior": 47.4,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 178,
@@ -4364,7 +4895,10 @@
     "proj_true": null,
     "posterior": 47.699999999999996,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 179,
@@ -4387,7 +4921,10 @@
     "proj_true": null,
     "posterior": 44.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 180,
@@ -4410,7 +4947,10 @@
     "proj_true": null,
     "posterior": 43.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 181,
@@ -4433,7 +4973,10 @@
     "proj_true": null,
     "posterior": 64.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 182,
@@ -4456,7 +4999,10 @@
     "proj_true": null,
     "posterior": 69.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 183,
@@ -4479,7 +5025,10 @@
     "proj_true": null,
     "posterior": 58.099999999999994,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 184,
@@ -4502,7 +5051,10 @@
     "proj_true": null,
     "posterior": 57.99999999999999,
     "gain_nm": -1.25,
-    "log_bf": -0.3
+    "log_bf": -0.3,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 185,
@@ -4525,7 +5077,10 @@
     "proj_true": null,
     "posterior": 52.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 186,
@@ -4548,7 +5103,10 @@
     "proj_true": null,
     "posterior": 54.400000000000006,
     "gain_nm": 13.26,
-    "log_bf": 0.97
+    "log_bf": 0.97,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 187,
@@ -4571,7 +5129,10 @@
     "proj_true": null,
     "posterior": 51.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/western_approaches.html"
   },
   {
     "id": 188,
@@ -4594,7 +5155,10 @@
     "proj_true": null,
     "posterior": 69.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 189,
@@ -4617,7 +5181,10 @@
     "proj_true": null,
     "posterior": 56.699999999999996,
     "gain_nm": 8.56,
-    "log_bf": 2.81
+    "log_bf": 2.81,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 190,
@@ -4640,7 +5207,10 @@
     "proj_true": null,
     "posterior": 53.6,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 191,
@@ -4663,7 +5233,10 @@
     "proj_true": null,
     "posterior": 73.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 192,
@@ -4686,7 +5259,10 @@
     "proj_true": null,
     "posterior": 59.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 193,
@@ -4709,7 +5285,10 @@
     "proj_true": null,
     "posterior": 61.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 194,
@@ -4732,7 +5311,10 @@
     "proj_true": null,
     "posterior": 49.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 195,
@@ -4755,7 +5337,10 @@
     "proj_true": null,
     "posterior": 50.5,
     "gain_nm": 3.43,
-    "log_bf": 0.95
+    "log_bf": 0.95,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 196,
@@ -4778,7 +5363,10 @@
     "proj_true": null,
     "posterior": 45.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 197,
@@ -4801,7 +5389,10 @@
     "proj_true": null,
     "posterior": 58.4,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 198,
@@ -4824,7 +5415,10 @@
     "proj_true": null,
     "posterior": 47.5,
     "gain_nm": 3.93,
-    "log_bf": 2.18
+    "log_bf": 2.18,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/channel_dover.html"
   },
   {
     "id": 199,
@@ -4847,7 +5441,10 @@
     "proj_true": null,
     "posterior": 79.7,
     "gain_nm": 9.69,
-    "log_bf": 3.81
+    "log_bf": 3.81,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 200,
@@ -4870,7 +5467,10 @@
     "proj_true": null,
     "posterior": 93.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 201,
@@ -4893,7 +5493,10 @@
     "proj_true": null,
     "posterior": 85.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 202,
@@ -4916,7 +5519,10 @@
     "proj_true": null,
     "posterior": 92.0,
     "gain_nm": 11.24,
-    "log_bf": 6.91
+    "log_bf": 6.91,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 203,
@@ -4939,7 +5545,10 @@
     "proj_true": null,
     "posterior": 92.7,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 204,
@@ -4962,7 +5571,10 @@
     "proj_true": null,
     "posterior": 70.39999999999999,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 205,
@@ -4985,7 +5597,10 @@
     "proj_true": null,
     "posterior": 77.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 206,
@@ -5008,7 +5623,10 @@
     "proj_true": null,
     "posterior": 75.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 207,
@@ -5031,7 +5649,10 @@
     "proj_true": null,
     "posterior": 61.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 208,
@@ -5054,7 +5675,10 @@
     "proj_true": null,
     "posterior": 59.699999999999996,
     "gain_nm": 12.16,
-    "log_bf": 5.28
+    "log_bf": 5.28,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 209,
@@ -5077,7 +5701,10 @@
     "proj_true": null,
     "posterior": 50.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 210,
@@ -5100,7 +5727,10 @@
     "proj_true": null,
     "posterior": 76.1,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 211,
@@ -5123,7 +5753,10 @@
     "proj_true": null,
     "posterior": 75.5,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 212,
@@ -5146,7 +5779,10 @@
     "proj_true": null,
     "posterior": 57.599999999999994,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 213,
@@ -5169,7 +5805,10 @@
     "proj_true": null,
     "posterior": 65.4,
     "gain_nm": 17.74,
-    "log_bf": 12.2
+    "log_bf": 12.2,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 214,
@@ -5192,7 +5831,10 @@
     "proj_true": null,
     "posterior": 76.4,
     "gain_nm": 2.85,
-    "log_bf": 1.39
+    "log_bf": 1.39,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 215,
@@ -5215,7 +5857,10 @@
     "proj_true": null,
     "posterior": 65.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 216,
@@ -5238,7 +5883,10 @@
     "proj_true": null,
     "posterior": 69.39999999999999,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/north_sea.html"
   },
   {
     "id": 217,
@@ -5261,7 +5909,10 @@
     "proj_true": null,
     "posterior": 99.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 218,
@@ -5284,7 +5935,10 @@
     "proj_true": null,
     "posterior": 99.0,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 219,
@@ -5307,7 +5961,10 @@
     "proj_true": null,
     "posterior": 98.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 220,
@@ -5330,7 +5987,10 @@
     "proj_true": null,
     "posterior": 98.9,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 221,
@@ -5353,7 +6013,10 @@
     "proj_true": null,
     "posterior": 96.7,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 222,
@@ -5376,7 +6039,10 @@
     "proj_true": null,
     "posterior": 91.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 223,
@@ -5399,7 +6065,10 @@
     "proj_true": null,
     "posterior": 83.39999999999999,
     "gain_nm": 5.9,
-    "log_bf": 2.54
+    "log_bf": 2.54,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 224,
@@ -5422,7 +6091,10 @@
     "proj_true": null,
     "posterior": 80.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 225,
@@ -5445,7 +6117,10 @@
     "proj_true": null,
     "posterior": 76.6,
     "gain_nm": 2.79,
-    "log_bf": 0.57
+    "log_bf": 0.57,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 226,
@@ -5468,7 +6143,10 @@
     "proj_true": null,
     "posterior": 62.7,
     "gain_nm": 18.31,
-    "log_bf": 9.85
+    "log_bf": 9.85,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 227,
@@ -5491,7 +6169,10 @@
     "proj_true": null,
     "posterior": 59.4,
     "gain_nm": -1.09,
-    "log_bf": -0.11
+    "log_bf": -0.11,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 228,
@@ -5514,7 +6195,10 @@
     "proj_true": null,
     "posterior": 58.8,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 229,
@@ -5537,7 +6221,10 @@
     "proj_true": null,
     "posterior": 58.699999999999996,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 230,
@@ -5560,7 +6247,10 @@
     "proj_true": null,
     "posterior": 58.3,
     "gain_nm": -4.09,
-    "log_bf": -1.62
+    "log_bf": -1.62,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 231,
@@ -5583,7 +6273,10 @@
     "proj_true": null,
     "posterior": 57.599999999999994,
     "gain_nm": -6.0,
-    "log_bf": -2.41
+    "log_bf": -2.41,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 232,
@@ -5606,7 +6299,10 @@
     "proj_true": null,
     "posterior": 54.800000000000004,
     "gain_nm": 1.78,
-    "log_bf": 0.43
+    "log_bf": 0.43,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 233,
@@ -5629,7 +6325,10 @@
     "proj_true": null,
     "posterior": 53.800000000000004,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 234,
@@ -5652,7 +6351,10 @@
     "proj_true": null,
     "posterior": 52.900000000000006,
     "gain_nm": 0.05,
-    "log_bf": 0.01
+    "log_bf": 0.01,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 235,
@@ -5675,7 +6377,10 @@
     "proj_true": null,
     "posterior": 95.89999999999999,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 236,
@@ -5698,7 +6403,10 @@
     "proj_true": null,
     "posterior": 54.400000000000006,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/northern_isles.html"
   },
   {
     "id": 237,
@@ -5721,7 +6429,10 @@
     "proj_true": null,
     "posterior": 83.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/irish_sea.html"
   },
   {
     "id": 238,
@@ -5744,7 +6455,10 @@
     "proj_true": null,
     "posterior": 53.7,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/bay_of_biscay.html"
   },
   {
     "id": 239,
@@ -5767,7 +6481,10 @@
     "proj_true": null,
     "posterior": 86.2,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/bay_of_biscay.html"
   },
   {
     "id": 240,
@@ -5790,7 +6507,10 @@
     "proj_true": null,
     "posterior": 52.300000000000004,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 2 — Moderate Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/dutch_german_bight.html"
   },
   {
     "id": 241,
@@ -5813,7 +6533,10 @@
     "proj_true": null,
     "posterior": 85.3,
     "gain_nm": 0.0,
-    "log_bf": 0.0
+    "log_bf": 0.0,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/skagerrak_norway.html"
   },
   {
     "id": 242,
@@ -5839,7 +6562,10 @@
     ],
     "posterior": null,
     "gain_nm": null,
-    "log_bf": null
+    "log_bf": null,
+    "confidence_tier": "Tier 3 — Exploratory Hypothesis",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/central_eastern_med.html"
   },
   {
     "id": 243,
@@ -5865,6 +6591,9 @@
     ],
     "posterior": 71.5,
     "gain_nm": null,
-    "log_bf": null
+    "log_bf": null,
+    "confidence_tier": "Tier 1 — Strong Proposal",
+    "evidence_basis": "UKHO Hydrographic Metadata + Archival/Geomagnetic (No public 3D sonar)",
+    "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/se_asia_malacca_scs.html"
   }
 ]

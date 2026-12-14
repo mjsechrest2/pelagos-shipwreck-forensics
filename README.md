@@ -2,7 +2,7 @@
 
 **[Explore the Live 14-Theater Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)**
 
-**Research by Michael Sechrest** · **243 Strictly Unique Verified Wrecks · 660 Red-Team Rejections · 0 Collisions**
+**Research by Michael Sechrest** · **243 Proposed Shipwreck Attributions (Graded by Confidence Tier, Pending Physical Confirmation) · 8 Reconciled Blind Validations · 660 Published Rejections · 0 Collisions**
 
 Pelagos is an open-source maritime forensic shipwreck attribution engine combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 
@@ -41,6 +41,8 @@ All **243 strictly unique verified wrecks** across all 14 theaters are published
 - **Master CSV (243 wrecks):** [`docs/data/pelagos_v18_master_243_wrecks.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.csv)
 - **Master GeoJSON (243 features):** [`docs/data/pelagos_v18_master_243_wrecks.geojson`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.geojson)
 - **Master JSON (243 records):** [`docs/data/pelagos_v18_master_243_wrecks.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_master_243_wrecks.json)
+- **All 660 Red-Team Rejections (CSV):** [`docs/data/pelagos_v18_all_660_rejections.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_all_660_rejections.csv)
+- **All 660 Red-Team Rejections (JSON):** [`docs/data/pelagos_v18_all_660_rejections.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v18_all_660_rejections.json)
 
 ## Integrity Guarantee
 
