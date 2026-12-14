@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry (21 Ocean Regions)</title>
-  <meta name="description" content="Open-source maritime forensic hypothesis registry by Michael Sechrest: 245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, 738 published rejections, and INFOMAR 3D seabed sonar." />
+  <meta name="description" content="Open-source maritime forensic hypothesis registry by Michael Sechrest: 245 registry entries (242 proposed WWI &amp; WWII shipwreck attributions + 3 confirmed controls) across 21 ocean regions, 11/11 blind validations, 738 published rejections, and INFOMAR 3D seabed sonar." />
   <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Pelagos Maritime Forensics" />
   <meta property="og:title" content="Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry" />
-  <meta property="og:description" content="245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, 738 published red-team rejections, and interactive IGRF-14 compass drift tools." />
+  <meta property="og:description" content="245 registry entries (242 proposed WWI &amp; WWII shipwreck attributions + 3 confirmed controls) across 21 ocean regions, 11/11 blind validations, 738 published red-team rejections, and interactive IGRF-14 compass drift tools." />
   <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" />
   <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
   <meta property="og:image:width" content="1600" />
@@ -19,7 +19,7 @@
   <meta name="twitter:site" content="@PelagosResearch" />
   <meta name="twitter:creator" content="@PelagosResearch" />
   <meta name="twitter:title" content="Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry" />
-  <meta name="twitter:description" content="245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, and 738 published rejections. Open-source research by Michael Sechrest." />
+  <meta name="twitter:description" content="245 registry entries (242 proposed WWI &amp; WWII shipwreck attributions + 3 confirmed controls) across 21 ocean regions, 11/11 blind validations, and 738 published rejections. Open-source research by Michael Sechrest." />
   <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -615,6 +615,33 @@
       .hero { padding: 36px 0 44px; }
       section { padding: 48px 0; }
     }
+  
+    .hero-quick-search {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      margin: 22px 0 28px; padding: 12px 14px;
+      background: #faf9f5; border: 1px solid #e6e2d8; border-radius: 10px;
+    }
+    .hero-quick-search input {
+      flex: 1 1 260px; padding: 10px 14px; border: 1px solid #d6d0c4;
+      border-radius: 6px; font-size: 0.94rem; font-family: inherit;
+      background: #ffffff; color: #1c1917;
+    }
+    .hero-quick-search input:focus { outline: 2px solid #8c6a2b; outline-offset: 1px; border-color: #8c6a2b; }
+    .hero-quick-search button {
+      padding: 10px 18px; border: none; border-radius: 6px; cursor: pointer;
+      background: #1c1917; color: #faf9f5; font-weight: 600; font-size: 0.88rem;
+      font-family: inherit; transition: background 0.15s;
+    }
+    .hero-quick-search button:hover { background: #8c6a2b; }
+    .hero-meth-link {
+      font-size: 0.86rem; font-weight: 600; color: #2c5e4f; text-decoration: none;
+      padding: 6px 10px; border-radius: 6px; white-space: nowrap;
+    }
+    .hero-meth-link:hover { text-decoration: underline; }
+    .flagship-card:focus-visible, .plate-card:focus-visible, tbody tr:focus-visible {
+      outline: 2px solid #8c6a2b; outline-offset: 2px;
+    }
+
   </style>
 
 <!-- PELAGOS VISUALS & ANIMATIONS CSS -->
@@ -784,6 +811,7 @@
           <a href="south_atlantic_falklands.html"><span>21. South Atlantic &amp; Falklands</span><span class="t-badge">0 (null)</span></a>
         </div>
       </details>
+      <a class="pelagos-hide-sm" href="methodology.html">Methodology &amp; Log</a>
       <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
@@ -810,7 +838,7 @@
       <div class="stat-strip">
         <div class="stat-card accent">
           <div class="stat-val">245</div>
-          <div class="stat-lbl"><strong>Proposed wreck attributions</strong><br/>186 WWI · 56 WWII · 3 controls (graded by confidence tier)</div>
+          <div class="stat-lbl"><strong>Registry entries (242 proposed + 3 controls)</strong><br/>186 WWI · 56 WWII · 3 confirmed controls</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">21</div>
@@ -824,6 +852,13 @@
           <div class="stat-val">738</div>
           <div class="stat-lbl"><strong>False leads caught &amp; published</strong><br/>All 738 searchable &amp; downloadable below</div>
         </div>
+      </div>
+
+      
+      <div class="hero-quick-search" role="search" aria-label="Quick search registry">
+        <input type="search" id="hero-q" placeholder="Quick search any ship name, wreck ID (e.g. UKHO_64565), or region..." aria-label="Quick search any ship name, wreck ID, or region" />
+        <button type="button" id="hero-q-btn">Search Registry &rarr;</button>
+        <a href="methodology.html" class="hero-meth-link">Methodology &amp; Changelog &rarr;</a>
       </div>
 
       <figure class="mosaic-fig">
@@ -1046,7 +1081,7 @@
             </svg>
           </div>
           <div class="compass-controls">
-            <label for="sim-year"><span>Wartime Sinking Year (North Atlantic / Ireland)</span><span id="sim-year-val" class="mono">1917</span></label>
+            <label for="sim-year"><span>Wartime Sinking Year (51.5&deg;N, 9.5&deg;W · IGRF-14)</span><span id="sim-year-val" class="mono">1917</span></label>
             <input id="sim-year" type="range" min="1914" max="1945" value="1917" step="1"/>
 
             <label for="sim-range"><span>Distance from Landmark / Headland</span><span id="sim-range-val" class="mono">18 nm</span></label>
@@ -1055,11 +1090,11 @@
             <div class="compass-metrics">
               <div class="compass-metric">
                 <div class="m-lbl">IGRF-14 Declination</div>
-                <div class="m-val accent" id="sim-dec-out">-17.8&deg; W</div>
+                <div class="m-val accent" id="sim-dec-out">-19.2&deg; W</div>
               </div>
               <div class="compass-metric">
                 <div class="m-lbl">Seabed Lateral Shift</div>
-                <div class="m-val sage" id="sim-shift-out">5.57 nm</div>
+                <div class="m-val sage" id="sim-shift-out">6.0 nm</div>
               </div>
             </div>
             <p style="font-size:0.82rem;color:#57534e;line-height:1.5;margin:0 0 0.85rem;" id="sim-note">
@@ -1256,7 +1291,7 @@
   <section id="map" class="alt">
     <div class="container">
       <div class="kicker">Interactive Bathymetric Chart</div>
-      <h2>Global Map of All 245 Proposed Attributions</h2>
+      <h2>Global Map of All 245 Registry Entries (242 Proposed + 3 Controls)</h2>
       <p class="sec-intro">
         Rendered on ESRI World Ocean Bathymetry (with an OpenStreetMap toggle—no API keys). Click any marker to inspect its confidence tier, depth, and case file.
       </p>
@@ -1579,7 +1614,7 @@
   <section id="catalog" class="alt">
     <div class="container">
       <div class="kicker">Master Hypothesis Registry</div>
-      <h2>Search All 245 Proposed Attributions</h2>
+      <h2>Search All 245 Registry Entries (242 Proposed + 3 Controls)</h2>
       <p class="sec-intro">
         Filter by region, confidence tier, or era. Every exported row includes its confidence tier, evidence basis (INFOMAR 3D sonar vs. UKHO hydrographic metadata), and full canonical dossier URL.
       </p>
@@ -1978,7 +2013,7 @@ function renderCatalog() {
   const shown = lastFiltered.slice(0, currentLimit);
   document.getElementById('cat-count').textContent = `Showing ${shown.length} of ${lastFiltered.length} matching entries (245 total across 21 regions)`;
   document.getElementById('cat-tbody').innerHTML = shown.map(w => `
-    <tr onclick="openModal(${w.id})">
+    <tr onclick="openModal(${w.id})" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal(${w.id});}">
       <td><strong>${esc(w.name)}</strong><div style="font-size:0.77rem; color:#78716c;">${esc(w.era)}${w.date ? ' · ' + esc(w.date) : ''}${w.attacker ? ' · ' + esc(w.attacker) : ''}</div></td>
       <td>${tierTag(w.confidence_tier)}${w.posterior != null ? `<div class="mono" style="font-size:0.74rem; color:#78716c; margin-top:3px;">P = ${w.posterior}%</div>` : ''}</td>
       <td>${esc(w.theater)}<div style="font-size:0.75rem; color:#78716c;">${esc(w.source)}</div></td>
@@ -2011,7 +2046,7 @@ document.getElementById('export-csv-btn').addEventListener('click', () => {
   const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'pelagos_v18_filtered_proposals.csv';
+  a.download = 'pelagos_v25_filtered_proposals.csv';
   a.click();
 });
 
@@ -2218,8 +2253,9 @@ document.addEventListener('keydown', e => {
     if (!yrSlider || !rngSlider) return;
     var yr = parseInt(yrSlider.value, 10);
     var nm = parseInt(rngSlider.value, 10);
-    // Reference IGRF-14 secular declination off western Ireland (~51.5N, 9.5W): -18.3 deg in 1914 to -12.6 deg in 1945
-    var decDeg = -(18.3 - ((yr - 1914) / 31.0) * 5.7);
+    // Precomputed IGRF-14 (ppigrf) annual mid-year declination at Fastnet / SW Ireland (51.5N, 9.5W, alt 0 km)
+    var IGRF14_SW_IRELAND = {"1914": -19.72, "1915": -19.57, "1916": -19.4, "1917": -19.23, "1918": -19.07, "1919": -18.9, "1920": -18.72, "1921": -18.54, "1922": -18.35, "1923": -18.16, "1924": -17.98, "1925": -17.79, "1926": -17.6, "1927": -17.41, "1928": -17.22, "1929": -17.02, "1930": -16.83, "1931": -16.65, "1932": -16.46, "1933": -16.27, "1934": -16.09, "1935": -15.92, "1936": -15.76, "1937": -15.6, "1938": -15.45, "1939": -15.29, "1940": -15.15, "1941": -15.04, "1942": -14.93, "1943": -14.81, "1944": -14.7, "1945": -14.57};
+    var decDeg = IGRF14_SW_IRELAND[yr] !== undefined ? IGRF14_SW_IRELAND[yr] : -19.23;
     var absDec = Math.abs(decDeg);
     var rad = absDec * Math.PI / 180.0;
     var shiftNm = 2 * nm * Math.sin(rad / 2);
@@ -2228,8 +2264,8 @@ document.addEventListener('keydown', e => {
     yrVal.textContent = yr;
     rngVal.textContent = nm + ' nm';
     decOut.innerHTML = decDeg.toFixed(1) + '&deg; W';
-    shiftOut.textContent = shiftNm.toFixed(2) + ' nm';
-    simNote.innerHTML = 'In <strong>' + yr + '</strong>, magnetic north off western Ireland pointed <strong>' + absDec.toFixed(1) + '&deg; West</strong> of True North. Plotting a raw wartime compass bearing at ' + nm + ' nm misses the real seabed wreck by <strong>' + shiftNm.toFixed(2) + ' nm (' + shiftKm.toFixed(1) + ' km)</strong>.';
+    shiftOut.textContent = shiftNm.toFixed(1) + ' nm';
+    simNote.innerHTML = 'At reference point <strong>51.5&deg;N, 9.5&deg;W (SW Ireland)</strong> in <strong>' + yr + '</strong>, IGRF-14 magnetic north pointed <strong>' + absDec.toFixed(1) + '&deg; West</strong> of True North. Plotting a raw wartime compass bearing at ' + nm + ' nm misses the seabed wreck by <strong>' + shiftNm.toFixed(1) + ' nm (' + shiftKm.toFixed(1) + ' km)</strong>.';
 
     var cx = 160, cy = 130;
     var radius = 42 + ((nm - 5) / 30.0) * 56;

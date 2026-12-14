@@ -1,8 +1,8 @@
 # Pelagos v25.0 — Multi-Theater Maritime Forensic Shipwreck Registry
 
-**[Explore the Live 21-Region Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** · **Follow updates on X: [@PelagosResearch](https://x.com/PelagosResearch)**
+**[Explore the Live 21-Region Interactive Map, Catalog & Forensic Dossiers →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** · **[Methodology, Blind Validation Protocol & Changelog →](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html)** · **Follow on X: [@PelagosResearch](https://x.com/PelagosResearch)**
 
-**Research by Michael Sechrest** · **245 Proposed Shipwreck Attributions (Graded by Confidence Tier, Pending Physical Confirmation) · 11/11 Independent Blind Validations · 738 Published Red-Team Rejections · 21 Ocean Regions (13 Active + 8 Honest-Null) · 0 Collisions**
+**Research by Michael Sechrest** · **245 Registry Entries (242 Proposed Attributions + 3 Confirmed Controls, Pending Physical Confirmation) · 11/11 Independent Blind Validations · 738 Published Red-Team Rejections · 21 Ocean Regions (13 Active + 8 Honest-Null) · 0 Collisions**
 
 Pelagos is an open-source maritime forensic shipwreck hypothesis registry combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 

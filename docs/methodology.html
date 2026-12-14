@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelagos v25.0 — Methodology, Validation Protocol &amp; Release Changelog</title>
+  <meta name="description" content="Reproducible forensic methodology, IGRF-14 equations, 11/11 blind validation protocol, worked example, and v1.0-v25.0 release changelog for the Pelagos shipwreck hypothesis registry." />
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v25.0 — Methodology, Validation Protocol &amp; Changelog" />
+  <meta property="og:description" content="Exact equations, input datasets, 11/11 blind validation chronology, worked reproducible example, and v1.0-v25.0 changelog." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/methodology.html" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v25.0 — Methodology, Validation Protocol &amp; Changelog" />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pelagos-nav.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0; background: #faf9f5; color: #1c1917;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px; line-height: 1.68; -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+    h1, h2, h3 { font-family: 'Newsreader', Georgia, serif; color: #1c1917; }
+    .hero { background: #ffffff; border-bottom: 1px solid #e6e2d8; padding: 48px 0 40px; }
+    .kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #8c6a2b; margin-bottom: 10px; }
+    .hero h1 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.15; margin: 0 0 14px; }
+    .hero p { font-size: 1.04rem; color: #44403c; max-width: 760px; margin: 0; }
+    section { padding: 42px 0; border-bottom: 1px solid #e6e2d8; }
+    section h2 { font-size: 1.75rem; margin: 0 0 14px; }
+    section h3 { font-size: 1.2rem; margin: 22px 0 8px; color: #2c5e4f; }
+    .eq-box {
+      background: #ffffff; border: 1px solid #e6e2d8; border-left: 4px solid #8c6a2b;
+      border-radius: 8px; padding: 16px 20px; margin: 16px 0;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.88rem; overflow-x: auto; color: #1c1917;
+    }
+    .callout {
+      background: #f4f1ea; border: 1px solid #e0d9c8; border-radius: 10px;
+      padding: 18px 22px; margin: 18px 0; font-size: 0.95rem;
+    }
+    .callout strong { color: #1c1917; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; background: #ffffff; border: 1px solid #e6e2d8; border-radius: 8px; overflow: hidden; font-size: 0.9rem; }
+    th { background: #f4f1ea; text-align: left; padding: 10px 14px; font-weight: 600; border-bottom: 1px solid #e6e2d8; color: #1c1917; }
+    td { padding: 10px 14px; border-bottom: 1px solid #efeae0; vertical-align: top; color: #292524; }
+    tr:last-child td { border-bottom: none; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 6px; font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; background: #1c1917; color: #faf9f5; margin-right: 10px; margin-top: 8px;
+    }
+    .btn:hover { background: #8c6a2b; }
+    .btn-sec { background: #ffffff; color: #1c1917; border: 1px solid #d6d0c4; }
+    .btn-sec:hover { background: #f4f1ea; color: #1c1917; }
+    footer { padding: 36px 0; font-size: 0.88rem; color: #57534e; }
+    footer a { color: #2c5e4f; }
+  </style>
+</head>
+<body>
+<header class="pelagos-nav">
+  <div class="pelagos-nav-inner">
+    <a class="pelagos-brand" href="index.html">Pelagos <span class="pelagos-ver">v25.0</span></a>
+    <nav class="pelagos-links">
+      <a href="index.html">Registry Portal</a>
+      <a href="index.html#map">Global Map</a>
+      <a href="index.html#catalog">245 Entries</a>
+      <a href="index.html#audit">738 Rejections</a>
+      <a href="methodology.html" style="color:#8c6a2b;font-weight:700;">Methodology &amp; Log</a>
+      <a class="pelagos-gh-btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="container">
+      <div class="kicker">Reproducible Forensic Specification · Pelagos v25.0</div>
+      <h1>Methodology, Blind Validation Protocol &amp; Release Changelog</h1>
+      <p>
+        How Pelagos transforms raw 1914&ndash;1945 wartime sinking reports and public government seabed inventories into graded, falsifiable shipwreck hypotheses&mdash;and how researchers can challenge, reproduce, or submit corrections to any entry.
+      </p>
+    </div>
+  </div>
+
+  <section id="equations">
+    <div class="container">
+      <h2>1. Mathematical Formulation &amp; Scoring Pipeline</h2>
+      <p>
+        Every proposed attribution in Pelagos is graded strictly as a <strong>computational forensic hypothesis pending physical diver, ROV, or archival confirmation</strong>. The 245 registry entries comprise <strong>242 proposed attributions</strong> plus <strong>3 confirmed physical controls</strong>.
+      </p>
+
+      <h3>Step A &mdash; IGRF-14 Historical Geomagnetic Declination Rotation</h3>
+      <p>
+        Wartime deck logs and U-boat <em>Kriegstagebücher</em> (KTB) frequently recorded bearings from coastal landmarks using uncorrected magnetic compasses. For a sinking at latitude &phi;, longitude &lambda;, and decimal date <em>t</em>, Pelagos evaluates the International Geomagnetic Reference Field (IGRF-14 via <code>ppigrf</code>) horizontal vector components (<em>B<sub>E</sub></em>, <em>B<sub>N</sub></em>) and rotates magnetic bearings to True North:
+      </p>
+      <div class="eq-box">
+        D(&phi;, &lambda;, t) = atan2(B_E(&phi;, &lambda;, t), B_N(&phi;, &lambda;, t))<br/>
+        &theta;_true = (&theta;_mag + D(&phi;, &lambda;, t)) mod 360&deg;<br/>
+        &Delta;x_lateral &approx; 2 &middot; r &middot; sin(|D| / 2)
+      </div>
+      <p>
+        For example, off southwest Ireland (51.5&deg;N, 9.5&deg;W), IGRF-14 declination shifts from <strong>&minus;19.7&deg; W in 1914</strong> to <strong>&minus;14.6&deg; W in 1945</strong>, displacing an uncorrected 18 nm headland bearing by <strong>4.6&ndash;6.2 nm</strong> across the seabed.
+      </p>
+
+      <h3>Step B &mdash; Radial Positional &amp; Morphometric Likelihood</h3>
+      <p>
+        Each candidate pair (historical loss <em>i</em>, unnamed seabed wreck <em>j</em>) is evaluated using great-circle separation <em>d<sub>ij</sub></em> (haversine distance in nautical miles), regional positional uncertainty &sigma;<sub>pos</sub> (calibrated to dead-reckoning vs. landmark-bearing precision), and hydrographic hull dimensions (length <em>L<sub>j</sub></em>, beam <em>W<sub>j</sub></em>) against Lloyd&rsquo;s Register / naval dimensions (<em>L<sub>i</sub></em>, <em>W<sub>i</sub></em>):
+      </p>
+      <div class="eq-box">
+        log BF_ij = &minus;(d_ij&sup2; / 2&sigma;_pos&sup2;) &minus; &lambda;_L &middot; ((L_j &minus; L_i) / &sigma;_L)&sup2; &minus; &lambda;_W &middot; ((W_j &minus; W_i) / &sigma;_W)&sup2; &minus; log(prior_density_j)
+      </div>
+      <p>
+        Where seabed length or beam is missing in legacy hydrographic records, the morphometric term is omitted rather than imputed, preventing unmeasured contacts from reaching Tier 1.
+      </p>
+
+      <h3>Step C &mdash; Global 1-to-1 Sinkhorn-Knopp Optimal Assignment</h3>
+      <p>
+        In dense maritime corridors (such as Irish Waters, Western Approaches, and the North Sea), multiple wartime losses can fall near the same seabed contact. Pelagos constructs the regional likelihood matrix <strong>K</strong><sub>ij</sub> = exp(log BF<sub>ij</sub>) augmented with an explicit <em>unmatched / noise</em> column and iteratively normalizes rows and columns (Sinkhorn-Knopp scaling) to enforce 1-to-1 physical exclusivity:
+      </p>
+      <div class="eq-box">
+        u^(k+1) = 1 / (K v^(k)), &nbsp;&nbsp; v^(k+1) = 1 / (K^T u^(k+1)), &nbsp;&nbsp; P_ij = u_i &middot; K_ij &middot; v_j
+      </div>
+      <p>
+        This automatically penalizes crowded ambiguity: if two ships compete for one wreck (or two wrecks compete for one ship), both posteriors drop proportionally.
+      </p>
+
+      <h3>Step D &mdash; Mandatory Red-Team Falsification &amp; Confidence Tiers</h3>
+      <p>
+        Before any candidate enters the registry, it undergoes red-team falsification checking for: (1) already-identified diver/ROV wrecks, (2) post-war groundings or modern vessel losses, (3) hull length/beam contradictions, (4) wooden/non-magnetic hull vs. magnetic anomaly mismatch, and (5) negative sonar searches. Across 983 audited prime targets, <strong>738 (75.1%) were rejected and published openly</strong>. Surviving proposals are graded:
+      </p>
+      <table>
+        <thead><tr><th>Tier</th><th>Count</th><th>Criteria</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Confirmed Controls</strong></td><td class="mono">3</td><td>Physically diver/ROV-verified baseline wrecks used to calibrate positional &amp; sonar models.</td></tr>
+          <tr><td><strong>Tier 1 &mdash; Strong Proposal</strong></td><td class="mono">86</td><td>Tight positional &amp; IGRF-14 alignment, matching measured hull dimensions (or INFOMAR 3D sonar), zero competing contacts, passes full red-team falsification.</td></tr>
+          <tr><td><strong>Tier 2 &mdash; Moderate Proposal</strong></td><td class="mono">87</td><td>Strong spatial/kinematic or archival match with partial dimensional data or minor nearby seabed ambiguity.</td></tr>
+          <tr><td><strong>Tier 3 &mdash; Exploratory</strong></td><td class="mono">69</td><td>Plausible archival-to-seabed match warranting targeted multibeam or ROV inspection; lower certainty or incomplete legacy measurements.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="datasets">
+    <div class="container">
+      <h2>2. Input Hydrographic &amp; Archival Sources</h2>
+      <table>
+        <thead><tr><th>Source Agency</th><th>Inventory / Layer</th><th>Coverage in Pelagos</th><th>Data Fidelity</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Geological Survey Ireland / Marine Institute</strong></td><td>INFOMAR Shipwreck Inventory &amp; 3D Multibeam</td><td>Theater 1 (Irish Waters)</td><td>High-resolution 3D bathymetric sonar imagery + measured hull geometry</td></tr>
+          <tr><td><strong>UK Hydrographic Office (UKHO)</strong></td><td>ADMIRALTY Global Wrecks &amp; Obstructions</td><td>Theaters 2&ndash;10, 12&ndash;16, 19&ndash;21</td><td>Public hydrographic metadata, surveyed least depth, dimensions &amp; survey history</td></tr>
+          <tr><td><strong>NOAA Office of Coast Survey</strong></td><td>AWOIS &amp; Wrecks/Obstructions Database (+ BOEM)</td><td>Theaters 11, 17, 18</td><td>Public U.S. coastal &amp; offshore wreck records, historical survey remarks</td></tr>
+          <tr><td><strong>Historical Archives</strong></td><td>Lloyd&rsquo;s Register, Admiralty/NHHC War Damage Reports, U-boat KTB</td><td>All 21 Ocean Regions</td><td>Registered length/beam, sinking date, reported coordinates/bearings, attacker tracks</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="blind-protocol">
+    <div class="container">
+      <h2>3. Blind Validation Protocol &amp; Chronology (11/11)</h2>
+      <div class="callout">
+        <strong>How Blind Screening Works:</strong> In every theater sweep, Pelagos filters hydrographic inventories strictly to records listed as <code>UNKNOWN</code> / <code>UNNAMED</code> in the government database (withholding all diver-club names and secondary wreck guides during scoring). Only <em>after</em> the spatial, geomagnetic, and dimensional model nominates a ship-to-wreck pair does the red-team audit cross-check regional dive logs and archaeological literature.
+      </div>
+      <p>
+        When a blind nomination turns out to match an already-dived wreck whose name had simply never been back-populated into UKHO or NOAA, Pelagos <strong>excludes it from the novel proposal count</strong> and logs it as a reconciled blind validation. Across 21 ocean regions, <strong>11 of 11</strong> blind checks matched independent diver/hydrographic ground truth (<strong>2 in-catalog blind locks</strong> in Irish Waters + <strong>9 excluded as already known</strong> across Iberian Approaches, U.S. East Coast, Central Med, Baltic Sea, U.S. West Coast, and Black Sea).
+      </p>
+      <table>
+        <thead><tr><th>#</th><th>Theater (Release)</th><th>Unnamed Hydrographic ID</th><th>Independently Recovered Vessel</th><th>Verification Offset / Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">1&ndash;2</td><td>Irish Waters (<code>v5.2</code>)</td><td class="mono">INFOMAR Blind Locks</td><td>2 Irish Waters blind locks (in-catalog)</td><td>Verified on INFOMAR 3D multibeam sonar</td></tr>
+          <tr><td class="mono">3</td><td>Iberian Approaches (<code>v14.0</code>)</td><td class="mono">UKHO_66849</td><td><em>SS Mardinian</em> (1917, U-34)</td><td>1.25 nm; excluded (known locally as &ldquo;El Cacahu&eacute;&rdquo;)</td></tr>
+          <tr><td class="mono">4</td><td>U.S. East Coast (<code>v15.0</code>)</td><td class="mono">AWOIS_2648</td><td><em>USS S-49 (SS-160)</em></td><td>0.92 nm; excluded (known dive site)</td></tr>
+          <tr><td class="mono">5</td><td>U.S. East Coast (<code>v15.0</code>)</td><td class="mono">AWOIS_14771</td><td><em>SS Bosiljka</em></td><td>0.27 nm; excluded (known dive site)</td></tr>
+          <tr><td class="mono">6</td><td>Central Med (<code>v16.0</code>)</td><td class="mono">UKHO_63209</td><td><em>SS Caffaro</em></td><td>Excluded (diver-confirmed wreck)</td></tr>
+          <tr><td class="mono">7</td><td>Baltic Sea (<code>v17.0</code>)</td><td class="mono">UKHO_64894</td><td><em>SMS K&ouml;nigin Luise</em></td><td>Excluded (already identified)</td></tr>
+          <tr><td class="mono">8</td><td>Baltic Sea (<code>v17.0</code>)</td><td class="mono">UKHO_74229</td><td>2009 Swedish-charted WW1 submarine</td><td>Excluded (already surveyed)</td></tr>
+          <tr><td class="mono">9</td><td>U.S. West Coast (<code>v22.0</code>)</td><td class="mono">AWOIS_50325</td><td><em>ex-USS S-37 (SS-142)</em> (1945)</td><td>0.05 nm (90 m) off Imperial Beach, CA; excluded</td></tr>
+          <tr><td class="mono">10</td><td>U.S. West Coast (<code>v22.0</code>)</td><td class="mono">AWOIS_50331</td><td><em>USS PC-815</em> (1945)</td><td>Point Loma, San Diego; excluded</td></tr>
+          <tr><td class="mono">11</td><td>Black Sea (<code>v24.0</code>)</td><td class="mono">UKHO_40425</td><td><em>SS Sulina</em> (29 May 1942, sub A-3)</td><td>0.70 nm off Odessa (20 m dive site); excluded</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="worked-example">
+    <div class="container">
+      <h2>4. Worked Reproducible Example: <code>UKHO_64565</code> &rarr; <em>MV Hosei Maru</em></h2>
+      <p>
+        To show how a raw archival sinking becomes a Tier 1 proposal, here is the exact audit trail for Theater 14 (<code>v18.0</code>):
+      </p>
+      <ol>
+        <li><strong>Historical Loss Input:</strong> <em>MV Hosei Maru (ex-MV Poseidon)</em>, 738 GRT former Dutch Shell coastal tanker, registered dimensions <strong>58.46 &times; 9.27 m</strong>, torpedoed 10 April 1945 north of Batavia by Dutch submarine <em>HNLMS O 19</em>.</li>
+        <li><strong>Hydrographic Candidate Pool:</strong> Screening 4,631 live UKHO records in Southeast Asia yielded 62 unnamed prime contacts; <code>UKHO_64565</code> is the <strong>sole unnamed prime contact within 15 nm</strong> of the attack coordinates.</li>
+        <li><strong>Dimensional Verification:</strong> A 2004 BP Indonesia pipeline survey logged on <code>UKHO_64565</code> measured the seabed hull at <strong>58.0 &times; 9.0 m</strong> (&minus;0.8% length error, &minus;2.9% beam error vs. registered dimensions).</li>
+        <li><strong>Spatial &amp; Statistical Lock:</strong> Great-circle separation is <strong>2.83 nm</strong>; Sinkhorn-Knopp posterior <strong>P = 0.715</strong>, log Bayes factor <strong>+2.17</strong>, zero competing unnamed contacts.</li>
+        <li><strong>Red-Team Check &amp; Grading:</strong> No post-war tanker losses of matching size in the 15 nm radius; no prior official identification in UKHO. Graded <strong>Tier 1 Strong Proposal</strong> (pending physical/ROV confirmation).</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="changelog">
+    <div class="container">
+      <h2>5. Release Changelog (<code>v1.0</code> &ndash; <code>v25.0</code>)</h2>
+      <table>
+        <thead><tr><th>Release</th><th>Milestone / Theater Audited</th><th>Cumulative Entries</th><th>Cumulative Rejections</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">v1.0&ndash;v5.2</td><td>Initial Irish Waters (INFOMAR) pipeline, IGRF-14 rotation, 3 confirmed controls, 2 blind locks</td><td class="mono">154</td><td class="mono">57</td></tr>
+          <tr><td class="mono">v6.0&ndash;v9.0</td><td>UKHO expansion: Western Approaches, English Channel &amp; Dover, North Sea, Northern Isles</td><td class="mono">236</td><td class="mono">429</td></tr>
+          <tr><td class="mono">v10.0&ndash;v13.0</td><td>Irish Sea, Bay of Biscay, Dutch/German Bight, Skagerrak &amp; Norway (<em>SS Cygnus</em>)</td><td class="mono">241</td><td class="mono">620</td></tr>
+          <tr><td class="mono">v14.0&ndash;v17.0</td><td>Iberian Approaches (null), U.S. East Coast NOAA (null), Central Med (<em>SF 220</em>), Baltic Sea (null)</td><td class="mono">242</td><td class="mono">655</td></tr>
+          <tr><td class="mono">v18.0&ndash;v20.0</td><td>SE Asia (<em>MV Hosei Maru</em>), West Africa (<em>USS Edward Rutledge</em>), Arctic (<em>U-990</em>)</td><td class="mono">245</td><td class="mono">682</td></tr>
+          <tr><td class="mono">v21.0&ndash;v25.0</td><td>5 Honest-Null Audits: Gulf of Mexico, U.S. West Coast (+2 blind locks), Red Sea, Black Sea (+1 blind lock), South Atlantic; interactive IGRF-14 simulator, forensic funnel &amp; full accessibility/metadata polish</td><td class="mono">245</td><td class="mono">738</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="peer-review">
+    <div class="container">
+      <h2>6. Open Peer Review, Corrections &amp; Reproducibility</h2>
+      <p>
+        Pelagos is designed to be challenged. If you are a maritime archaeologist, hydrographer, historian, or technical diver with ROV footage, archival coordinates, or an alternative identification for any of the 245 registry entries or 738 rejections, please open a public review record on GitHub.
+      </p>
+      <a class="btn" href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics/issues/new" target="_blank" rel="noopener">Submit a Correction or Evidence &rarr;</a>
+      <a class="btn btn-sec" href="data/pelagos_v25_master_245_wrecks.json">Download Master JSON (245)</a>
+      <a class="btn btn-sec" href="data/pelagos_v25_all_738_rejections.json">Download Rejections JSON (738)</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>Pelagos v25.0</strong> · Research by Michael Sechrest · <a href="index.html">Return to Main Registry Portal</a> · <a href="https://x.com/PelagosResearch" target="_blank" rel="noopener">@PelagosResearch</a>
+  </div>
+</footer>
+</body>
+</html>
