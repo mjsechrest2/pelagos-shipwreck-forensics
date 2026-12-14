@@ -600,8 +600,129 @@
       section { padding: 48px 0; }
     }
   </style>
+
+<!-- PELAGOS VISUALS & ANIMATIONS CSS -->
+<style id="pelagos-visuals-css">
+  #pelagos-read-progress {
+    position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+    background: linear-gradient(90deg, #8c6a2b, #b45309, #2c5e4f);
+    z-index: 9999; transition: width 0.12s ease-out; pointer-events: none;
+  }
+  .pelagos-reveal {
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .pelagos-reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+  .viz-card {
+    background: #ffffff; border: 1px solid #e7e5e4; border-radius: 12px;
+    padding: 1.5rem; margin: 1.75rem 0;
+    box-shadow: 0 2px 10px rgba(28, 25, 23, 0.035);
+  }
+  .viz-header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+    gap: 0.75rem; margin-bottom: 1.15rem; border-bottom: 1px solid #f0ede6; padding-bottom: 0.75rem;
+  }
+  .viz-header h3 {
+    font-family: Georgia, serif; font-size: 1.25rem; margin: 0; color: #1c1917;
+  }
+  .viz-sub { font-size: 0.86rem; color: #57534e; margin: 0.25rem 0 0; }
+  .viz-badge {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem;
+    text-transform: uppercase; letter-spacing: 0.06em; color: #8c6a2b;
+    background: #f5f3ec; border: 1px solid #e7e2d3; padding: 0.22rem 0.6rem; border-radius: 999px;
+  }
+
+  /* Interactive Compass Simulator */
+  .compass-grid {
+    display: grid; grid-template-columns: minmax(260px, 1.1fr) minmax(260px, 1fr); gap: 1.5rem; align-items: center;
+  }
+  @media (max-width: 780px) { .compass-grid { grid-template-columns: 1fr; } }
+  .compass-svg-wrap {
+    background: #faf9f5; border: 1px solid #e7e5e4; border-radius: 10px; padding: 0.75rem;
+    display: flex; justify-content: center; align-items: center;
+  }
+  .compass-controls label {
+    display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600;
+    color: #292524; margin-bottom: 0.35rem;
+  }
+  .compass-controls input[type="range"] {
+    width: 100%; accent-color: #8c6a2b; cursor: pointer; margin-bottom: 1rem;
+  }
+  .compass-metrics {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin: 0.75rem 0 1rem;
+  }
+  .compass-metric {
+    background: #faf9f5; border: 1px solid #e7e5e4; border-radius: 8px; padding: 0.7rem 0.85rem;
+  }
+  .compass-metric .m-lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: #78716c; }
+  .compass-metric .m-val { font-family: Georgia, serif; font-size: 1.25rem; font-weight: 700; color: #1c1917; margin-top: 0.15rem; }
+  .compass-metric .m-val.accent { color: #8c6a2b; }
+  .compass-metric .m-val.sage { color: #2c5e4f; }
+  .compass-btn {
+    background: #1c1917; color: #faf9f5; border: none; border-radius: 6px;
+    padding: 0.55rem 1rem; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .compass-btn:hover { background: #8c6a2b; transform: translateY(-1px); }
+
+  @keyframes pelagosSonarPulse {
+    0% { r: 6; opacity: 0.85; stroke-width: 2; }
+    100% { r: 22; opacity: 0; stroke-width: 0.6; }
+  }
+  .sonar-pulse-ring {
+    animation: pelagosSonarPulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    transform-origin: center;
+  }
+
+  /* Forensic Filtering Funnel */
+  .funnel-rows { display: flex; flex-direction: column; gap: 0.85rem; }
+  .funnel-row { display: grid; grid-template-columns: 195px 1fr 96px; gap: 0.85rem; align-items: center; }
+  @media (max-width: 680px) { .funnel-row { grid-template-columns: 1fr; gap: 0.3rem; } }
+  .funnel-lbl { font-size: 0.85rem; font-weight: 600; color: #1c1917; }
+  .funnel-lbl small { display: block; font-weight: 400; color: #78716c; font-size: 0.76rem; }
+  .funnel-track { background: #f3f0e6; border-radius: 999px; height: 18px; overflow: hidden; position: relative; }
+  .funnel-fill {
+    height: 100%; border-radius: 999px; width: 0%;
+    transition: width 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .funnel-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84rem; font-weight: 700; text-align: right; color: #1c1917; }
+
+  /* Evidence & Tier Dashboard */
+  .dash-grid {
+    display: grid; grid-template-columns: minmax(250px, 0.95fr) minmax(280px, 1.25fr); gap: 1.5rem; align-items: center;
+  }
+  @media (max-width: 820px) { .dash-grid { grid-template-columns: 1fr; } }
+  .donut-wrap { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
+  .donut-slice { cursor: pointer; transition: opacity 0.2s, stroke-width 0.2s; }
+  .donut-slice:hover { opacity: 0.88; stroke-width: 26; }
+  .donut-legend { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.45rem 0.9rem; width: 100%; font-size: 0.8rem; }
+  .legend-item {
+    display: flex; align-items: center; gap: 0.45rem; cursor: pointer; padding: 0.3rem 0.45rem;
+    border-radius: 6px; transition: background 0.15s;
+  }
+  .legend-item:hover { background: #f5f3ec; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+  .bar-chart { display: flex; flex-direction: column; gap: 0.65rem; }
+  .bar-item { display: grid; grid-template-columns: 155px 1fr 78px; gap: 0.65rem; align-items: center; font-size: 0.8rem; }
+  @media (max-width: 600px) { .bar-item { grid-template-columns: 115px 1fr 64px; font-size: 0.74rem; } }
+  .bar-name { color: #292524; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-dual { display: flex; height: 14px; background: #f5f3ec; border-radius: 4px; overflow: hidden; gap: 2px; }
+  .bar-seg-prop { background: #2c5e4f; height: 100%; width: 0%; transition: width 1.05s cubic-bezier(0.22, 1, 0.36, 1); }
+  .bar-seg-rej { background: #c2b9a7; height: 100%; width: 0%; transition: width 1.05s cubic-bezier(0.22, 1, 0.36, 1); }
+  .bar-nums { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.74rem; color: #57534e; text-align: right; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pelagos-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .sonar-pulse-ring { animation: none !important; }
+    .funnel-fill, .bar-seg-prop, .bar-seg-rej { transition: none !important; }
+  }
+</style>
+
 </head>
 <body>
+<div id="pelagos-read-progress" aria-hidden="true"></div>
 <!-- PELAGOS_V18_TOPBAR -->
 <header class="pelagos-topbar">
   <div class="pelagos-topbar-inner">
@@ -853,6 +974,116 @@
           <div class="step-num">Step 04</div>
           <h3>Mandatory Falsification</h3>
           <p>Physical evidence always overrides statistical scores. Even candidates with high mathematical posteriors (up to 92%) were rejected when sonar morphology, hull material, diver reports, or archives ruled them out—738 times across 21 regions.</p>
+        </div>
+      </div>
+
+      
+      <!-- INTERACTIVE VISUAL 1: IGRF-14 COMPASS DECLINATION & BEARING SIMULATOR -->
+      <div class="viz-card pelagos-reveal" id="compass-simulator">
+        <div class="viz-header">
+          <div>
+            <h3>Interactive Compass Declination &amp; Bearing Simulator</h3>
+            <p class="viz-sub">See why a 1914&ndash;1945 wartime magnetic bearing misses a seabed wreck by miles until corrected with IGRF-14 geomagnetic declination.</p>
+          </div>
+          <span class="viz-badge">Interactive · IGRF-14</span>
+        </div>
+        <div class="compass-grid">
+          <div class="compass-svg-wrap">
+            <svg id="pelagos-compass-svg" viewBox="0 0 320 260" width="100%" style="max-width:340px;height:auto;" role="img" aria-label="Interactive compass declination and seabed bearing correction diagram">
+              <defs>
+                <radialGradient id="oceanGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#f3efe4"/>
+                  <stop offset="100%" stop-color="#faf9f5"/>
+                </radialGradient>
+              </defs>
+              <circle cx="160" cy="130" r="106" fill="url(#oceanGlow)" stroke="#d6d3d1" stroke-width="1.2"/>
+              <circle cx="160" cy="130" r="70" fill="none" stroke="#e7e5e4" stroke-dasharray="3 4"/>
+              <circle cx="160" cy="130" r="35" fill="none" stroke="#e7e5e4" stroke-dasharray="2 4"/>
+              <!-- Cardinal ticks -->
+              <line x1="160" y1="18" x2="160" y2="28" stroke="#1c1917" stroke-width="1.6"/>
+              <line x1="160" y1="232" x2="160" y2="242" stroke="#a8a29e" stroke-width="1.2"/>
+              <line x1="48" y1="130" x2="58" y2="130" stroke="#a8a29e" stroke-width="1.2"/>
+              <line x1="262" y1="130" x2="272" y2="130" stroke="#a8a29e" stroke-width="1.2"/>
+              <text x="160" y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1917" font-family="Georgia,serif">TRUE N</text>
+              <text x="160" y="254" text-anchor="middle" font-size="9" fill="#78716c">S</text>
+              <text x="38" y="133" text-anchor="middle" font-size="9" fill="#78716c">W</text>
+              <text x="282" y="133" text-anchor="middle" font-size="9" fill="#78716c">E</text>
+
+              <!-- Declination arc & bearing lines (updated live by JS) -->
+              <path id="sim-arc" d="" fill="rgba(140,106,43,0.14)" stroke="#8c6a2b" stroke-width="1.2"/>
+              <line id="sim-mag-line" x1="160" y1="130" x2="115" y2="52" stroke="#a8a29e" stroke-width="2" stroke-dasharray="5 4"/>
+              <line id="sim-true-line" x1="160" y1="130" x2="160" y2="38" stroke="#2c5e4f" stroke-width="2.4"/>
+              <line id="sim-offset-line" x1="115" y1="52" x2="160" y2="38" stroke="#b45309" stroke-width="1.6" stroke-dasharray="2 2"/>
+
+              <!-- Landmark origin -->
+              <circle cx="160" cy="130" r="4.5" fill="#1c1917"/>
+              <text x="160" y="148" text-anchor="middle" font-size="8.5" fill="#57534e">Landmark / Headland</text>
+
+              <!-- Uncorrected magnetic plot -->
+              <circle id="sim-mag-dot" cx="115" cy="52" r="5" fill="#faf9f5" stroke="#78716c" stroke-width="2"/>
+              <text id="sim-mag-lbl" x="108" y="44" text-anchor="end" font-size="8.5" fill="#57534e">Raw Magnetic</text>
+
+              <!-- Corrected True Bearing + Sonar Lock Pulse -->
+              <circle id="sim-sonar-pulse" class="sonar-pulse-ring" cx="160" cy="38" r="10" fill="none" stroke="#2c5e4f"/>
+              <circle id="sim-true-dot" cx="160" cy="38" r="5.5" fill="#2c5e4f" stroke="#ffffff" stroke-width="1.5"/>
+              <text id="sim-true-lbl" x="169" y="38" text-anchor="start" font-size="8.5" font-weight="700" fill="#2c5e4f">IGRF-14 Lock</text>
+            </svg>
+          </div>
+          <div class="compass-controls">
+            <label for="sim-year"><span>Wartime Sinking Year (North Atlantic / Ireland)</span><span id="sim-year-val" class="mono">1917</span></label>
+            <input id="sim-year" type="range" min="1914" max="1945" value="1917" step="1"/>
+
+            <label for="sim-range"><span>Distance from Landmark / Headland</span><span id="sim-range-val" class="mono">18 nm</span></label>
+            <input id="sim-range" type="range" min="5" max="35" value="18" step="1"/>
+
+            <div class="compass-metrics">
+              <div class="compass-metric">
+                <div class="m-lbl">IGRF-14 Declination</div>
+                <div class="m-val accent" id="sim-dec-out">-17.8&deg; W</div>
+              </div>
+              <div class="compass-metric">
+                <div class="m-lbl">Seabed Lateral Shift</div>
+                <div class="m-val sage" id="sim-shift-out">5.57 nm</div>
+              </div>
+            </div>
+            <p style="font-size:0.82rem;color:#57534e;line-height:1.5;margin:0 0 0.85rem;" id="sim-note">
+              In 1917, magnetic north off western Ireland pointed <strong>17.8&deg; West</strong> of True North. Plotting a raw wartime compass bearing at 18 nm misses the real wreck by <strong>5.57 nm (10.3 km)</strong>.
+            </p>
+            <button type="button" class="compass-btn" id="sim-play-btn">&#9654; Animate 1914 &rarr; 1945 Drift</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE VISUAL 2: ANIMATED FORENSIC FILTERING FUNNEL -->
+      <div class="viz-card pelagos-reveal" id="forensic-funnel">
+        <div class="viz-header">
+          <div>
+            <h3>The Red-Team Forensic Funnel (21 Ocean Regions)</h3>
+            <p class="viz-sub">Pelagos rejects more than three candidates for every one it retains &mdash; and publishes all 738 false leads openly.</p>
+          </div>
+          <span class="viz-badge">75.1% Rejection Rate</span>
+        </div>
+        <div class="funnel-rows">
+          <div class="funnel-row">
+            <div class="funnel-lbl">Prime Targets Audited<small>Across 21 global ocean regions</small></div>
+            <div class="funnel-track"><div class="funnel-fill" data-width="100%" style="background:#1c1917;"></div></div>
+            <div class="funnel-val">983 (100%)</div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-lbl">Red-Team Rejected<small>Hull mismatch, post-war, or known</small></div>
+            <div class="funnel-track"><div class="funnel-fill" data-width="75.1%" style="background:#a8a29e;"></div></div>
+            <div class="funnel-val">738 (75.1%)</div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-lbl">Graded Proposals<small>3 Controls · 86 T1 · 87 T2 · 69 T3</small></div>
+            <div class="funnel-track"><div class="funnel-fill" data-width="24.9%" style="background:#8c6a2b;"></div></div>
+            <div class="funnel-val">245 (24.9%)</div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-lbl">Independent Blind Locks<small>2 in-catalog + 9 excluded as known</small></div>
+            <div class="funnel-track"><div class="funnel-fill" data-width="100%" style="background:#2c5e4f;"></div></div>
+            <div class="funnel-val">11 / 11 (100%)</div>
+          </div>
         </div>
       </div>
 
@@ -1337,6 +1568,55 @@
         Filter by region, confidence tier, or era. Every exported row includes its confidence tier, evidence basis (INFOMAR 3D sonar vs. UKHO hydrographic metadata), and full canonical dossier URL.
       </p>
 
+      
+      <!-- INTERACTIVE VISUAL 3: CONFIDENCE TIER DONUT & REGIONAL EVIDENCE CHART -->
+      <div class="viz-card pelagos-reveal" id="evidence-dashboard">
+        <div class="viz-header">
+          <div>
+            <h3>Confidence Tier Distribution &amp; Regional Audit Balance</h3>
+            <p class="viz-sub">Click any confidence tier in the ring chart to filter the 245-entry registry below. Right: graded proposals vs. red-team rejections by theater.</p>
+          </div>
+          <span class="viz-badge">Click to Filter</span>
+        </div>
+        <div class="dash-grid">
+          <div class="donut-wrap">
+            <svg viewBox="0 0 200 200" width="188" height="188" role="img" aria-label="Confidence tier distribution ring chart">
+              <!-- Circumference r=72 -> C = 452.39 -->
+              <!-- Controls: 3/245 = 5.54, Tier 1: 86/245 = 158.80, Tier 2: 87/245 = 160.65, Tier 3: 69/245 = 127.41 -->
+              <circle cx="100" cy="100" r="72" fill="none" stroke="#f3f0e6" stroke-width="22"/>
+              <circle class="donut-slice" data-tier="Confirmed Control" data-count="3" data-lbl="Controls" cx="100" cy="100" r="72" fill="none" stroke="#1c1917" stroke-width="22" stroke-dasharray="5.54 446.85" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+              <circle class="donut-slice" data-tier="Tier 1 — Strong Proposal" data-count="86" data-lbl="Tier 1 Strong" cx="100" cy="100" r="72" fill="none" stroke="#2c5e4f" stroke-width="22" stroke-dasharray="158.80 293.59" stroke-dashoffset="-5.54" transform="rotate(-90 100 100)"/>
+              <circle class="donut-slice" data-tier="Tier 2 — Moderate Proposal" data-count="87" data-lbl="Tier 2 Moderate" cx="100" cy="100" r="72" fill="none" stroke="#8c6a2b" stroke-width="22" stroke-dasharray="160.65 291.74" stroke-dashoffset="-164.34" transform="rotate(-90 100 100)"/>
+              <circle class="donut-slice" data-tier="Tier 3 — Exploratory Hypothesis" data-count="69" data-lbl="Tier 3 Exploratory" cx="100" cy="100" r="72" fill="none" stroke="#a8a29e" stroke-width="22" stroke-dasharray="127.41 324.98" stroke-dashoffset="-324.99" transform="rotate(-90 100 100)"/>
+              <text id="donut-center-num" x="100" y="97" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#1c1917">245</text>
+              <text id="donut-center-lbl" x="100" y="116" text-anchor="middle" font-size="9.5" fill="#78716c" letter-spacing="0.04em">GRADED TOTAL</text>
+            </svg>
+            <div class="donut-legend">
+              <div class="legend-item" data-tier="Tier 1 — Strong Proposal"><span class="legend-dot" style="background:#2c5e4f;"></span><span><strong>86</strong> Tier 1 Strong</span></div>
+              <div class="legend-item" data-tier="Tier 2 — Moderate Proposal"><span class="legend-dot" style="background:#8c6a2b;"></span><span><strong>87</strong> Tier 2 Moderate</span></div>
+              <div class="legend-item" data-tier="Tier 3 — Exploratory Hypothesis"><span class="legend-dot" style="background:#a8a29e;"></span><span><strong>69</strong> Tier 3 Explor.</span></div>
+              <div class="legend-item" data-tier="Confirmed Control"><span class="legend-dot" style="background:#1c1917;"></span><span><strong>3</strong> Controls</span></div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;gap:1rem;font-size:0.76rem;color:#57534e;margin-bottom:0.65rem;">
+              <span><span style="display:inline-block;width:10px;height:10px;background:#2c5e4f;border-radius:2px;margin-right:4px;"></span>Graded Proposals</span>
+              <span><span style="display:inline-block;width:10px;height:10px;background:#c2b9a7;border-radius:2px;margin-right:4px;"></span>Red-Team Rejections</span>
+            </div>
+            <div class="bar-chart">
+              <div class="bar-item"><span class="bar-name">Irish Waters</span><div class="bar-dual"><div class="bar-seg-prop" data-width="73.0%"></div><div class="bar-seg-rej" data-width="27.0%"></div></div><span class="bar-nums">154 / 57</span></div>
+              <div class="bar-item"><span class="bar-name">Northern Isles</span><div class="bar-dual"><div class="bar-seg-prop" data-width="9.5%"></div><div class="bar-seg-rej" data-width="76.8%"></div></div><span class="bar-nums">20 / 162</span></div>
+              <div class="bar-item"><span class="bar-name">North Sea &amp; UK East</span><div class="bar-dual"><div class="bar-seg-prop" data-width="8.5%"></div><div class="bar-seg-rej" data-width="59.2%"></div></div><span class="bar-nums">18 / 125</span></div>
+              <div class="bar-item"><span class="bar-name">Irish Sea &amp; Wales</span><div class="bar-dual"><div class="bar-seg-prop" data-width="0.6%"></div><div class="bar-seg-rej" data-width="50.2%"></div></div><span class="bar-nums">1 / 106</span></div>
+              <div class="bar-item"><span class="bar-name">Western Approaches</span><div class="bar-dual"><div class="bar-seg-prop" data-width="15.6%"></div><div class="bar-seg-rej" data-width="29.9%"></div></div><span class="bar-nums">33 / 63</span></div>
+              <div class="bar-item"><span class="bar-name">Dutch &amp; German Bight</span><div class="bar-dual"><div class="bar-seg-prop" data-width="0.6%"></div><div class="bar-seg-rej" data-width="25.6%"></div></div><span class="bar-nums">1 / 54</span></div>
+              <div class="bar-item"><span class="bar-name">Channel &amp; Dover</span><div class="bar-dual"><div class="bar-seg-prop" data-width="5.2%"></div><div class="bar-seg-rej" data-width="10.4%"></div></div><span class="bar-nums">11 / 22</span></div>
+              <div class="bar-item"><span class="bar-name">8 Honest-Null Regions</span><div class="bar-dual"><div class="bar-seg-prop" data-width="0%"></div><div class="bar-seg-rej" data-width="38.4%"></div></div><span class="bar-nums">0 / 81</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="dl-bar">
         <a class="dl-link primary" href="data/pelagos_v25_master_245_wrecks.csv" download>Download Master CSV (245)</a>
         <a class="dl-link" href="data/pelagos_v25_master_245_wrecks.geojson" download>Download GeoJSON</a>
@@ -1451,6 +1731,8 @@
             <option value="Gulf of Mexico, Florida Straits &amp; Caribbean">Gulf of Mexico, Florida Straits &amp; Caribbean (14)</option>
             <option value="U.S. West Coast, Alaska &amp; Pacific Approaches">U.S. West Coast, Alaska &amp; Pacific Approaches (10)</option>
             <option value="Red Sea, Gulf of Aden, Arabian Sea &amp; Persian Gulf">Red Sea, Gulf of Aden, Arabian Sea &amp; Persian Gulf (12)</option>
+            <option value="Black Sea, Sea of Marmara &amp; Aegean">Black Sea, Sea of Marmara &amp; Aegean (10)</option>
+            <option value="South Atlantic, Brazil, River Plate &amp; Falklands">South Atlantic, Brazil, River Plate &amp; Falklands (10)</option>
         </select>
       </div>
 
@@ -1837,5 +2119,175 @@ document.addEventListener('keydown', e => {
   }
 });
 </script>
+
+<script id="pelagos-visuals-js">
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. Reading progress bar
+  var prog = document.getElementById('pelagos-read-progress');
+  if (prog) {
+    window.addEventListener('scroll', function() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      prog.style.width = pct.toFixed(1) + '%';
+    }, { passive: true });
+  }
+
+  // 2. Subtle KPI count-up on hero stat-val elements
+  if (!reduced) {
+    document.querySelectorAll('.stat-val').forEach(function(el) {
+      var raw = el.textContent.trim();
+      var target = parseInt(raw, 10);
+      if (!isNaN(target) && String(target) === raw && target > 0) {
+        var start = performance.now();
+        var dur = 950;
+        function tick(now) {
+          var t = Math.min(1, (now - start) / dur);
+          var ease = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(target * ease);
+          if (t < 1) requestAnimationFrame(tick);
+          else el.textContent = target;
+        }
+        requestAnimationFrame(tick);
+      }
+    });
+  }
+
+  // 3. Scroll-reveal + animated bars via IntersectionObserver
+  var revealEls = document.querySelectorAll('.pelagos-reveal, .region-card, .disc-card');
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          en.target.querySelectorAll('[data-width]').forEach(function(bar) {
+            bar.style.width = bar.getAttribute('data-width');
+          });
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el) {
+      if (!el.classList.contains('pelagos-reveal')) el.classList.add('pelagos-reveal');
+      io.observe(el);
+    });
+  } else {
+    revealEls.forEach(function(el) { el.classList.add('is-visible'); });
+    document.querySelectorAll('[data-width]').forEach(function(bar) {
+      bar.style.width = bar.getAttribute('data-width');
+    });
+  }
+
+  // 4. Interactive IGRF-14 Compass Declination Simulator
+  var yrSlider = document.getElementById('sim-year');
+  var rngSlider = document.getElementById('sim-range');
+  var yrVal = document.getElementById('sim-year-val');
+  var rngVal = document.getElementById('sim-range-val');
+  var decOut = document.getElementById('sim-dec-out');
+  var shiftOut = document.getElementById('sim-shift-out');
+  var simNote = document.getElementById('sim-note');
+  var magLine = document.getElementById('sim-mag-line');
+  var trueLine = document.getElementById('sim-true-line');
+  var offsetLine = document.getElementById('sim-offset-line');
+  var magDot = document.getElementById('sim-mag-dot');
+  var trueDot = document.getElementById('sim-true-dot');
+  var sonarPulse = document.getElementById('sim-sonar-pulse');
+  var magLbl = document.getElementById('sim-mag-lbl');
+  var trueLbl = document.getElementById('sim-true-lbl');
+  var simArc = document.getElementById('sim-arc');
+  var playBtn = document.getElementById('sim-play-btn');
+
+  function updateCompass() {
+    if (!yrSlider || !rngSlider) return;
+    var yr = parseInt(yrSlider.value, 10);
+    var nm = parseInt(rngSlider.value, 10);
+    // Reference IGRF-14 secular declination off western Ireland (~51.5N, 9.5W): -18.3 deg in 1914 to -12.6 deg in 1945
+    var decDeg = -(18.3 - ((yr - 1914) / 31.0) * 5.7);
+    var absDec = Math.abs(decDeg);
+    var rad = absDec * Math.PI / 180.0;
+    var shiftNm = 2 * nm * Math.sin(rad / 2);
+    var shiftKm = shiftNm * 1.852;
+
+    yrVal.textContent = yr;
+    rngVal.textContent = nm + ' nm';
+    decOut.innerHTML = decDeg.toFixed(1) + '&deg; W';
+    shiftOut.textContent = shiftNm.toFixed(2) + ' nm';
+    simNote.innerHTML = 'In <strong>' + yr + '</strong>, magnetic north off western Ireland pointed <strong>' + absDec.toFixed(1) + '&deg; West</strong> of True North. Plotting a raw wartime compass bearing at ' + nm + ' nm misses the real seabed wreck by <strong>' + shiftNm.toFixed(2) + ' nm (' + shiftKm.toFixed(1) + ' km)</strong>.';
+
+    var cx = 160, cy = 130;
+    var radius = 42 + ((nm - 5) / 30.0) * 56;
+    var tx = cx, ty = cy - radius;
+    var mx = cx - radius * Math.sin(rad);
+    var my = cy - radius * Math.cos(rad);
+
+    trueLine.setAttribute('x2', tx.toFixed(1)); trueLine.setAttribute('y2', ty.toFixed(1));
+    trueDot.setAttribute('cx', tx.toFixed(1)); trueDot.setAttribute('cy', ty.toFixed(1));
+    sonarPulse.setAttribute('cx', tx.toFixed(1)); sonarPulse.setAttribute('cy', ty.toFixed(1));
+    trueLbl.setAttribute('x', (tx + 9).toFixed(1)); trueLbl.setAttribute('y', (ty + 3).toFixed(1));
+
+    magLine.setAttribute('x2', mx.toFixed(1)); magLine.setAttribute('y2', my.toFixed(1));
+    magDot.setAttribute('cx', mx.toFixed(1)); magDot.setAttribute('cy', my.toFixed(1));
+    magLbl.setAttribute('x', (mx - 8).toFixed(1)); magLbl.setAttribute('y', (my - 4).toFixed(1));
+
+    offsetLine.setAttribute('x1', mx.toFixed(1)); offsetLine.setAttribute('y1', my.toFixed(1));
+    offsetLine.setAttribute('x2', tx.toFixed(1)); offsetLine.setAttribute('y2', ty.toFixed(1));
+
+    var ar = Math.min(radius * 0.55, 48);
+    var ax = cx - ar * Math.sin(rad);
+    var ay = cy - ar * Math.cos(rad);
+    simArc.setAttribute('d', 'M ' + cx + ' ' + cy + ' L ' + ax.toFixed(1) + ' ' + ay.toFixed(1) + ' A ' + ar.toFixed(1) + ' ' + ar.toFixed(1) + ' 0 0 1 ' + cx + ' ' + (cy - ar).toFixed(1) + ' Z');
+  }
+
+  if (yrSlider && rngSlider) {
+    yrSlider.addEventListener('input', updateCompass);
+    rngSlider.addEventListener('input', updateCompass);
+    updateCompass();
+    var animTimer = null;
+    if (playBtn) {
+      playBtn.addEventListener('click', function() {
+        if (animTimer) { clearInterval(animTimer); animTimer = null; playBtn.innerHTML = '&#9654; Animate 1914 &rarr; 1945 Drift'; return; }
+        yrSlider.value = 1914;
+        updateCompass();
+        playBtn.innerHTML = '&#9632; Stop Sweep';
+        animTimer = setInterval(function() {
+          var v = parseInt(yrSlider.value, 10);
+          if (v >= 1945) { clearInterval(animTimer); animTimer = null; playBtn.innerHTML = '&#9654; Animate 1914 &rarr; 1945 Drift'; return; }
+          yrSlider.value = v + 1;
+          updateCompass();
+        }, 120);
+      });
+    }
+  }
+
+  // 5. Interactive Confidence Tier Donut hover & click-to-filter
+  var cNum = document.getElementById('donut-center-num');
+  var cLbl = document.getElementById('donut-center-lbl');
+  var tierSel = document.getElementById('cat-tier') || document.getElementById('f-tier');
+  function filterTier(tier) {
+    if (!tierSel) return;
+    for (var i = 0; i < tierSel.options.length; i++) {
+      if (tierSel.options[i].value === tier || tierSel.options[i].text.indexOf(tier.split(' ')[0] + ' ' + (tier.split(' ')[1] || '')) !== -1) {
+        tierSel.selectedIndex = i;
+        tierSel.dispatchEvent(new Event('change', { bubbles: true }));
+        break;
+      }
+    }
+  }
+  document.querySelectorAll('.donut-slice').forEach(function(sl) {
+    sl.addEventListener('mouseenter', function() {
+      if (cNum && cLbl) { cNum.textContent = sl.getAttribute('data-count'); cLbl.textContent = sl.getAttribute('data-lbl').toUpperCase(); }
+    });
+    sl.addEventListener('mouseleave', function() {
+      if (cNum && cLbl) { cNum.textContent = '245'; cLbl.textContent = 'GRADED TOTAL'; }
+    });
+    sl.addEventListener('click', function() { filterTier(sl.getAttribute('data-tier')); });
+  });
+  document.querySelectorAll('.legend-item[data-tier]').forEach(function(li) {
+    li.addEventListener('click', function() { filterTier(li.getAttribute('data-tier')); });
+  });
+})();
+</script>
+
 </body>
 </html>
