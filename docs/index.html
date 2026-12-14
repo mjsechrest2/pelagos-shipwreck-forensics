@@ -4,7 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry (21 Ocean Regions)</title>
-  <meta name="description" content="Open-source maritime forensic hypothesis registry by Michael Sechrest: 245 proposed WWI & WWII shipwreck attributions across 21 ocean regions, 8 blind validations, 738 published rejections, and INFOMAR 3D seabed sonar." />
+  <meta name="description" content="Open-source maritime forensic hypothesis registry by Michael Sechrest: 245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, 738 published rejections, and INFOMAR 3D seabed sonar." />
+  <link rel="canonical" href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf9f5' stroke='%238c6a2b' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238c6a2b' stroke-width='2'/%3E%3Cpolygon points='32,8 37,32 32,28 27,32' fill='%238c6a2b'/%3E%3Cpolygon points='32,56 37,32 32,36 27,32' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%232c5e4f'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pelagos Maritime Forensics" />
+  <meta property="og:title" content="Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry" />
+  <meta property="og:description" content="245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, 738 published red-team rejections, and interactive IGRF-14 compass drift tools." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PelagosResearch" />
+  <meta name="twitter:creator" content="@PelagosResearch" />
+  <meta name="twitter:title" content="Pelagos v25.0 — Open-Source Wartime Shipwreck Hypothesis Registry" />
+  <meta name="twitter:description" content="245 proposed WWI &amp; WWII shipwreck attributions across 21 ocean regions, 11/11 blind validations, and 738 published rejections. Open-source research by Michael Sechrest." />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/assets/pelagos_sonar_mosaic.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -785,7 +801,7 @@
         Thousands of steel hulls sit mapped on the world’s seabeds as “Unknown,” while wartime sinking logs sit in naval archives with positions that never seemed to line up. During World War I and World War II, ships navigated by magnetic compass—at a time when magnetic north in the North Atlantic pulled up to <strong>20° west of true north</strong>. By restoring those historical compass bearings and checking every candidate against official seabed surveys, Pelagos builds an open, falsifiable registry of proposed ship identifications across 21 ocean regions.
       </p>
       <div class="scope-notice">
-        <strong>Scientific Scope &amp; War Graves Notice:</strong> Except for the 8 independently confirmed blind validations below, entries in this registry are <strong>proposed forensic attributions pending physical diver, ROV, or archival verification</strong>—not final legal identifications. Wartime wrecks are protected war graves and cultural heritage; all coordinates are drawn strictly from public government hydrographic inventories (INFOMAR, UKHO, NOAA) to support heritage agencies and researchers, never salvage or disturbance.
+        <strong>Scientific Scope &amp; War Graves Notice:</strong> Except for the 11 independently confirmed blind validations below, entries in this registry are <strong>proposed forensic attributions pending physical diver, ROV, or archival verification</strong>—not final legal identifications. Wartime wrecks are protected war graves and cultural heritage; all coordinates are drawn strictly from public government hydrographic inventories (INFOMAR, UKHO, NOAA) to support heritage agencies and researchers, never salvage or disturbance.
       </div>
       <div class="byline">
         <strong>Research by Michael Sechrest</strong> · Public hydrographic data from Geological Survey Ireland (INFOMAR), UK Hydrographic Office (ADMIRALTY), and NOAA · Pelagos v25.0
@@ -2263,7 +2279,7 @@ document.addEventListener('keydown', e => {
   // 5. Interactive Confidence Tier Donut hover & click-to-filter
   var cNum = document.getElementById('donut-center-num');
   var cLbl = document.getElementById('donut-center-lbl');
-  var tierSel = document.getElementById('cat-tier') || document.getElementById('f-tier');
+  var tierSel = document.getElementById('cat-tier');
   function filterTier(tier) {
     if (!tierSel) return;
     for (var i = 0; i < tierSel.options.length; i++) {
