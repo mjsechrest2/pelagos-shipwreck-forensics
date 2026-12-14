@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.3927,
+          33.7544
+        ]
+      },
+      "properties": {
+        "id": 244,
+        "wreck_id": "UKHO_40854",
+        "name": "USS Edward Rutledge (AP-52 / ex-SS Exeter)",
+        "theater": "West Africa, Morocco & Canary Islands",
+        "source": "UKHO ADMIRALTY",
+        "era": "WW2",
+        "date": "1942-11-12",
+        "attacker": "Torpedoed by U-130 (Kptlt. Ernst Kals) in Fedala Roads during Operation Torch (15 crew lost)",
+        "lat": 33.7544,
+        "lon": -7.3927,
+        "depth_m": 30.0,
+        "dimensions": "30.0 m depth \u00b7 150.0 m (N/S) vs 144.2 m LOA (473 ft)",
+        "posterior": 76.8,
+        "confidence_tier": "Tier 2 \u2014 Moderate Proposal",
+        "evidence_basis": "UKHO Hydrographic Metadata + NHHC War Damage Report No. 32 + IGRF-14 (No public 3D sonar)",
+        "proof": "Tier 2 \u00b7 P 76.8% \u00b7 +4.0% len \u00b7 WDR #32 inshore drift & capsize match",
+        "canonical_dossier_url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/west_africa_morocco_canaries.html",
+        "notes": "9,360 GRT U.S. Navy attack transport USS Edward Rutledge (AP-52 / APA-24, built 1931 as American Export Lines 'Four Aces' liner SS Exeter, 144.2 m LOA / 473 ft, 450 ft WL, 18.7 m beam). Anchored in 23 fathoms (42.1 m) in Fedala Roads during Operation Torch (Naval Battle of Casablanca), she was struck by two torpedoes from U-130 at 17:31 on 12 November 1942. Per NHHC War Damage Report No. 32 (14 Aug 1943), unlike USS Joseph Hewes (sank at anchor in 26 fm / 47.5 m) and USS Tasker H. Bliss (burned/sank in 25 fm / 45.7 m), only Edward Rutledge slipped her anchor chain and drifted shoreward with wind and tide until her rudder struck bottom, then slowly rolled over keel-up to starboard and sank at 18:48. Unnamed UKHO_40854 (33\u00b045.247'N, 07\u00b023.544'W, located 17 June 1945 by French mine-clearance sweep, French Wreck Records 10937/011, SOI Gibraltar H3341/45, still charted WK 27MTRS on French NMBLK 43/129/16) lies in 30.0 m water depth 3.0 nm NNW of Cape Fedala, measures 150.0 m (+4.0% vs 144.2 m LOA) oriented N/S (0\u00b0), and exhibits 27.4 m least depth (2.6 m low inverted-hull relief). IGRF-14 declination -11.25\u00b0 (Nov 1942) / -10.86\u00b0 (Jun 1945). Alternative Fedala candidates evaluated: USS Hugh L. Scott (AP-43, 163.1 m, P = 4.2%), USS Tasker H. Bliss (AP-42, 163.1 m, P = 2.3%), USS Joseph Hewes (AP-50, 144.2 m, P = 1.7%), uncataloged prior (15.0%). Protected U.S. Navy War Grave under the Sunken Military Craft Act; pending ROV/physical verification."
+      }
+    }
+  ]
+}
