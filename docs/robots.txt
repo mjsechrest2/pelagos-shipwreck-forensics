@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mjsechrest2.github.io/pelagos-shipwreck-forensics/sitemap.xml

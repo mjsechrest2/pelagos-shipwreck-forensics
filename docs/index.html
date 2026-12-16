@@ -778,6 +778,45 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
   }
 </style>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Pelagos v33.0 — Open-Source Maritime Forensic Shipwreck Hypothesis Registry",
+    "description": "245 registry entries (242 proposed WWI & WWII shipwreck attributions + 3 confirmed controls) across 31 audited ocean regions, 838 published red-team rejections, and 13/13 blind validations.",
+    "url": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/",
+    "version": "v33.0",
+    "creator": {
+      "@type": "Person",
+      "name": "Michael Sechrest"
+    },
+    "spatialCoverage": "Global Ocean (31 Audited Regions)",
+    "temporalCoverage": "1914/1945",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/geo+json",
+        "contentUrl": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.geojson"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/gpx+xml",
+        "contentUrl": "https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.gpx"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <div id="pelagos-read-progress" aria-hidden="true"></div>
@@ -2291,6 +2330,8 @@ window.openModal = function(id, syncUrl = true) {
   const shareUrl = `${window.location.origin}${window.location.pathname}?wreck=${encodeURIComponent(w.wreck_id)}`;
   const coordStr = `${w.lat.toFixed(5)}, ${w.lon.toFixed(5)}`;
   const gmapsUrl = `https://www.google.com/maps?q=${w.lat.toFixed(5)},${w.lon.toFixed(5)}`;
+  const postText = `${w.name} (${w.wreck_id}) — ${w.confidence_tier}${w.posterior != null ? ' · P=' + w.posterior + '%' : ''} · ${w.dimensions} | Pelagos Maritime Forensics`;
+  const xIntentUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(postText)}&url=${encodeURIComponent(shareUrl)}`;
 
   const neighbors = WRECKS
     .filter(x => x.id !== w.id)
@@ -2322,6 +2363,7 @@ window.openModal = function(id, syncUrl = true) {
       <button type="button" class="dl-link" onclick="downloadWreckGPX(${w.id})">Download GPX (.gpx)</button>
       <a href="${esc(gmapsUrl)}" target="_blank" rel="noopener" class="dl-link">Google Maps ↗</a>
       <button type="button" class="dl-link" onclick="flyToWreck(${w.id})">Fly on Map</button>
+      <a href="${esc(xIntentUrl)}" target="_blank" rel="noopener" class="dl-link">Share on X ↗</a>
     </div>
     ${nbrHtml}
   `;
