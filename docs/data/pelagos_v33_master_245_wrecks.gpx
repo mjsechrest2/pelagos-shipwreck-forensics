@@ -1,0 +1,1477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Pelagos Maritime Forensics v33.0" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Pelagos v33.0 Master Shipwreck Hypothesis Registry (245 Entries)</name>
+    <desc>Research by Michael Sechrest — 242 proposed WWI/WWII attributions + 3 confirmed controls across 31 ocean regions.</desc>
+  </metadata>
+  <wpt lat="50.941000" lon="-8.566000">
+    <name>SS Amstelland [GSI_488]</name>
+    <cmt>GSI_488 | Tier 1 — Strong Proposal | 102.1 m 120 vs 118.7 m</cmt>
+    <desc>Batch 1 · 3 cylindrical boilers abreast</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.106000" lon="-5.862000">
+    <name>SS Highcliffe [GSI_148]</name>
+    <cmt>GSI_148 | Tier 1 — Strong Proposal | 84.1 m 105 vs 102.5 m</cmt>
+    <desc>Batch 1 · Cleanly severed bow + scour</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.499000" lon="-8.295000">
+    <name>SS Imataka [GSI_389]</name>
+    <cmt>GSI_389 | Tier 1 — Strong Proposal | 83.7 m 86 vs 83.3 m</cmt>
+    <desc>Batch 1 · Twin Scotch boilers towering</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.660000" lon="-9.483000">
+    <name>SS Iolo [GSI_543]</name>
+    <cmt>GSI_543 | Tier 1 — Strong Proposal | 114.8 m 100 vs 107.0 m</cmt>
+    <desc>Batch 1 · Upright collier ~10 m proud</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.254000" lon="-10.143000">
+    <name>SS Vedamore (Control) [GSI_551]</name>
+    <cmt>GSI_551 | Confirmed Control | 113.2 m 140 vs 137.5 m</cmt>
+    <desc>Batch 1 · Benchmark broken in two</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.587000" lon="-10.806000">
+    <name>SS Canadian (ROV) [GSI_122]</name>
+    <cmt>GSI_122 | Confirmed Control | 155.7 m 160 vs 160 m</cmt>
+    <desc>Batch 1 · Blind UL/MaREI ROV validation</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.841000" lon="-7.584000">
+    <name>SS Zeta [GSI_336]</name>
+    <cmt>GSI_336 | Tier 1 — Strong Proposal | 61.2 m 100 vs 90.6 m</cmt>
+    <desc>Batch 2 · Splayed boiler complex</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.455000" lon="-7.679000">
+    <name>SV Alma [GSI_471]</name>
+    <cmt>GSI_471 | Tier 1 — Strong Proposal | 78.9 m 44 vs 45.0 m</cmt>
+    <desc>Batch 2 · Intact schooner, no boilers</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.687000" lon="-8.454000">
+    <name>SV Lucipara [GSI_173]</name>
+    <cmt>GSI_173 | Tier 3 — Exploratory Hypothesis | 98.0 m 80 vs 81.4 m</cmt>
+    <desc>Batch 2 · Iron barque, U-87 patrol</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.141000" lon="-10.253000">
+    <name>SS California [GSI_521]</name>
+    <cmt>GSI_521 | Tier 2 — Moderate Proposal | 127.0 m 150 vs 143.3 m</cmt>
+    <desc>Batch 3 · Twin boilers + severed stern</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.354000" lon="-6.445000">
+    <name>SS Beemsterdijk [GSI_146]</name>
+    <cmt>GSI_146 | Tier 1 — Strong Proposal | 124.7 m 125 vs 122-127 m</cmt>
+    <desc>Batch 3 · First WW2 match (P 98.6%)</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.179000" lon="-7.982000">
+    <name>SS Etonian [GSI_455]</name>
+    <cmt>GSI_455 | Tier 1 — Strong Proposal | 89.5 m 112 vs 144.9 m</cmt>
+    <desc>Batch 3 · 3D liner 10.4 m proud</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.186000" lon="-10.713000">
+    <name>SS Achilles [GSI_558]</name>
+    <cmt>GSI_558 | Tier 1 — Strong Proposal | 157.0 m 63 vs 58.8 m</cmt>
+    <desc>Batch 3 · Record gain; engine-aft coaster</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.072000" lon="-10.173000">
+    <name>SS Zent [GSI_523]</name>
+    <cmt>GSI_523 | Tier 1 — Strong Proposal | 126.0 m 95 vs 109.0 m</cmt>
+    <desc>Batch 3 · Red machinery + detached end</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.422000" lon="-9.042000">
+    <name>SS Iceland [GSI_352]</name>
+    <cmt>GSI_352 | Tier 2 — Moderate Proposal | 74.7 m 87 vs 78.7 m</cmt>
+    <desc>Batch 3 · 3D upright steamer + scour</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.328000" lon="-9.443000">
+    <name>SS Iberian [GSI_371]</name>
+    <cmt>GSI_371 | Tier 1 — Strong Proposal | 71.8 m 100 vs 133.2 m</cmt>
+    <desc>Batch 3 · Splayed twin boilers (U-28)</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.080000" lon="-5.624000">
+    <name>SS Trinidad [GSI_187]</name>
+    <cmt>GSI_187 | Tier 1 — Strong Proposal | 59.2 m 42 vs 35.5 m</cmt>
+    <desc>Batch 3 · Intact hull off Codling Bank</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.026000" lon="-9.019000">
+    <name>SS City of Memphis [GSI_472]</name>
+    <cmt>GSI_472 | Tier 1 — Strong Proposal | 104.6 m 116 vs 120.8 m</cmt>
+    <desc>Batch 4 · US WW1 catalyst; UC-66 patrol</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.080000" lon="-9.766000">
+    <name>SS Kioto [GSI_547]</name>
+    <cmt>GSI_547 | Tier 1 — Strong Proposal | 111.0 m 128 (V) vs 127.7 m</cmt>
+    <desc>Batch 4 · Folded V-jackknife; U-87 patrol</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.795000" lon="-7.040000">
+    <name>SS Bedale [GSI_406]</name>
+    <cmt>GSI_406 | Tier 1 — Strong Proposal | 65.6 m 70 vs 88.5 m</cmt>
+    <desc>Batch 4 · 3D collier, open hatches</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.079000" lon="-7.667000">
+    <name>SS Scottish Monarch [GSI_456]</name>
+    <cmt>GSI_456 | Tier 3 — Exploratory Hypothesis | 92.5 m 109 vs 119.1 m</cmt>
+    <desc>Batch 4 · Standing mast + scour moat</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.178000" lon="-5.823000">
+    <name>SS Thornfield [GSI_586]</name>
+    <cmt>GSI_586 | Tier 1 — Strong Proposal | 84.8 m 43 vs 53.6 m</cmt>
+    <desc>Batch 4 · Coaster split cleanly in two</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.876000" lon="-8.853000">
+    <name>SS Harpalus [GSI_590]</name>
+    <cmt>GSI_590 | Tier 1 — Strong Proposal | 102.2 m 77 vs 77.7 m</cmt>
+    <desc>Batch 4 · Upright hull (-0.9% len)</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.301000" lon="-6.967000">
+    <name>SS Cavour [GSI_446]</name>
+    <cmt>GSI_446 | Tier 2 — Moderate Proposal | 92.6 m 79 vs 85.7 m</cmt>
+    <desc>Batch 4 · 3D upright on sloping ridge</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.137000" lon="-7.863000">
+    <name>SS Waneta [GSI_453]</name>
+    <cmt>GSI_453 | Tier 1 — Strong Proposal | 88.0 m 78 vs 81.8 m</cmt>
+    <desc>Batch 5 · Engine-aft tanker confirmed</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.941000" lon="-9.173000">
+    <name>SV Neath (Rickmers) [GSI_507]</name>
+    <cmt>GSI_507 | Tier 1 — Strong Proposal | 106.9 m 118 vs 125 m</cmt>
+    <desc>Batch 5 · 5-mast aux barque on side</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.177000" lon="-5.841000">
+    <name>SV Ethel [GSI_587]</name>
+    <cmt>GSI_587 | Tier 1 — Strong Proposal | 88.7 m 33 vs 30.4 m</cmt>
+    <desc>Batch 5 · Ultra-HD schooner (P 86.3%)</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.097000" lon="-8.183000">
+    <name>FV Juliet [GSI_458]</name>
+    <cmt>GSI_458 | Tier 2 — Moderate Proposal | 99.9 m 34 m trawler</cmt>
+    <desc>Batch 5 · Blown in two by Luftwaffe</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.918000" lon="-10.487000">
+    <name>SS Clan Murray [GSI_613]</name>
+    <cmt>GSI_613 | Tier 3 — Exploratory Hypothesis | 147.6 m 121 vs 117.4 m</cmt>
+    <desc>Batch 6 · Deep hull, 64 crew lost</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.050000" lon="-6.446000">
+    <name>SS Van Stirum [GSI_397]</name>
+    <cmt>GSI_397 | Tier 1 — Strong Proposal | 43.2 m 93 vs 102.8 m</cmt>
+    <desc>Batch 6 · 3D hull + detached end</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.643000" lon="-5.961000">
+    <name>SS Wychwood [GSI_320]</name>
+    <cmt>GSI_320 | Tier 1 — Strong Proposal | 46.8 m 64 vs 86.6 m</cmt>
+    <desc>Batch 6 · 3D collier in twin scour</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.486000" lon="-9.053000">
+    <name>SS Counsellor [GSI_355]</name>
+    <cmt>GSI_355 | Tier 2 — Moderate Proposal | 44.0 m 126 vs 118.4 m</cmt>
+    <desc>Batch 6 · Mined boiler core + ends</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.302000" lon="-7.877000">
+    <name>SS San Andres [GSI_454]</name>
+    <cmt>GSI_454 | Tier 2 — Moderate Proposal | 86.2 m 85 vs 81.4 m</cmt>
+    <desc>Batch 7 · 3D twin-boiler steamer</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.642000" lon="-7.890000">
+    <name>SS Aylevarroo [GSI_391]</name>
+    <cmt>GSI_391 | Tier 2 — Moderate Proposal | 74.6 m 63.7 vs 66.3 m</cmt>
+    <desc>Batch 7 · Ultra-HD upright coaster</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.722000" lon="-7.961000">
+    <name>FV Exeter [GSI_332]</name>
+    <cmt>GSI_332 | Tier 1 — Strong Proposal | 66.6 m 26.6 m trawler</cmt>
+    <desc>Batch 7 · 4th WW2 match; wheelhouse profile</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.532000" lon="-7.535000">
+    <name>HMT Corientes [GSI_99]</name>
+    <cmt>GSI_99 | Tier 2 — Moderate Proposal | 70.0 m 35 vs 40.9 m</cmt>
+    <desc>Batch 7 · North Coast 3D trawler</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.636000" lon="-5.844000">
+    <name>SS Paros [GSI_195]</name>
+    <cmt>GSI_195 | Tier 2 — Moderate Proposal | 66.1 m 95 vs 106.1 m</cmt>
+    <desc>Batch 7 · Upright hull in twin scour</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.262000" lon="-11.155000">
+    <name>SS Cairngowan [GSI_559]</name>
+    <cmt>GSI_559 | Tier 3 — Exploratory Hypothesis | 157.0 m / 114.0 m vs 110.2 m (+3.4%)</cmt>
+    <desc>Ultra-HD upright steel steamer on flat abyssal seabed; red midships bridge, twin funnel/mast stubs &amp; open cargo holds.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.895000" lon="-10.604000">
+    <name>SS Cavina [GSI_612]</name>
+    <cmt>GSI_612 | Tier 3 — Exploratory Hypothesis | 153.2 m / 126.0 m vs 130.2 m (-3.2%)</cmt>
+    <desc>Elders &amp; Fyffes banana liner (2024 Tom Crean survey); intact 126 m hull with orange central bridge/machinery island.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.803000" lon="-8.364000">
+    <name>FV William Humphries [GSI_24]</name>
+    <cmt>GSI_24 | Tier 3 — Exploratory Hypothesis | 130.2 m / 42.0 m vs 38.1 m (125 ft)</cmt>
+    <desc>5th verified WW2 match — former Admiralty trawler; compact proud 3D hull with twin red wheelhouse/engine peaks.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.642000" lon="-7.915000">
+    <name>SS Dukat [GSI_390]</name>
+    <cmt>GSI_390 | Tier 2 — Moderate Proposal | 73.2 m / 71.0 m vs 77.0 m (-7.8%)</cmt>
+    <desc>Razor-crisp upright 3D steamer; twin orange-red boiler/bridge blocks, vertical hull sides &amp; open forward hold.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.271000" lon="-7.300000">
+    <name>SS Missanabie [GSI_442]</name>
+    <cmt>GSI_442 | Tier 1 — Strong Proposal | 76.7 m / 140.0 m vs 162.3 m (12,469 GRT)</cmt>
+    <desc>Canadian Pacific ocean liner (UB-87, 45 lost); colossal 140 m hull standing &gt;15 m proud with towering red midships superstructure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.376000" lon="-5.379000">
+    <name>SY Cressida [GSI_518]</name>
+    <cmt>GSI_518 | Tier 1 — Strong Proposal | 90.9 m / 40.0 m vs 35.8 m</cmt>
+    <desc>Armed steam yacht (U-103); sleek needle-thin 40 m intact hull seated upright in symmetrical oval scour moat.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.644000" lon="-8.092000">
+    <name>SS Primrose [GSI_329]</name>
+    <cmt>GSI_329 | Tier 2 — Moderate Proposal | 73.0 m / 53.7 m Liverpool coaster</cmt>
+    <desc>6th verified WW2 match — classic engine-aft coaster with red stern boiler block &amp; deep bow scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.025000" lon="-10.554000">
+    <name>SS Bissen [GSI_664]</name>
+    <cmt>GSI_664 | Tier 3 — Exploratory Hypothesis | 141.0 m / 84.5 m 1,514 GRT (U-99)</cmt>
+    <desc>7th verified WW2 match — Otto Kretschmer's U-99 victim; freed by v5 exclusion matrix after rejecting SV Spartan, confirming red boiler ridge.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.084000" lon="-7.618000">
+    <name>SS Morwenna [GSI_457]</name>
+    <cmt>GSI_457 | Tier 1 — Strong Proposal | 94.3 m / 81.8 m vs 79.25 m (260 ft)</cmt>
+    <desc>Red Cross Line steamer (U-41); ultra-HD 3D hull standing ~4.5 m proud with sharp red bow/stern peaks &amp; orange midships bridge.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.380000" lon="-8.531000">
+    <name>FV Caliph [GSI_372]</name>
+    <cmt>GSI_372 | Tier 2 — Moderate Proposal | 85.1 m / 36.0 m vs 36.7 m (0.0%)</cmt>
+    <desc>8th verified WW2 match — Luftwaffe-bombed trawler S of Kinsale; crisp 3D hull with red stern wheelhouse &amp; bow scour.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.370000" lon="-7.991000">
+    <name>HMT Senator [GSI_169]</name>
+    <cmt>GSI_169 | Tier 1 — Strong Proposal | 65.7 m / 32.0 m vs 37.2 m (-14.0%)</cmt>
+    <desc>Royal Navy minesweeping trawler mined off Tory Island (11 lost); compact proud 3D trawler with orange-red spine.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.634000" lon="-8.651000">
+    <name>SS Erik Boye [GSI_538]</name>
+    <cmt>GSI_538 | Tier 2 — Moderate Proposal | 115.9 m / 79.0 m 2,238 GRT (U-38)</cmt>
+    <desc>9th verified WW2 match — intact 79 m steel hull on flat seabed; archival GRT audit resolved HX-47 pair (rejected 9,973 GRT MV Italia).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.843000" lon="-6.125000">
+    <name>SS Baron Ailsa [GSI_435]</name>
+    <cmt>GSI_435 | Tier 2 — Moderate Proposal | 101.7 m / 80.0 m vs 84.3 m (-5.1%)</cmt>
+    <desc>50th verified attribution — Scottish collier (UB-72); unmistakable twin red/orange boiler cylinders dead-center &amp; deep scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.743300" lon="-7.368000">
+    <name>MV Randsfjord [GSI_452]</name>
+    <cmt>GSI_452 | Tier 3 — Exploratory Hypothesis | 90.8 m / 100.0 m (-4.8%)</cmt>
+    <desc>WW2 #10 — Convoy HX 49 Norwegian motor ship (3,999 GRT, U-30); textbook intact upright freighter with square fore/aft hatches &amp; tall midships bridge.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.421000" lon="-5.453100">
+    <name>SS Kassanga [GSI_659]</name>
+    <cmt>GSI_659 | Tier 3 — Exploratory Hypothesis | 88.7 m / 97.8 m vs 99.9 m (-2.1%)</cmt>
+    <desc>British cargo steamer (3,015 GRT, U-103); crisp 2025 RV Tom Crean multibeam showing intact upright steel hull with vertical sides &amp; proud midships deck.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.184800" lon="-7.033700">
+    <name>SS Trudvang [GSI_443]</name>
+    <cmt>GSI_443 | Tier 2 — Moderate Proposal | 84.9 m / 73.5 m vs 69.4 m (+5.9%)</cmt>
+    <desc>Norwegian cargo steamer (1,041 GRT, U-35); upright hull displaying twin unmistakable proud red cylindrical Scotch boilers &amp; intact standing sternpost.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.748000" lon="-7.387700">
+    <name>SS Hebburn [GSI_378]</name>
+    <cmt>GSI_378 | Tier 2 — Moderate Proposal | 66.6 m / 78.0 m vs 85.9 m (-9.2%)</cmt>
+    <desc>British collier (1,938 GRT, UB-91); intact upright hull with open fore/aft holds, high-relief midships bridge/boilers &amp; stem scour pit (+0.10 LL tight runner-up caveat).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.529300" lon="-7.593900">
+    <name>HMS Whitaker (K580) [GSI_98]</name>
+    <cmt>GSI_98 | Tier 2 — Moderate Proposal | 66.1 m / 46.0 m severed bow</cmt>
+    <desc>WW2 #11 — Convoy SC-159 Captain-class frigate (U-483); forward magazine detonation severed the 93 m hull ahead of bridge (stern towed to Belfast). Isolated 46.0 m high-relief bow section on flat Malin Head shelf (wide-view INFOMAR preview caveat).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.512100" lon="-8.813200">
+    <name>HMS Marmora [GSI_540]</name>
+    <cmt>GSI_540 | Confirmed Control | 110–122 m / 148.0 m vs 153.1 m (-3.3%)</cmt>
+    <desc>BLIND DIVER VALIDATION #2 — 10,509 GRT P&amp;O Armed Merchant Cruiser (UB-64) blindly matched from INFOMAR UNKNOWN_CV2103_GSI540; colossal intact 148 m liner hull in 120 m water.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.605400" lon="-8.199800">
+    <name>HMT Morococala [GSI_328]</name>
+    <cmt>GSI_328 | Tier 1 — Strong Proposal | 75.8 m / 26.3 m × 4.4 m</cmt>
+    <desc>Royal Navy hired steam trawler (265 GRT); crisp upright trawler silhouette with proud crimson aft wheelhouse/boiler casing &amp; long tapered foredeck.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.169200" lon="-8.561600">
+    <name>ST Bass Rock [GSI_475]</name>
+    <cmt>GSI_475 | Tier 2 — Moderate Proposal | 99.9 m / 33.0 m × 8.5 m (-8.3%)</cmt>
+    <desc>WW2 #12 — British steam trawler (169 GRT, Luftwaffe off Kinsale); intact ~33 m hull with prominent central red boiler/wheelhouse peak on flat seabed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.708000" lon="-7.828400">
+    <name>SS Lodes [GSI_333]</name>
+    <cmt>GSI_333 | Tier 1 — Strong Proposal | 73.1 m / 35.2 m × 6.3 m</cmt>
+    <desc>British steam coaster (396 GRT); classic aft-engine coaster signature with proud red/yellow aft machinery block &amp; partially sand-buried forebody.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.777900" lon="-5.641200">
+    <name>SS Normandiet [GSI_595]</name>
+    <cmt>GSI_595 | Tier 2 — Moderate Proposal | 79.6 m / 77.0 m vs 84.4 m (-8.8%)</cmt>
+    <desc>British cargo steamer (1,843 GRT, U-91); intact ~77 m upright steel hull aligned N–S with dual sediment scour tails on 2024 COR2418 multibeam.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.723900" lon="-7.834300">
+    <name>HMS Arca / SS Arca [GSI_52]</name>
+    <cmt>GSI_52 | Tier 2 — Moderate Proposal | 90.0 m / 106.0 m vs 117.4 m (-9.7%)</cmt>
+    <desc>Admiralty-requisitioned benzine tanker (4,839 GRT, U-118); 106 m 3D grid with proud central/aft machinery mound &amp; collapsed tank sections.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.567200" lon="-10.829100">
+    <name>SS Manchester Inventor [GSI_121]</name>
+    <cmt>GSI_121 | Tier 1 — Strong Proposal | 159.5 m / 98.0 m vs 111.1 m (-11.8%)</cmt>
+    <desc>British cargo steamer (4,112 GRT, U-57); deep-water 3D grid confirming 98 m steel steamer with proud red-orange midships engine/boiler block.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.075600" lon="-6.242800">
+    <name>SS Copeland [GSI_210]</name>
+    <cmt>GSI_210 | Tier 3 — Exploratory Hypothesis | 71.6 m / 70.0 m vs 72.6 m (-3.6%)</cmt>
+    <desc>British cargo steamer (1,184 GRT, U-57); intact upright hull with red aft/midships machinery block, bow scour pit &amp; sweeping tidal sand ribbons.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.086400" lon="-9.641800">
+    <name>SV Eugène Pergeline [GSI_546]</name>
+    <cmt>GSI_546 | Tier 3 — Exploratory Hypothesis | 112.5 m / 75.0 m vs 83.0 m (-9.6%)</cmt>
+    <desc>French 3-masted steel barque (2,203 GRT, U-54); completely hollow open-hold sailing hull with crisp gunwales &amp; zero midships boilers or engine house.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.301100" lon="-8.707000">
+    <name>SV Mabella [GSI_515]</name>
+    <cmt>GSI_515 | Tier 3 — Exploratory Hypothesis | 94.1 m / 66.0 m vs 81.1 m (-18.6%)</cmt>
+    <desc>Norwegian 3-masted steel barque (1,637 GRT, UC-43); low-relief (~2.5 m) sailing hull lacking central boiler stack, with forecastle &amp; poop end-peaks only.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.846800" lon="-8.291800">
+    <name>SS Betty [GSI_18]</name>
+    <cmt>GSI_18 | Tier 3 — Exploratory Hypothesis | 155.2 m / 69.0 m × 20.0 m</cmt>
+    <desc>WW2 #13 — Deep-water 3D grid showing broken 69 m British steel freighter with two elevated hull sections separated by a breakup trough.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.672900" lon="-8.739300">
+    <name>MV Italia [GSI_506]</name>
+    <cmt>GSI_506 | Tier 3 — Exploratory Hypothesis | 103.3 m / 150.0 m × 25.0 m</cmt>
+    <desc>WW2 #14 — Convoy HX-47 9,973 GRT Norwegian motor tanker (U-38), re-attributed after Batch 10 red-team rejection on GSI_538; colossal 150 m hull with towering crimson engines-aft superstructure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.796000" lon="-6.489800">
+    <name>SS Brika [GSI_436]</name>
+    <cmt>GSI_436 | Tier 1 — Strong Proposal | 55.0 m / 120.0 m vs 105.6 m</cmt>
+    <desc>British cargo steamer (3,549 GRT, UC-47); four unmistakable orange-red cylindrical Scotch boilers dead-center in hull with deep blue bow scour crater.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.665500" lon="-6.733000">
+    <name>SS Centurion [GSI_413]</name>
+    <cmt>GSI_413 | Tier 2 — Moderate Proposal | 62.5 m / 87.0 m vs 84.2 m (+3.3%)</cmt>
+    <desc>British cargo steamer (1,828 GRT) sunk by U-20 just 24 hours before RMS Lusitania; high-relief vertical steel hull wall with twin proud orange cylindrical boilers.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.813300" lon="-5.878900">
+    <name>SS Saint Marcouf [GSI_315]</name>
+    <cmt>GSI_315 | Tier 3 — Exploratory Hypothesis | 34.4 m / 67.8 m vs 71.1 m (-4.6%)</cmt>
+    <desc>French cargo steamer (1,117 GRT, UC-75); intact upright steel steamer flanked by twin deep-blue tidal scour trenches across seabed sandwaves.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.270600" lon="-6.067100">
+    <name>SS Pilar de Larrinaga [GSI_201]</name>
+    <cmt>GSI_201 | Tier 3 — Exploratory Hypothesis | 64.4 m / 98.0 m vs 111.3 m (-11.9%)</cmt>
+    <desc>British cargo steamer (4,136 GRT, UC-65); intact upright steel steamer slicing cleanly across golden sandwaves with crimson midships superstructure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.359100" lon="-5.791000">
+    <name>SS Prins Frederik Hendrik [GSI_204]</name>
+    <cmt>GSI_204 | Tier 3 — Exploratory Hypothesis | 88.5 m / 85.0 m × 18.0 m</cmt>
+    <desc>WW2 #15 — Dutch cargo ship (built 1936, sunk 1941); high-relief upright/heeled steel freighter in deep blue sandwaves with detached bow debris field.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.959000" lon="-10.346700">
+    <name>SV Spartan [GSI_665]</name>
+    <cmt>GSI_665 | Tier 3 — Exploratory Hypothesis | 122.5 m / 62.4 m vs 84.0 m (-25.7%)</cmt>
+    <desc>Red-Team Re-Attribution #4 (freed from GSI_664 -&gt; WW2 SS Bissen) — Norwegian steel barque (2,287 GRT, U-61) on 2025 RV Tom Crean survey; broken, completely hollow open-hold sailing hull with port/starboard gunwales, zero midships boilers, and a detached end section.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.797300" lon="-6.649700">
+    <name>SS Cairo [GSI_434]</name>
+    <cmt>GSI_434 | Tier 2 — Moderate Proposal | 63.8 m / 83.0 m vs 81.6 m (+1.7%)</cmt>
+    <desc>British cargo steamer (1,671 GRT, sunk by U-24); museum-grade intact steel steamer displaying a glowing crimson midships bridge/boiler house, crisp fore/aft holds, raised forecastle, and a stern scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.256400" lon="-6.053900">
+    <name>SS Glenby [GSI_322]</name>
+    <cmt>GSI_322 | Tier 3 — Exploratory Hypothesis | 62.4 m / 90.0 m vs 89.6 m (+0.4%)</cmt>
+    <desc>British collier (2,196 GRT, sunk by U-38); high-relief upright steel collier perched across a submarine sandbank crest with a deep western scour bowl and near-exact (+0.4%) length match.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.481000" lon="-5.681600">
+    <name>SS The Marquis [GSI_263]</name>
+    <cmt>GSI_263 | Tier 1 — Strong Proposal | 66.1 m / 35.0 m vs 48.9 m (-28.4%)</cmt>
+    <desc>British steam coaster (373 GRT, sunk by UC-75); clean isolated N–S coaster hull resting on flat seabed flanked by crisp dual tidal scour tails.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.962300" lon="-7.311900">
+    <name>SS Sandsend [GSI_339]</name>
+    <cmt>GSI_339 | Tier 2 — Moderate Proposal | 49.9 m / 106.0 m vs 108.2 m (-2.0%)</cmt>
+    <desc>British collier (3,814 GRT, sunk by UC-48); museum-grade upright steel collier with glowing crimson stern peak, midships bridge/boiler house, open cargo holds, and twin deep-blue tidal scour pits.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.100200" lon="-5.893100">
+    <name>SS Alu Mendi [GSI_428]</name>
+    <cmt>GSI_428 | Tier 1 — Strong Proposal | 83.4 m / 70.0 m intact + collapsed stern</cmt>
+    <desc>Spanish cargo steamer (2,104 GRT, sunk by UC-65); ultra-HD multibeam showing upright steel hull with glowing red midships bulkhead, crisp rectangular holds, raised forecastle, and collapsed stern debris plume.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.741000" lon="-7.303000">
+    <name>HMS D6 [GSI_66]</name>
+    <cmt>GSI_66 | Tier 2 — Moderate Proposal | 60.5 m / 56.0 m × 4.5 m (12.4:1 AR)</cmt>
+    <desc>Royal Navy D-class submarine (torpedoed on surface by UB-73, 24 lost); unmistakable needle-thin cylindrical pressure hull with distinct central red conning tower peak and detached end section.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.700400" lon="-7.316100">
+    <name>FV Barnsley [GSI_70]</name>
+    <cmt>GSI_70 | Tier 2 — Moderate Proposal | 59.3 m / 33.0 m vs 32.8 m (+0.6%)</cmt>
+    <desc>British steam trawler (144 GRT, scuttled with explosives by U-78); compact blasted trawler boiler peak and scattered hull sections on flat Donegal shelf.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.128100" lon="-5.709200">
+    <name>SS Tweed [GSI_469]</name>
+    <cmt>GSI_469 | Tier 1 — Strong Proposal | 84.8 m / 94.0 m vs 83.4 m (+12.7%)</cmt>
+    <desc>British cargo steamer (1,777 GRT, torpedoed by UC-75); razor-sharp intact upright glowing crimson-orange steel hull on flat St George's Channel floor.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.940600" lon="-10.783200">
+    <name>SS Eika [GSI_663]</name>
+    <cmt>GSI_663 | Tier 1 — Strong Proposal | 145.9 m / 110.6 m broken-hull footprint</cmt>
+    <desc>Norwegian cargo ship (torpedoed by U-51, 16/18 lost; archival record confirms she broke in two); unmistakable broken-in-two steel steamer (bright red-orange proud intact half + detached green collapsed half).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.086800" lon="-6.202000">
+    <name>SS Amiral Zede [GSI_464]</name>
+    <cmt>GSI_464 | Tier 1 — Strong Proposal | 58.4 m / 160.0 m vs 126.2 m (+26.8% w/ debris)</cmt>
+    <desc>French cargo liner (5,980 GRT, torpedoed by UC-77); massive intact/heeled steel hull with glowing crimson stern/superstructure, midships torpedo breach, and long green forward hull.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.377700" lon="-5.156900">
+    <name>SS Afton [GSI_151]</name>
+    <cmt>GSI_151 | Tier 3 — Exploratory Hypothesis | 73.9 m / 79.0 m vs 72.0 m (+9.7%)</cmt>
+    <desc>British passenger steamer (1,156 GRT, scuttled by UC-65); textbook high-relief upright 3D steel steamer with glowing crimson midships superstructure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.467900" lon="-5.263400">
+    <name>SS Olivia [GSI_188]</name>
+    <cmt>GSI_188 | Tier 2 — Moderate Proposal | 84.5 m / 37.0 m vs 42.2 m (-12.3%)</cmt>
+    <desc>British steam coaster (242 GRT, scuttled by UC-65); crisp compact upright 3D steel coaster hull with warm central engine/bridge peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.488000" lon="-7.862000">
+    <name>SV Cooroy [GSI_468]</name>
+    <cmt>GSI_468 | Tier 1 — Strong Proposal | 76.8 m / 95.9 m vs 86.1 m (+11.4%)</cmt>
+    <desc>Commonwealth of Australia 4-masted steel barque (2,470 GRT, torpedoed by UC-75, 7 RN guards lost); sleek uniform-height flush-deck sailing hull (no boiler house) with detached torpedoed stern.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.170900" lon="-7.158200">
+    <name>SS Leo [GSI_447]</name>
+    <cmt>GSI_447 | Tier 2 — Moderate Proposal | 89.4 m / 54.5 × 14.8 m intact hull</cmt>
+    <desc>Tanker/steamer sunk by U-20 in St George's Channel; crisp intact upright 3D steel hull resting cleanly across sandwaves with a sharp crimson midships engine/bridge peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.322700" lon="-11.076100">
+    <name>SV Superb [GSI_236]</name>
+    <cmt>GSI_236 | Tier 2 — Moderate Proposal | 185.3 m / 48.0 m vs 50.9 m (-5.7%)</cmt>
+    <desc>489 GRT barque sunk by U-34 50 nmi W of Fastnet Rock; clean compact upright hull standing proud on the deep 185.3 m Atlantic continental shelf edge with zero nearby losses.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.863400" lon="-7.380900">
+    <name>SS Falkland [GSI_345]</name>
+    <cmt>GSI_345 | Tier 3 — Exploratory Hypothesis | 61.2 m / 125.0 m vs 117.7 m (+6.2%)</cmt>
+    <desc>Norwegian cargo ship (4,877 GRT, torpedoed by U-55 off Mine Head, Co. Waterford, 10 lost); stunning 3D capsized steel hull with glowing crimson keel and detached bow/stern sections.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.905700" lon="-9.690300">
+    <name>SV Eudora [GSI_674]</name>
+    <cmt>GSI_674 | Tier 3 — Exploratory Hypothesis | 112.0 m / 81.05 m vs 80.3 m (+0.9%)</cmt>
+    <desc>Liverpool 4-masted steel barque (1,991 GRT, built 1888, shelled by UC-33); sleek low-profile steel sailing hull (no boiler house) sitting 0.95 nm from the archival 50°54'N 09°40'W fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.851300" lon="-7.358400">
+    <name>SS Greta [GSI_344]</name>
+    <cmt>GSI_344 | Tier 2 — Moderate Proposal | 64.4 m / 42.0 m vs 45.2 m (-7.1%)</cmt>
+    <desc>297 GRT steam coaster shelled by UC-48 11 nmi SE of Mine Head; razor-sharp 3D intact crimson steel hull with trailing bow/stern debris on a flat seabed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.516900" lon="-8.766900">
+    <name>SS Tritonia [GSI_81]</name>
+    <cmt>GSI_81 | Tier 3 — Exploratory Hypothesis | 95.0 m / 94.0 m vs 114.1 m</cmt>
+    <desc>4,445 GRT cargo steamer mined 22 nmi NW of Tory Island; classic high-relief 3D steel steamer with glowing crimson midships engine/bridge peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.762000" lon="-8.182500">
+    <name>FV Lucy [GSI_36]</name>
+    <cmt>GSI_36 | Tier 3 — Exploratory Hypothesis | 108.8 m / 48.0 m vs 40.9 m</cmt>
+    <desc>280 GRT steam trawler shelled by U-45 40 nmi NW by W of Inistrahull; compact upright 3D steel hull with glowing orange-red central engine/wheelhouse peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.541300" lon="-9.491100">
+    <name>SS Humber Arm [GSI_541]</name>
+    <cmt>GSI_541 | Tier 2 — Moderate Proposal | 90.1 m · 136.0 × 18.0 m vs ~135 × 17.2 m</cmt>
+    <desc>British Convoy HX-53 liner (5,758 GRT, U-99 Kretschmer); museum-grade upright 3D hull standing 15 m proud with towering midships bridge, 0 competing losses.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.128500" lon="-5.846600">
+    <name>SS Havna [GSI_149]</name>
+    <cmt>GSI_149 | Tier 2 — Moderate Proposal | 92.6 m · 67.0 vs 71.8 m (-6.7%)</cmt>
+    <desc>Norwegian cargo steamer (1,150 GRT, UB-65); ultra-HD upright steel hull with two distinct circular open cargo holds and twin lateral scour troughs.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.002500" lon="-5.650600">
+    <name>SS Boscawen [GSI_293]</name>
+    <cmt>GSI_293 | Tier 1 — Strong Proposal | 58.0 m · 81.0 vs 85.8 m (-5.6%)</cmt>
+    <desc>British collier (1,936 GRT, UB-92); crisp 3D broken-in-two steamer hull re-attributed cleanly after Batch 1 archival rejection of SS Janvold.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.728800" lon="-8.346400">
+    <name>SS Dunsley [GSI_534]</name>
+    <cmt>GSI_534 | Tier 1 — Strong Proposal | 103.9 m · 71.0 × 17.0 m (16.0 m beam; partial)</cmt>
+    <desc>British steamer (4,930 GRT, U-24; SS Arabic Crisis catalyst); 17.0 m beam matches archival 16.0 m with collapsed/truncated 71 m hull section, 0 rivals, U-24 patrol-linked.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.377300" lon="-5.423900">
+    <name>SS Cresswell [GSI_519]</name>
+    <cmt>GSI_519 | Tier 2 — Moderate Proposal | 81.6 m · 120.0 × 20.0 m (hull+scour vs 97.7 m BP)</cmt>
+    <desc>British cargo steamer (2,829 GRT, U-46); razor-sharp intact steel freighter flanked by twin deep tidal scour troughs, 0.61 nm from archival fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.355600" lon="-9.484900">
+    <name>SS Pearlmoor [GSI_166]</name>
+    <cmt>GSI_166 | Tier 2 — Moderate Proposal | 143.3 m · 80.0 × 18.5 m (partial/buried)</cmt>
+    <desc>British Convoy SL 38 straggler (4,581 GRT, U-62); coherent deep-water 3D steamer hull with prominent crimson midships superstructure/engine peak off Donegal.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.892000" lon="-6.520200">
+    <name>SV Violet [GSI_570]</name>
+    <cmt>GSI_570 | Tier 2 — Moderate Proposal | 66.9 m · 26.0 × 7.0 m vs 35.2 m</cmt>
+    <desc>British barquentine (158 GRT, UC-51); crisp compact hull centered in an elliptical blue scour ring amid Irish Sea tidal sandwaves, patrol-linked to SS Miami.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.525700" lon="-6.891400">
+    <name>SS Meadowfield [GSI_417]</name>
+    <cmt>GSI_417 | Tier 3 — Exploratory Hypothesis | 69.8 m · 79.0 × 12.0 m</cmt>
+    <desc>British cargo steamer (2,750 GRT, U-20); upright steel hull with towering crimson mast/superstructure peak, 0 rivals &lt;6 nm, patrol-locked to SS Leo (23.6 nm, 0d).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.339500" lon="-6.671200">
+    <name>SS Ellesmere [GSI_480]</name>
+    <cmt>GSI_480 | Tier 3 — Exploratory Hypothesis | 75.2 m · 84.5 × 21.5 m</cmt>
+    <desc>British cargo steamer (1,170 GRT, U-20); ultra-HD upright hull with bright orange-red central boiler complex &amp; southern scour pit, same-day U-20 cluster with SS Leo &amp; SS Meadowfield.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.722900" lon="-7.535000">
+    <name>SS Gold Coast [GSI_379]</name>
+    <cmt>GSI_379 | Tier 2 — Moderate Proposal | 69.3 m · 84.0 × 19.0 m (collapsed vs 112.4 m)</cmt>
+    <desc>British cargo steamer (4,255 GRT, UC-47); museum-grade 3D multibeam showing three blazing crimson Scotch boilers amidships inside collapsed hull with crescent bow scour.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.345900" lon="-5.782400">
+    <name>SS Ardglass [GSI_205]</name>
+    <cmt>GSI_205 | Tier 3 — Exploratory Hypothesis | 84.7 m · 40.0 × 9.5 m (beam +8.0% vs 8.8 m)</cmt>
+    <desc>British coaster (778 GRT, UC-65); crisp 2023 RV Tom Crean (TC23_05) upright coaster hull between twin lateral scour troughs, patrol-locked to SS Wychwood (19.0 nm, 0d).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.781900" lon="-7.406200">
+    <name>SS Canova [GSI_377]</name>
+    <cmt>GSI_377 | Tier 3 — Exploratory Hypothesis | 66.5 m · 128.0 × 17.0 m (+2.4% vs 125.0 m)</cmt>
+    <desc>Lamport &amp; Holt cargo liner (4,637 GRT, U-105); breathtaking 3D intact steel hull with cleanly separated stern section off Mine Head, patrol-consistent with SS Colemere.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.943200" lon="-6.241200">
+    <name>SV Jewel [GSI_432]</name>
+    <cmt>GSI_432 | Tier 3 — Exploratory Hypothesis | 75.5 m · 38.0 × 5.0 m (−3.1% vs 39.2 m)</cmt>
+    <desc>Dublin-registered wooden brigantine (195 GRT, UC-47); textbook ultra-slender flush-decked sailing hull cutting across Irish Sea sandwaves with zero boiler peaks.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.274200" lon="-9.249900">
+    <name>SS Westbury [GSI_367]</name>
+    <cmt>GSI_367 | Tier 1 — Strong Proposal | 106.6 m · 95.0 × 21.0 m (−5.8% vs 100.8 m)</cmt>
+    <desc>British collier (3,097 GRT, U-48); bold intact crimson steel hull standing proud on deep 106.6 m seabed 4.66 nm from Fastnet Rock fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.888100" lon="-6.721700">
+    <name>FV Guard [GSI_572]</name>
+    <cmt>GSI_572 | Tier 1 — Strong Proposal | 65.0 m · 28.0 × 8.0 m</cmt>
+    <desc>Brixham ketch-rigged sailing smack (38 GRT, BM280, UC-48); compact hull centered inside a dramatic bidirectional tidal scour plume, patrol-locked to SS Antony (12.6 nm, 0d).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.634200" lon="-6.866700">
+    <name>SS Falaba [GSI_228]</name>
+    <cmt>GSI_228 | Tier 3 — Exploratory Hypothesis | 74.4 m · 119.0 × 24.0 m (+2.6% vs 116.0 m)</cmt>
+    <desc>Elder Dempster passenger liner (4,806 GRT, U-28, 104 lost); first passenger liner torpedoed in WW1, upright 119 m hull with twin blazing crimson midships boilers.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.758400" lon="-9.779100">
+    <name>SS Dalbeattie [GSI_552]</name>
+    <cmt>GSI_552 | Tier 3 — Exploratory Hypothesis | 115.1 m · 70.0 × 18.0 m (−4.2% vs 73.1 m)</cmt>
+    <desc>Norwegian cargo steamer (1,327 GRT, U-60); crisp deep-water 3D hull with central engine peak, 0 rivals &lt;6 nm, patrol-locked to SS Iolo (12.7 nm, 0d).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.924300" lon="-10.778200">
+    <name>SS Trafalgar [GSI_611]</name>
+    <cmt>GSI_611 | Tier 3 — Exploratory Hypothesis | 157.0 m · 102.0 × 26.0 m (−11.5% vs 115.2 m)</cmt>
+    <desc>Glasgow cargo steamer (4,572 GRT, U-38 Max Valentiner, Chilean nitrates); 2024 RV Tom Crean (TC24_01) deep-shelf scan of razor-sharp intact steel hull.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.895800" lon="-7.097900">
+    <name>SS Artist [GSI_221]</name>
+    <cmt>GSI_221 | Tier 3 — Exploratory Hypothesis | 68.6 m · 90.0 × 19.0 m (−14.9% vs 105.8 m)</cmt>
+    <desc>British collier (3,570 GRT, U-55, 35 crew lost); crisp 3D collier profile with towering crimson end block and twin midships boiler peaks.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.895700" lon="-8.582100">
+    <name>ST Sulby [GSI_13]</name>
+    <cmt>GSI_13 | Tier 3 — Exploratory Hypothesis | 122.4 m · 43.0 × 9.0 m (+8.3% vs 39.7 m)</cmt>
+    <desc>Fleetwood steam trawler FD87 (287 GRT, U-33, 5 crew lost); crisp deep-water 3D trawler hull off Donegal with intact raised superstructure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.578100" lon="-8.400800">
+    <name>ST Sea Sweeper [GSI_72]</name>
+    <cmt>GSI_72 | Tier 3 — Exploratory Hypothesis | 83.6 m · 35.0 × 8.0 m (−15.7% vs 41.5 m)</cmt>
+    <desc>British steam trawler (329 GRT, U-33, 25 nm NNW Tory Island); upright 3D trawler hull with central wheelhouse peak &amp; scour depressions.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.604800" lon="-5.570100">
+    <name>SS Ladoga [GSI_197]</name>
+    <cmt>GSI_197 | Tier 3 — Exploratory Hypothesis | 84.6 m · 75.0 × 20.0 m (−12.3% vs 85.5 m)</cmt>
+    <desc>Leith cargo steamer (1,917 GRT, UB-73, 29 crew lost, iron ore cargo); coherent hull nestled between dramatic Irish Sea sandwave fields.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.484500" lon="-5.749000">
+    <name>SS Boltonhall [GSI_191]</name>
+    <cmt>GSI_191 | Tier 3 — Exploratory Hypothesis | 86.7 m · 85.0 × 17.5 m (−19.9% vs 106.1 m)</cmt>
+    <desc>British cargo steamer (3,595 GRT, UB-92, 5 crew lost); bright intact red-orange steel hull lying across twin dark scour channels.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.018300" lon="-9.838200">
+    <name>SV Thistlebank [GSI_549]</name>
+    <cmt>GSI_549 | Tier 3 — Exploratory Hypothesis | 117.1 m · 97.0 × 23.0 m</cmt>
+    <desc>Norwegian steel 4-masted barque (2,411 GRT, U-24); open-hold sailing hull with zero boiler block, 0 rivals &lt;6 nm, same-day U-24 patrol with SS Scottish Monarch.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.057400" lon="-10.732000">
+    <name>SS Evdoxia [GSI_564]</name>
+    <cmt>GSI_564 | Tier 3 — Exploratory Hypothesis | 160.2 m · 90.5 × 19.2 m (−13.8%)</cmt>
+    <desc>Greek cargo steamer (2,018 GRT, U-34, 40 nm SW Bull Rock); crisp 2022 RV Tom Crean (TC22_02) deep-shelf 3D scan of upright steamer with crimson deckhouse.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.983400" lon="-11.166200">
+    <name>SS Magog [GSI_610]</name>
+    <cmt>GSI_610 | Tier 3 — Exploratory Hypothesis | 187.8 m · 90.0 × 25.0 m (−14.3%)</cmt>
+    <desc>Canadian Convoy HX 53 cargo steamer sunk by Otto Kretschmer (U-99 1st patrol); ultra-deep 187.8 m 2024 RV Tom Crean (TC24_01) scan on flat Atlantic shelf.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.879200" lon="-6.780900">
+    <name>SS Indrani [GSI_571]</name>
+    <cmt>GSI_571 | Tier 3 — Exploratory Hypothesis | 62.3 m · 116.0 × 26.0 m (+8.9% vs 106.5 m)</cmt>
+    <desc>British cargo steamer (3,640 GRT, U-24, 36 nm SW Tuskar); same June 1915 patrol as SV Thistlebank, crisp upright hull with crimson midships boiler peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.226100" lon="-11.211000">
+    <name>SS Tamele [GSI_560]</name>
+    <cmt>GSI_560 | Tier 3 — Exploratory Hypothesis | 195.0 m · 116.0 × 21.0 m (+6.0% vs 109.4 m)</cmt>
+    <desc>Elder Dempster cargo steamer (3,932 GRT, U-87, 65 nm W×S Fastnet); deepest museum-grade 2022 RV Tom Crean (TC22_02) scan showing upright hull &amp; crimson bridge block.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.006700" lon="-6.628200">
+    <name>SS Trafford [GSI_394]</name>
+    <cmt>GSI_394 | Tier 3 — Exploratory Hypothesis | 50.9 m · 40.0 × 6.6 m (broken in two)</cmt>
+    <desc>British coaster shelled by SM U-22 (30 nm WSW Tuskar); ultra-HD 3D multibeam showing upright aft/main hull with crimson engine house and detached bow section.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.732200" lon="-8.281200">
+    <name>ST Gladys [GSI_41]</name>
+    <cmt>GSI_41 | Tier 3 — Exploratory Hypothesis | 104.2 m · 50.0 × 6.5 m (vs 40.7 m)</cmt>
+    <desc>British steam trawler (275 GRT, U-45, 40 nm NW×W Inishtrahull); crisp 3D upright trawler hull with crimson midships peak &amp; lateral scour.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.790500" lon="-8.184500">
+    <name>ST Star of the Sea [GSI_28]</name>
+    <cmt>GSI_28 | Tier 3 — Exploratory Hypothesis | 133.3 m · 31.0 × 12.0 m (−14.8% vs 36.4 m)</cmt>
+    <desc>British steam trawler (197 GRT, U-45, 43 nm NW×W Inishtrahull); compact 3D trawler hull on deep 133 m Donegal shelf.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.105300" lon="-10.914600">
+    <name>SS Bulgarian [GSI_563]</name>
+    <cmt>GSI_563 | Tier 3 — Exploratory Hypothesis | 167.2 m · 84.0 × 13.0 m (−10.5% vs 93.9 m)</cmt>
+    <desc>British cargo steamer (2,515 GRT, U-84, 50 nm W Fastnet); deep 2022 RV Tom Crean (TC22_02) scan showing intact steel cargo hull &amp; raised stern structure.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.209600" lon="-10.674400">
+    <name>SS Welbury [GSI_520]</name>
+    <cmt>GSI_520 | Tier 3 — Exploratory Hypothesis | 150.6 m · 104.0 × 32.0 m (−1.9% vs 106.0 m)</cmt>
+    <desc>British cargo steamer (3,591 GRT, U-24, 40 nm W Fastnet); razor-sharp 100 m scale-bar match confirming upright steamer hull with crimson midships bridge/engine block.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.834300" lon="-6.420400">
+    <name>SV Kangaroo [GSI_437]</name>
+    <cmt>GSI_437 | Tier 3 — Exploratory Hypothesis | 65.1 m · 29.0 × 5.5 m (+1.0% vs 28.7 m)</cmt>
+    <desc>British sailing schooner (84 GRT, UC-51, 20 nm S Tuskar Rock); textbook flush low-profile sailing hull (zero steam-boiler peak) between twin scour pits on sand waves.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.821300" lon="-7.371100">
+    <name>SS Garmoyle [GSI_343]</name>
+    <cmt>GSI_343 | Tier 3 — Exploratory Hypothesis | 65.0 m · 81.0 × 15.0 m (+10.2% vs 73.5 m)</cmt>
+    <desc>Clyde Shipping Co. steamer (1,229 GRT, U-57, 14 nm SE Mine Head); ultra-crisp 3D upright cargo hull with elevated crimson engine/deckhouse block &amp; bow scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.512400" lon="-9.700200">
+    <name>SS Nestlea [GSI_536]</name>
+    <cmt>GSI_536 | Tier 2 — Moderate Proposal | 110.2 m · 93.0 × 16.0 m (−11.4%)</cmt>
+    <desc>British Convoy SL 53S manganese ore carrier (4,274 GRT, bombed by Fw 200 I./KG 40); freed from SV Teie rejection via Pelagos v5.2 Global Re-Solve — tall ocean cargo steamer with massive crimson midships boiler/bridge block &amp; stern poop.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.924000" lon="-6.259900">
+    <name>SS Bonny [GSI_431]</name>
+    <cmt>GSI_431 | Tier 2 — Moderate Proposal | 72.5 m · 102.5 × 16.0 m (+6.5% vs 96.2 m)</cmt>
+    <desc>British cargo steamer (2,702 GRT, U-38); museum-grade HD multibeam over sand waves resolving blazing crimson midships boiler/engine house, forward holds &amp; deep bow scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.477500" lon="-11.001300">
+    <name>SS Polyxena [GSI_230]</name>
+    <cmt>GSI_230 | Tier 3 — Exploratory Hypothesis | 178.1 m · 121.0 × 22.0 m (−2.8% vs 124.5 m)</cmt>
+    <desc>Large ocean cargo steamer (5,737 GRT, U-95, off Fastnet); deep-shelf 178 m crisp 3D upright ocean steamer with elevated crimson bridge block &amp; deep lateral scour.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.091600" lon="-6.224500">
+    <name>SV Christiana Davis [GSI_463]</name>
+    <cmt>GSI_463 | Tier 1 — Strong Proposal | 64.4 m · 32.0 × 8.0 m (+10.7% vs 28.9 m)</cmt>
+    <desc>British sailing schooner (86 GRT, U-105, 8 nm SE×S Tuskar Rock); Platt-ceiling flush low-profile sailing hull resting across giant sand waves with zero steam-boiler peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.920700" lon="-9.872500">
+    <name>SS Chic [GSI_675]</name>
+    <cmt>GSI_675 | Tier 1 — Strong Proposal | 120.0 m · 96.0 × 19.0 m (−8.6%)</cmt>
+    <desc>British cargo steamer (3,037 GRT, U-22, 45 nm SW Fastnet, wood pulp); 2025 RV Tom Crean scan freed from SV Sardomene rejection showing upright steamer with blazing crimson midships boilers.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.295300" lon="-6.307400">
+    <name>SS Gertie [GSI_598]</name>
+    <cmt>GSI_598 | Tier 1 — Strong Proposal | 13.6 m · 44.0 × 6.0 m</cmt>
+    <desc>British coal coaster (370 GRT, mined 2 nm NE Tuskar Rock, Port Talbot to Waterford); freed from oversized GSI_254 rejection — exact 44 m coastal collier nestled across shallow Wexford sand waves.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.602600" lon="-7.935700">
+    <name>ST Delphine [GSI_181]</name>
+    <cmt>GSI_181 | Tier 1 — Strong Proposal | 79.6 m · 36.0 × 4.5 m (−5.5% vs 38.1 m)</cmt>
+    <desc>Fleetwood steam trawler (250 GRT, shelled by U-33 20 nm N×E Tory Island); completes U-33's Nov 1939 trawler trio alongside ST Sulby &amp; ST Sea Sweeper — crisp 3D hull with twin boiler/wheelhouse peaks.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.790900" lon="-10.839700">
+    <name>SV Lindfield [GSI_614]</name>
+    <cmt>GSI_614 | Tier 3 — Exploratory Hypothesis | 167.8 m · 62.0 × 12.0 m (−8.8%)</cmt>
+    <desc>Four-masted sailing barque (U-70, SW Fastnet, wheat cargo Portland to Queenstown); 2024 RV Tom Crean scan freed from GSI_556 exclusion showing flush hollow-interior sailing hull with zero steam-boiler peak.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.652600" lon="-8.680700">
+    <name>MV Saint Germain [GSI_56]</name>
+    <cmt>GSI_56 | Tier 2 — Moderate Proposal | 92.4 m · 60.0 × 13.0 m</cmt>
+    <desc>British Convoy HG 46 cargo motorship (1,044 GRT, torpedoed by U-137 off Donegal); freed from SS Planter &amp; GSI_47 rejections — crisp 3D upright 60 m motorship &lt;1 nm from U-137 sinking fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.421000" lon="-5.405500">
+    <name>SS Poseidon [GSI_660]</name>
+    <cmt>GSI_660 | Tier 2 — Moderate Proposal | 83.1 m · 88.2 × 31.0 m (−2.5% vs 90.5 m)</cmt>
+    <desc>Greek cargo steamer (2,589 GRT, shelled by SM UC-65, iron ore Les Falaises to Barrow); museum-grade 2025 RV Tom Crean 3D scan resolving upright hull &amp; twin crimson Blair &amp; Co. Scotch boilers.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.138300" lon="-8.664200">
+    <name>SS Dartmoor [GSI_477]</name>
+    <cmt>GSI_477 | Tier 3 — Exploratory Hypothesis | 96.2 m · 68.0 × 16.0 m exposed (vs 98.2 m)</cmt>
+    <desc>British cargo steamer (2,870 GRT, UC-50); high-resolution multibeam showing blazing crimson midships boiler/engine house and partially sand-buried forward bow.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.860100" lon="-7.265000">
+    <name>SS Santa Amalia [GSI_26]</name>
+    <cmt>GSI_26 | Tier 3 — Exploratory Hypothesis | 60.5 m · 79.0 × 19.0 m collapsed</cmt>
+    <desc>Cargo steamer (4,309 GRT, torpedoed by SM U-19); freed from SS Boka exclusion — 3D collapsed steamer with prominent crimson midships boiler/engine mound.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.208600" lon="-11.051000">
+    <name>SS Warley Pickering [GSI_561]</name>
+    <cmt>GSI_561 | Tier 3 — Exploratory Hypothesis | 176.5 m · 115.0 × 17.5 m (+2.9%)</cmt>
+    <desc>British cargo steamer (4,196 GRT, Sir Raylton Dixon 1912, torpedoed by U-60 46 nm W×N Fastnet); upright 3-island steamer with crimson amidships boilers (9.2 m relief) and detached stern.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.706700" lon="-6.755300">
+    <name>SV Snespurven [GSI_466]</name>
+    <cmt>GSI_466 | Tier 1 — Strong Proposal | 70.0 m · 67.0 × 13.0 m (−6.7%)</cmt>
+    <desc>Norwegian steel barque (1,409 GRT, shelled by U-59 25 nm SSW Tuskar Rock); freed from Batch 15 GSI_438 steamship rejection — pristine flush-decked windjammer hull with zero boilers.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.760100" lon="-10.854000">
+    <name>HMS Glenfoyle [GSI_615]</name>
+    <cmt>GSI_615 | Tier 3 — Exploratory Hypothesis | 167.6 m · 79.5 × 16.8 m</cmt>
+    <desc>Royal Navy Q-ship HMS Glenfoyle / Stonecrop (1,680 GRT ex-collier built 1913, torpedoed by U-43 SW Ireland); upright collier hull with torpedo-severed bow/stern section directly ahead.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.213000" lon="-8.506700">
+    <name>SV Lilian H. [GSI_576]</name>
+    <cmt>GSI_576 | Tier 1 — Strong Proposal | 94.2 m · 41.0 × 10.0 m</cmt>
+    <desc>British sailing schooner (467 GRT, scuttled by UB-38 15 nm SSE Old Head of Kinsale); intact flush-decked upright schooner hull with stern scour pit and zero steamship machinery.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.478600" lon="-9.876600">
+    <name>SS Pontiac [GSI_554]</name>
+    <cmt>GSI_554 | Tier 1 — Strong Proposal | 127.6 m · 59.5 × 17.4 m broken</cmt>
+    <desc>British cargo steamer (1,698 GRT, built 1879, torpedoed by U-53 Hans Rose 56 nm SW Fastnet); freed from Nestlea exclusion — 3D broken steamer with crimson machinery (7.4 m relief).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.260300" lon="-9.260300">
+    <name>SS Petsamo [GSI_383]</name>
+    <cmt>GSI_383 | Tier 1 — Strong Proposal | 99.5 m · 82.6 × 12.5 m blown stern</cmt>
+    <desc>Finnish passenger/cargo steamer (4,596 GRT, built 1936, torpedoed by U-34 10 Jul 1940); freed from SV Sunlight rejection — intact bow/midships steamer with towering crimson boilers and blown stern.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.764000" lon="-5.810500">
+    <name>SS Halberdier [GSI_291]</name>
+    <cmt>GSI_291 | Tier 1 — Strong Proposal | 69.5 m · 50.8 × 8.5 m</cmt>
+    <desc>British cargo steamer (1,049 GRT, built 1915, torpedoed by U-61 Victor Dieckmann 6 Jan 1918); 3D point-cloud scan shows upright steamer hull with dramatic 100+ m broadside tidal scour plume.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.525500" lon="-5.743300">
+    <name>SS Spenser [GSI_192]</name>
+    <cmt>GSI_192 | Tier 2 — Moderate Proposal | 69.4 m · 82.0 × 15.0 m</cmt>
+    <desc>Lamport &amp; Holt cargo steamer (4,186 GRT, built 1910, torpedoed by U-61 6 Jan 1918 St George's Channel); upright steel steamer with red-orange amidships boilers completing U-61's double sinking.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.370100" lon="-8.690300">
+    <name>SS Majoren [GSI_167]</name>
+    <cmt>GSI_167 | Tier 1 — Strong Proposal | 96.8 m · 86.0 × 18.0 m (−11.1%)</cmt>
+    <desc>Norwegian cargo steamer (2,747 GRT, sunk by U-95 NW of Bloody Foreland); freed from WW2 SS Pindos rejection — broken-in-two 3D steamer matching 96.7 m archival length (−11.1%).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.372700" lon="-6.245400">
+    <name>SS Wheatflower [GSI_596]</name>
+    <cmt>GSI_596 | Tier 1 — Strong Proposal | 21.0 m · 26.0 m upright</cmt>
+    <desc>British steam coaster (188 GRT, sunk by U-86 10 nm NW×N Tuskar Rock); freed from Batch 34 shallow barge GSI_375 — intact upright coastal hull in deep cobalt bow scour pit.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="52.793800" lon="-5.852000">
+    <name>SS Nor [GSI_316]</name>
+    <cmt>GSI_316 | Tier 1 — Strong Proposal | 40.5 m · 51.3 × 5.4 m upright</cmt>
+    <desc>Norwegian cargo steamer (1,418 GRT, built 1901, torpedoed by UB-65 Martin Schelle 15 nm off Arklow Bank); crisp upright steel steamer hull on sand seabed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.654100" lon="-7.401400">
+    <name>SS Nils Gorthon [GSI_184]</name>
+    <cmt>GSI_184 | Tier 1 — Strong Proposal | 65.1 m · 61.0 × 17.0 m broken</cmt>
+    <desc>Swedish cargo freighter (1,787 GRT, Convoy HX-62, torpedoed by U-60 Adalbert Schnee 25 nm N Malin Head); 3D broken hull with strong geomagnetic gain (+16.66 LL, 6.66 nm fix).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.444400" lon="-9.877500">
+    <name>SV Teie [GSI_555]</name>
+    <cmt>GSI_555 | Tier 2 — Moderate Proposal | 129.2 m · 57.6 × 11.8 m upright</cmt>
+    <desc>Norwegian steel barque (1,974 GRT, sunk by UC-45 Hubert Aust SW Fastnet); freed from Batch 30 SS Pontiac exclusion — textbook hollow open-hold, boilerless sailing hull with zero machinery.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.459400" lon="-8.885500">
+    <name>SS Pindos [GSI_97]</name>
+    <cmt>GSI_97 | Tier 2 — Moderate Proposal | 92.7 m · 70.0 × 17.0 m broken</cmt>
+    <desc>Greek cargo freighter (4,360 GRT, Convoy SL-40 straggler, torpedoed by U-58 25 nm WNW Tory Island); freed from GSI_167 (SS Majoren) — broken-in-two cargo steamer hull.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.597980" lon="-8.399120">
+    <name>SS Brandon [UKHO_94585]</name>
+    <cmt>UKHO_94585 | Tier 1 — Strong Proposal | 109.0 m depth · 116.5 x 23.3 m (h=7.6 m) vs 125.6 x 17.1 m</cmt>
+    <desc>Convoy OB-48 straggler; UKHO/INFOMAR CE17_01 multibeam confirms 116.5 m hull (-7.2% vs 125.6 m archival) broken in three parts with detached bow.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.387150" lon="-7.069230">
+    <name>MV Vancouver City [UKHO_11473]</name>
+    <cmt>UKHO_11473 | Tier 1 — Strong Proposal | 83.0 m depth · 135.0 x 28.5 m (h=7.3 m) vs 126.7 x 16.8 m</cmt>
+    <desc>Reardon Smith Doxford motorship carrying sugar; 0.76 nm fix (+6.6% vs 126.7 m archival); UKHO wartime log H034/39 literally records 14.9.39 sinking at 51°23'N, 07°03'W.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.414350" lon="-5.875980">
+    <name>SV Inverlogie [UKHO_11895]</name>
+    <cmt>UKHO_11895 | Tier 2 — Moderate Proposal | 86.0 m depth · 75.0 x 16.0 m (h=7.0 m) vs steel barque</cmt>
+    <desc>1893 steel barque sunk by U-70 (Otto Wünsche) 15 nm SW Smalls; +3.12 nm IGRF-14 geomagnetic gain (log BF +1.39) onto HMS Hecate/Herald 75 m seabed wreck.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.487530" lon="-6.110270">
+    <name>SS Charleston [UKHO_11696]</name>
+    <cmt>UKHO_11696 | Tier 2 — Moderate Proposal | 114.0 m depth · 75.0 x 10.7 m (h=4.5 m) vs collier (~76 m)</cmt>
+    <desc>+6.30 nm IGRF-14 gain (log BF +2.85), bridged to UB-65 (2 days before Irish Waters anchor SS Nor), and UKHO WW1SL log cites '25M SW FROM SMALLS, OR 512530N 060815W'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="48.849000" lon="-3.734670">
+    <name>SS Bjerkø [UKHO_25753]</name>
+    <cmt>UKHO_25753 | Tier 1 — Strong Proposal | 60.0 m depth · 84.7 × 12.5 m vs 84.3 × 12.5 m (276.6 × 40.9 ft)</cmt>
+    <desc>Norwegian cargo steamer (built 1912 Sir Raylton Dixon); +0.5% length / 0.0% beam match (84.7×12.5 m vs 84.3×12.5 m archival). Resolves garbled 1919/1977 French chart entry 'BZERLZO / BJERIZO'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.332720" lon="-6.860380">
+    <name>SS Colemere [UKHO_11688]</name>
+    <cmt>UKHO_11688 | Tier 2 — Moderate Proposal | 86.0 m depth · 80.0 m (h=7.0 m) vs 92.5 × 13.6 m (303.6 ft)</cmt>
+    <desc>WA Re-Attribution #1 (freed from wooden UKHO_11823): Lever Brothers West Africa freighter (+8.02 nm IGRF-14, log BF +3.75, +10.0 LL, bridged to U-105 2d from SS Canova); UKHO 30.3.45 log explicitly notes site 'GAVE OFF PALM OIL'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.965500" lon="-5.681280">
+    <name>SV William [UKHO_17290]</name>
+    <cmt>UKHO_17290 | Tier 2 — Moderate Proposal | 84.0 m depth · 40.0 m complete (h=15.0 m) vs schooner (~36 m)</cmt>
+    <desc>2.27 nm fix NNW Crackington Haven, bridged to UC-51; HMS Fawn (1980) confirms 40 m complete hull with small magnetic anomaly consistent with wooden/composite sailing schooner.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.132300" lon="-5.234800">
+    <name>SS Echunga [UKHO_21975]</name>
+    <cmt>UKHO_21975 | Tier 1 — Strong Proposal | 96.0 m depth · 118.9 × 17.1 m (0.0% beam / −8.5% len) vs 130.0 × 17.1 m (tanker, 1907)</cmt>
+    <desc>Cross-Agency Resolution &amp; Re-Attribution: UKHO unidentified log literally cites 'SANK 40M N BY E FROM USHANT (WW1SL)', matching SS Echunga's exact loss record, exact 17.1 m beam, and SHOM coordinates (49.1324°N, 5.2348°W). Consecutive U-52 patrol kill paired with SS Peerless (4–5 Sept 1917).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.150600" lon="-7.219200">
+    <name>SS Peerless [UKHO_21495]</name>
+    <cmt>UKHO_21495 | Tier 3 — Exploratory Hypothesis | 127.0 m depth · 92.99 × 25.44 m, h=7.56 m (2024 MBES)</cmt>
+    <desc>2024 MBES Verification (HI1837-H525-21495, A-2-Sea Solutions): Upright, partially intact hull with distinguishable wheelhouse just 2.71 nm from U-52's reported 49°11'N, 7°16'W loss fix (en route Lisbon to Manchester with iron ore and cork).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="48.995300" lon="-8.073100">
+    <name>SS Manistee [UKHO_25036]</name>
+    <cmt>UKHO_25036 | Tier 1 — Strong Proposal | 115.0 m depth · 107.0 × 14.0 m (+0.9% len)</cmt>
+    <desc>WA Re-Attribution #2: Red-team audit rejected solver's SS Rowena (20.3 nm away) and verified UKHO's 'POSSIBLY THE MANISTEE' note against WW1 SS Manistee (1904, sunk by U-62 at 48°57'N, 08°08'W — 3.6 nm from seabed hull; distinct from WW2 1941 HMS Manistee).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.301900" lon="-4.848200">
+    <name>SV Rupee [UKHO_12262]</name>
+    <cmt>UKHO_12262 | Tier 2 — Moderate Proposal | 57.0 m depth · 20.0 m (broken in two parts, HMS Fawn HI 41/77) vs ~19–20 m (39 GRT Brixham fishing smack)</cmt>
+    <desc>IGRF-14 + Kinematic Bridge: Shelled and sunk by U-96 10 nm N of Lundy Island (4 crew lost). 4.48 nm fix with +2.79 nm IGRF-14 magnetic improvement (log BF +1.60), kinematically bridged to U-96 (2d, 87.3 nm from SS Bedale).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.013350" lon="-8.492350">
+    <name>SV Marion Lightbody [UKHO_11390]</name>
+    <cmt>UKHO_11390 | Tier 1 — Strong Proposal | 108.0 m depth · 91.7 × 19.7 m, h=7.3 m (2019 MBES, +4.2% len) vs 88.0 × 13.0 m (4-masted steel ship, 1888)</cmt>
+    <desc>U-20 Kinematic Bridge (1d, 51.3 nm from SS Leo; one month after RMS Lusitania): Russian Empire 4-masted steel full-rigged ship (Valparaíso to Queenstown with barley); 2019 MBES confirms 91.7 m hull (+4.2% vs 88.0 m archival).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.854080" lon="-6.976890">
+    <name>SV Pera [UKHO_16163]</name>
+    <cmt>UKHO_16163 | Tier 2 — Moderate Proposal | 99.0 m depth · 75.0 × 28.0 m, h=2.1 m (−4.1% len)</cmt>
+    <desc>Finnish steel full-rigged ship (Mariehamn; Rosario to Swansea with maize) scuttled by U-70 (Otto Wünsche) in St. George's Channel; HMS Roebuck survey confirms 75.0 m hull (−4.1% vs 78.23 m archival) just 1.57 nm from reported fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.769170" lon="-6.200000">
+    <name>SS Indian City [UKHO_21795]</name>
+    <cmt>UKHO_21795 | Tier 2 — Moderate Proposal | 92.0 m depth · 102.1 × 11.9 m (−3.7% len)</cmt>
+    <desc>Reardon Smith steamer sunk by U-29 (Otto Weddigen) carrying cotton &amp; spelter (Galveston to Le Havre); 1.49 nm fix, +3.00 nm IGRF-14 gain, and UKHO WW1SL log literally cites 'SUNK 12.5M SE BY S FROM BISHOP ROCK'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.866670" lon="-3.699170">
+    <name>SS Auguste Conseil [UKHO_23061]</name>
+    <cmt>UKHO_23061 | Tier 3 — Exploratory Hypothesis | 71.0 m depth · 82.0 × 17.0 m, h=4.8 m (−10.9% len)</cmt>
+    <desc>Paired U-29 Patrol Kill (1 day before SS Indian City): French coal carrier (Cardiff to Le Havre) torpedoed 22 nm S of Start Point; 2.42 nm from reported fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.396940" lon="-3.884440">
+    <name>SS J. N. Madvig [UKHO_22999]</name>
+    <cmt>UKHO_22999 | Tier 2 — Moderate Proposal | 86.0 m depth · 89.0 m, h=8.0 m (+5.9% len)</cmt>
+    <desc>Danish cargo steamer (Tyne to Civitavecchia with coal) sunk by UB-18 (Otto Steinbrinck); French hydrographic survey confirms 89 m hull standing 8 m proud, 4.02 nm from reported fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.616670" lon="-6.887780">
+    <name>FV Hirose [UKHO_21742]</name>
+    <cmt>UKHO_21742 | Tier 2 — Moderate Proposal | 115.0 m depth · 48.0 × 20.0 m, h=8.9 m (+12.1% len) vs ~42.8 m est. (274 GRT steam trawler)</cmt>
+    <desc>Strong IGRF-14 Rotation (+8.72 nm, log BF +3.53): British steam trawler scuttled by U-34 32 nm W of Isles of Scilly; 1989 Syledis/Hyperfix survey confirms 48 m hull standing 8.9 m proud.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.733330" lon="-5.451390">
+    <name>SS The President [UKHO_22251]</name>
+    <cmt>UKHO_22251 | Tier 3 — Exploratory Hypothesis | 86.0 m depth · 56.9 × 15.5 m, h=8.4 m (0.0% len) vs ~56.9 m est. (647 GRT British coaster)</cmt>
+    <desc>British coaster carrying coal tar pitch (Clyde to Saint-Malo) scuttled by U-24 14 nm S by W of The Lizard; 0.0% length error and UKHO DODS log literally cites 'SANK ABOUT 17 MILES SW OF THE LIZARD'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.345100" lon="-3.495220">
+    <name>FV Rion [UKHO_79855]</name>
+    <cmt>UKHO_79855 | Tier 3 — Exploratory Hypothesis | 41.0 m depth · 26.0–27.8 × 5.0–6.4 m, intact upright (2013 MBES) vs ~20–24 m (39 GRT British fishing smack)</cmt>
+    <desc>UB-35 Kinematic Bridge (2d, 16.3 nm from SS Wreathier): Captured and scuttled by explosives 8 nm NE of Start Point; 2013 MBES confirms intact, upright fishing vessel 1.75 nm from fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.633200" lon="-4.929170">
+    <name>HMD Carberry King [UKHO_22958]</name>
+    <cmt>UKHO_22958 | Tier 2 — Moderate Proposal | 86.0 m depth · 26.0 m, h=1.1 m (−3.7% len, HMS Bulldog) vs ~27.0 m est. (WW1 steam drifter)</cmt>
+    <desc>IGRF-14 Magnetic Rotation (+2.99 nm, log BF +2.26): Drifter scuttled by UC-75 14 nm S of The Lizard; HMS Bulldog (HI 497) confirms 26.0 m broken hull (−3.7% vs drifter prior).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="48.947300" lon="-4.124600">
+    <name>SS Barbro [UKHO_25422]</name>
+    <cmt>UKHO_25422 | Tier 3 — Exploratory Hypothesis | 87.0 m depth · 87.5 × 11.6 m (French survey K6847/12)</cmt>
+    <desc>WA Re-Attribution #3 (freed from SS Fremona): UKHO 1917 Wreck Chart VI literally labels UKHO_25422 as 'M014030 1917 BARBRO IN 485700N, 041000W', matching UC-48's reported 48°55'N, 04°14'W sinking.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="48.958600" lon="-4.175300">
+    <name>SS Fremona [UKHO_25420]</name>
+    <cmt>UKHO_25420 | Tier 3 — Exploratory Hypothesis | 85.0 m depth · 73.8 × 10.1 m (French survey K6847/10) vs ~95.0 m est. (2,922 GRT cargo steamer)</cmt>
+    <desc>Paired Re-Attribution next to SS Barbro: Torpedoed by UC-47 10 nm N by W of Île de Batz (48°55'N, 4°11'W); seabed wreck lies 2.54 nm from reported fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.490500" lon="-8.324000">
+    <name>SS East Wales [UKHO_11417]</name>
+    <cmt>UKHO_11417 | Tier 3 — Exploratory Hypothesis | 86.0 m depth · 106.7 × 15.2 m (+0.7% len)</cmt>
+    <desc>WA Re-Attribution #4 (freed from SS Pegu): Shelled and sunk by U-57 off Daunts Rock/Kinsale Head; +0.7% length match and UKHO WW1SL log cites '10M SE HALF S FROM KINSALE HEAD ... GAVE OFF OIL'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.029700" lon="-7.207200">
+    <name>SV Fiery Cross [UKHO_21482]</name>
+    <cmt>UKHO_21482 | Tier 3 — Exploratory Hypothesis | 133.0 m depth · 79.74 × 20.37 m, h=7.94 m (2024 MBES, +7.5% len)</cmt>
+    <desc>2024 MBES &amp; U-39 Kinematic Bridge: Norwegian iron-hulled barque (Philadelphia to Le Havre with lubricating oil) scuttled by U-39 70 nm WSW of Scillies; +7.5% length match on 2024 multibeam.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.936100" lon="-6.496200">
+    <name>SV Crown of India [UKHO_16117]</name>
+    <cmt>UKHO_16117 | Tier 3 — Exploratory Hypothesis | 94.0 m depth · 80.0 m DCS3 / 12.87 m beam, h=8.38–9.0 m (−5.1% len / +2.1% beam)</cmt>
+    <desc>British 4-masted iron barque (Barry to Pernambuco with coal) shelled and sunk by U-35 70 nm WSW of St. Ann's Head (50°55'N, 6°35'W); 3.51 nm fix with −5.1% length and +2.1% beam agreement.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.590400" lon="-6.613900">
+    <name>FV Delta B [UKHO_21924]</name>
+    <cmt>UKHO_21924 | Tier 3 — Exploratory Hypothesis | 107.0 m depth · 45.0 × 12.0 m, h=5.5 m (intact, HI 465)</cmt>
+    <desc>Same-Day U-34 Patrol Pair with FV Hirose (2 June 1915): Shelled and sunk 12 nm SSW of Isles of Scilly; HI 465 survey confirms intact 45 m hull 6.38 nm from reported fix.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.538400" lon="-6.584800">
+    <name>HMD George Baker [UKHO_16049]</name>
+    <cmt>UKHO_16049 | Tier 2 — Moderate Proposal | 95.0 m depth · 20.0 × 9.0 m, h=2.0 m (2012 CEFAS MBES remains)</cmt>
+    <desc>British drifter shelled and sunk by U-38 (Max Valentiner) 45 nm N of Bishop Rock; P = 0.641 (+3.96 LL) onto 2012 CEFAS multibeam seabed remains.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.925500" lon="-6.502300">
+    <name>SV Bellglade [UKHO_83392]</name>
+    <cmt>UKHO_83392 | Tier 2 — Moderate Proposal | 95.0 m depth · 78.42 × 17.33 m (h=5.6 m, 2013 CEFAS MBES)</cmt>
+    <desc>3.12 nm from 50°55'N, 6°35'W; paired same-day U-35 kill (0.7 nm) with SV Crown of India; Norwegian archival loss confirmed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.282800" lon="-8.408500">
+    <name>FV Kilgarran Castle [UKHO_11456]</name>
+    <cmt>UKHO_11456 | Tier 2 — Moderate Proposal | 95.0 m depth · 20.0 × 6.0 m (intact, moderate mag, HMS Roebuck HI 598) vs Fishing trawler</cmt>
+    <desc>7.72 nm from 51°21'N, 8°35'W; RN War Diary confirms bombed 25 nm SW of Kinsale Head.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.780000" lon="-4.333300">
+    <name>SV Eliza Anne [UKHO_83263]</name>
+    <cmt>UKHO_83263 | Tier 2 — Moderate Proposal | 75.0 m depth · LOA 22.0 m (ETRS89 Fleet Notice) vs 36 t British ketch (~22–26 m)</cmt>
+    <desc>9.16 nm from 33 nm SxW Eddystone bearing; LOA 22.0 m matches 36 t ketch prior.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.888000" lon="-3.522000">
+    <name>SV Mizpah [UKHO_64731]</name>
+    <cmt>UKHO_64731 | Tier 2 — Moderate Proposal | 67.0 m depth · 22.0 × 6.0 m (h=2.3 m + 20 m debris, Gardline HI 1059 MBES) vs 57 GRT British ketch (~21–22 × 6 m)</cmt>
+    <desc>8.43 nm from 49°47'N, 3°40'W; UB-18 bridged; exact MBES hull match for 57 GRT ketch (replaces rejected oversize UKHO_23055).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.224200" lon="-6.816700">
+    <name>SV Elizabeth Eleanor [UKHO_11826]</name>
+    <cmt>UKHO_11826 | Tier 2 — Moderate Proposal | 88.2 m depth · 27.0 × 8.0 m (h=2.9 m, intact/partially buried, 2018 CV18_01 MBES)</cmt>
+    <desc>Shelled by U-70 (Otto Wünsche) 77 nm NWxW of Trevose Head en route Gibraltar–Bristol with iron ore; +13.26 nm IGRF-14 magnetic bearing gain (5.00 nm fix).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.952000" lon="-4.642200">
+    <name>HMT Carew Castle [UKHO_17853]</name>
+    <cmt>UKHO_17853 | Tier 2 — Moderate Proposal | 32.5 m depth · 24.7 × 13.4 m (h=0.9 m, mine-shattered hull/debris, Fugro HI 1157 MBES)</cmt>
+    <desc>UKHO file explicitly cites 'SUNK 6M SW FROM HARTLAND POINT (WW1SL)'; 1.83 nm fix; shattered 24.7 m section consistent with mine loss.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.717400" lon="-0.546700">
+    <name>HMS Computator [UKHO_24278]</name>
+    <cmt>UKHO_24278 | Tier 2 — Moderate Proposal | 34.0 m depth · 40.0 × 10.0 m (h=5.7 m, French Survey 14590407)</cmt>
+    <desc>2.92 nm from 49°42'N, 0°37'W in Seine Bay; depth (34 m) and upright 40 m hull match archival Castle-class trawler loss.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.214700" lon="0.594100">
+    <name>SS Netta [UKHO_20293]</name>
+    <cmt>UKHO_20293 | Tier 2 — Moderate Proposal | 34.0 m depth · 40.0 m (h=5.0 m, GPO DCS3 survey K6503/5)</cmt>
+    <desc>+8.56 nm IGRF-14 geomagnetic gain (2.37 nm fix from Cap d'Antifer bearing); UKHO file cites 'SUNK 20M N OF ST VALERY EN CAUX (BMVS)'.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.245500" lon="0.596700">
+    <name>SV Ezel [UKHO_20719]</name>
+    <cmt>UKHO_20719 | Tier 2 — Moderate Proposal | 48.0 m depth · 30.0 m / 100 ft (h=4.3 m / 14 ft) vs British wooden schooner (1873, ~30–36 m)</cmt>
+    <desc>1.74 nm from 50°13'N, 0°36'E; UC-51 bridged (0d, 16.1 nm from Laura); exact 30 m schooner dimensions.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.142900" lon="1.309200">
+    <name>SS Elorn [UKHO_21308]</name>
+    <cmt>UKHO_21308 | Tier 1 — Strong Proposal | 15.0 m depth · 35.0 m + 15.0 m broken hull (50 m total, small mag, French 1998 survey) vs French steam coaster (~48 m)</cmt>
+    <desc>4.26 nm from 50°11'N, 1°24'E (6 nm NNE Le Tréport); UC-65 bridged; two-part 50 m hull matches shelled coaster.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.046600" lon="-0.579500">
+    <name>SS Emlynverne [UKHO_19742]</name>
+    <cmt>UKHO_19742 | Tier 2 — Moderate Proposal | 49.0 m depth · 54.9 × 9.1 m (h=1.6 m, French magnetometer &amp; E/S survey)</cmt>
+    <desc>Channel Re-Attribution #1 (formerly U-741 error / tentative 'Pearl'); UKHO cites WW1SL 41 nm S 0.25 E of Nab; UB-18 bridged; exact 54.9 × 9.1 m hull match.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.459200" lon="0.879500">
+    <name>SS Madali [UKHO_20325]</name>
+    <cmt>UKHO_20325 | Tier 2 — Moderate Proposal | 32.0 m depth · 90.0 × 10.0 m (dived cargo vessel broken in 4 sections, FR 21600170)</cmt>
+    <desc>9.08 nm from MTB night attack fix off Berck-sur-Mer (50°22'N, 1°04'E); French diver confirmation of 90 m cargo vessel broken into 4 sections.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.420600" lon="1.992200">
+    <name>SS Amor [UKHO_13929]</name>
+    <cmt>UKHO_13929 | Tier 3 — Exploratory Hypothesis | 39.0 m depth · 83.0–92.0 × 10.0–14.0 m (h=8.5 m, strong mag, OSAE HI 1159 MBES)</cmt>
+    <desc>6.06 nm from 51°24'N, 2°09'E (Westhinder); intact cargo ship with bow damage and strong magnetic anomaly; listed 'Not found' in Dutch MaSS registry.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.394700" lon="0.389000">
+    <name>SV Princess May [UKHO_20308]</name>
+    <cmt>UKHO_20308 | Tier 2 — Moderate Proposal | 41.0 m depth · 22.0 × 11.0 m (h=1.9 m) vs British ketch (~22–26 m)</cmt>
+    <desc>+3.43 nm IGRF-14 geomagnetic gain (3.89 nm fix from 25 nm S Beachy Head bearing); UKHO cites Naval Staff Monographs Vol. 17 (50°23'N, 0°30'E) &amp; Lloyd's War Losses.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.245700" lon="-0.771900">
+    <name>SS Orminster [UKHO_63228]</name>
+    <cmt>UKHO_63228 | Tier 3 — Exploratory Hypothesis | 52.0 m depth · 118.0 × 30.0 m (h=4.5 m, strong mag, well broken up, HI 952)</cmt>
+    <desc>Torpedoed by Alberich-coated 'stealth' U-480 en route Juno Beach–Isle of Wight; U-480 bridged (3d, 2.5 nm from HMS Loyalty); Wrecksite lists location Unknown.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="49.940700" lon="-1.993100">
+    <name>SS Victor De Chavarri [UKHO_23685]</name>
+    <cmt>UKHO_23685 | Tier 2 — Moderate Proposal | 73.0 m depth · 100.0 m (French Wreck Records, +5.3% vs prior)</cmt>
+    <desc>Torpedoed by U-90 (Walter Remy) 7.5 nm NW of Cherbourg; U-90 bridged (3d, 14.0 nm from SS Normandy); replaces rejected undersize UKHO_23844.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="50.057400" lon="-1.183700">
+    <name>SS Tela [UKHO_19589]</name>
+    <cmt>UKHO_19589 | Tier 3 — Exploratory Hypothesis | 68.0 m depth · 80.0 m (h=10.0 m, French chart 6857) vs British cargo ship (~80–95 m)</cmt>
+    <desc>+3.93 nm IGRF-14 geomagnetic gain (log BF +2.18, 9.27 nm fix from 16 nm NE Cape Barfleur bearing); 80 m hull standing 10 m proud.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.017400" lon="-0.486400">
+    <name>FV Persimon [UKHO_100402]</name>
+    <cmt>UKHO_100402 | Tier 1 — Strong Proposal | 116.0 m depth · 40.0 × 9.0 m (h=6.0 m, 2022 MV Fugro Venturer H102 MBES)</cmt>
+    <desc>+9.69 nm IGRF-14 geomagnetic gain (3.12 nm fix from 50 nm ENE Peterhead bearing); +3.6% length agreement; paired consecutive-day U-19 kill with FV Explorer.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.348200" lon="-0.166400">
+    <name>FV Explorer [UKHO_1673]</name>
+    <cmt>UKHO_1673 | Tier 1 — Strong Proposal | 137.0 m depth · 36.5 m / 120 ft (h=12 m, EG&amp;G Texaco HiFix survey) vs 156 GRT British trawler (~35.8 m)</cmt>
+    <desc>Shelled by U-19 73 nm NEbN of Buchan Ness; +2.0% length match; paired same-patrol U-19 kill one day before FV Persimon.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.389900" lon="1.955700">
+    <name>SS Scotia [UKHO_2524]</name>
+    <cmt>UKHO_2524 | Tier 1 — Strong Proposal | 90.0 m depth · 85.0 × 15.0 m (h=8.0 m, BP Exploration Pulse/8 survey)</cmt>
+    <desc>Torpedoed by Kptlt. Otto Kretschmer (U-23) in the North Sea (57°31'N, 2°17'E); −1.6% length agreement on 85 m hull.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.780700" lon="0.804600">
+    <name>SS Mercia [UKHO_2433]</name>
+    <cmt>UKHO_2433 | Tier 1 — Strong Proposal | 130.0 m depth · 67.0 × 13.0 m (h=4.5 m, metal wreck, Gardline 2004 / BP Aberdeen) vs WW1 cargo steamer (~67–85 m)</cmt>
+    <desc>+11.24 nm IGRF-14 geomagnetic gain (log BF +6.91, 6.83 nm fix from 85 nm E Peterhead bearing); confirmed metal wreck.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.264200" lon="2.061100">
+    <name>SS Ministre de Smet de Naeyer [UKHO_108841]</name>
+    <cmt>UKHO_108841 | Tier 1 — Strong Proposal | 31.0 m depth · 70.6 × 17.1 m (h=5.2 m, Aug 2026 MBES discovery) vs Belgian cargo steamer (~70–85 m)</cmt>
+    <desc>Mined 45 nm north of Dogger Bank Lightship with 12 lost; matches newly charted Aug 2026 MBES wreck (70.6 × 17.1 m).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.212220" lon="-0.802950">
+    <name>SS Tobol [UKHO_99852]</name>
+    <cmt>UKHO_99852 | Tier 1 — Strong Proposal | 104.0 m depth · 100.0 × 22.5 m (h=10.5 m, 2022 Fugro Galaxy MBES)</cmt>
+    <desc>Confirmed by Sept 2024 MarramWind offshore windfarm identification (still unnamed in UKHO); exact 100.0 m length match, 6.83 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.056000" lon="1.695720">
+    <name>SS Primula [UKHO_2506]</name>
+    <cmt>UKHO_2506 | Tier 1 — Strong Proposal | 95.0 m depth · 65.0 × 13.0 m (UKHO MBES)</cmt>
+    <desc>Sunk 1939-12-04 by U-31; -1.1% length error at 2.65 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.369880" lon="1.953220">
+    <name>SS Gimle [UKHO_2495]</name>
+    <cmt>UKHO_2495 | Tier 1 — Strong Proposal | 90.0 m depth · 65.0 × 10.0 m (UKHO sonar)</cmt>
+    <desc>Sunk 1939-12-04 by U-31 same day as SS Primula; -10.5% length agreement at 8.20 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.780080" lon="2.539100">
+    <name>SS Grutto [UKHO_15716]</name>
+    <cmt>UKHO_15716 | Tier 2 — Moderate Proposal | 33.0 m depth · Two sections 65 m + 30 m / 62.0 × 8.0 m (UKHO)</cmt>
+    <desc>Sunk 1940-03-05 by U-17; U-17 KTB states she broke in two pieces, matching UKHO two-section wreck at 10.81 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="53.158350" lon="2.780730">
+    <name>Boy Ernie [UKHO_9627]</name>
+    <cmt>UKHO_9627 | Tier 2 — Moderate Proposal | 30.0 m depth · 20.2 × 4.9 m (UKHO MBES, 60 nT low-ferrous anomaly)</cmt>
+    <desc>+12.16 nm IGRF-14 geomagnetic gain (+5.28 log BF, 2.71 nm fix); 60 nT low-ferrous signature confirms wooden hull; -8.2% length agreement.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.114330" lon="0.926950">
+    <name>HMT Nellie Nutten [UKHO_2479]</name>
+    <cmt>UKHO_2479 | Tier 2 — Moderate Proposal | 96.0 m depth · 35.0 × 7.0 m (UKHO sonar)</cmt>
+    <desc>Sunk 1916-07-11 by SM U-24; +6.1% length match at 1.56 nm; Lost in Waters Deep explicitly flags UKHO Wreck Card 2479 for the Nellie Nutten / Era engagement.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.377500" lon="1.653680">
+    <name>Queenborough [UKHO_103601]</name>
+    <cmt>UKHO_103601 | Tier 1 — Strong Proposal | 94.0 m depth · 35.0 × 7.5 m (2024 UKHO MBES)</cmt>
+    <desc>Sunk 1917-03-23 by SM U-86; -2.8% length match at 6.63 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="56.819050" lon="1.829330">
+    <name>SS Cyrus [UKHO_3221]</name>
+    <cmt>UKHO_3221 | Tier 1 — Strong Proposal | 90.0 m depth · 80.0 m (UKHO sonar)</cmt>
+    <desc>Sunk 1915-06-02 by SM U-14; +4.0% length agreement at 7.00 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="54.826250" lon="0.943380">
+    <name>SS Adine [UKHO_6533]</name>
+    <cmt>UKHO_6533 | Tier 2 — Moderate Proposal | 58.0 m depth · Two parts 60 × 7 m + 25 × 5 m = 85.0 m (UKHO)</cmt>
+    <desc>Sunk 1918-03-13 by SM UB-34 at 54°42'N, 00°58'E; -4.0% total length across two broken hull sections at 7.63 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.945170" lon="0.607500">
+    <name>Navenby [UKHO_2481]</name>
+    <cmt>UKHO_2481 | Tier 2 — Moderate Proposal | 140.0 m depth · 22–28 × 5–8 m (protrudes 1.5–2 m in 'Witches Hole' gas pockmark, h=5 m)</cmt>
+    <desc>+17.74 nm IGRF-14 geomagnetic gain (+12.20 log BF, 5.05 nm fix from 85 nmi E of Rattray Head); explains the famous unidentified Witches Hole pockmark trawler as UC-44's 1917-03-13 scuttling of Navenby.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.875330" lon="-0.621080">
+    <name>SS Minerva [UKHO_72847]</name>
+    <cmt>UKHO_72847 | Tier 1 — Strong Proposal | 69.0 m depth · 116.0 × 23.0 m (h=7.5 m, 2008 Gardline HI 1153 MBES, STRONG MAGNETIC ANOMALY)</cmt>
+    <desc>+4.4% length match; UKHO survey explicitly notes 'APPARENTLY A 3-ISLAND TYPE' with strong magnetic anomaly at 2.96 nm (+2.85 nm IGRF-14 gain, +1.39 log BF).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.428950" lon="-1.390130">
+    <name>SS Lucy Anderson [UKHO_1387]</name>
+    <cmt>UKHO_1387 | Tier 2 — Moderate Proposal | 114.0 m depth · 60.0 × 10.6 m (h=10.0 m, Decca Survey 1979)</cmt>
+    <desc>Exact 10.6 m vs 10.67 m beam match (-10.6% length) at 3.11 nm; UKHO card itself carries the 13.3.17 UC-44 sinking note (55 nmi ESE of Noss Head) while still unnamed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.408000" lon="-1.138780">
+    <name>SS Fredville [UKHO_1382]</name>
+    <cmt>UKHO_1382 | Tier 2 — Moderate Proposal | 120.0 m depth · 61.0 × 10.4 m (200 × 34 ft, 4 hatches, upright, h=9.1 m, Decca 1959/1960)</cmt>
+    <desc>Sunk 1940-01-11 by U-23 (Kretschmer) at 58°25'N, 01°10'W (1.02 nm fix, +2.44 LL margin); UKHO card itself records 12.6.40 sinking position while remaining unnamed (WK 111MTRS).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="61.130220" lon="-2.783250">
+    <name>Whinlatter [UKHO_34530]</name>
+    <cmt>UKHO_34530 | Tier 1 — Strong Proposal | 850.0 m depth · 60.0 m h=3.6 m vs 71.9 m × 11.4 m</cmt>
+    <desc>Norwegian iron barque (1,378 GRT, built 1887, 236.0 x 37.3 ft = 71.9 x 11.4 m) scuttled 25 May 1917 by SM UC-33 at 61°04'N, 02°53'W. Unnamed UKHO_34530 lies 4.81 nm away in 850-857 m depth; 1986 Chevron survey logged 85 m hull with 20 m standing mast (1996 Gardline: 60 m hull, NNE/SSW). Isolated deep-water sailing barque with zero competing losses within 18 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="59.450420" lon="-3.594750">
+    <name>SS O. A. Brodin [UKHO_67853]</name>
+    <cmt>UKHO_67853 | Tier 1 — Strong Proposal | 168.0 m depth · 87.0 × 25.0 m h=10.0 m vs 81.0 m</cmt>
+    <desc>Swedish cargo steamer (1,960 GRT, est. ~81 m LOA) torpedoed 17 July 1940 by U-57 (Oblt.z.S. Erich Topp) at 59°22'N, 03°40'W (U-57 KTB: 59°29'N, 03°22'W). Unnamed Gardline 2006 multibeam wreck UKHO_67853 lies directly between both fixes (5.50 nm from Allied fix), 87 m long, intact and upright in 168 m depth, with zero competing cargo losses within 14 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.806130" lon="-9.227120">
+    <name>SS Jersey City [UKHO_69470]</name>
+    <cmt>UKHO_69470 | Tier 1 — Strong Proposal | 137.0 m depth · 123.0 × 27.0 m h=6.7 m vs 125.5 m × 16.8 m</cmt>
+    <desc>British cargo ship of Convoy OB 191 (6,322 GRT, 411.8 x 55.0 ft = 125.5 x 16.8 m) torpedoed 31 July 1940 by U-99 (Otto Kretschmer) at 55°47'N, 09°18'W, buckling amidships. Unnamed INSS-surveyed UKHO_69470 lies 2.82 nm away in 137 m depth, 123.0 m long (-2.0% vs Lloyd's LOA) and collapsed (27 m spread).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="61.040050" lon="0.967620">
+    <name>SS Gustaf Adolf [UKHO_34548]</name>
+    <cmt>UKHO_34548 | Tier 1 — Strong Proposal | 155.0 m depth · 70.0 m h=16.5 m vs 63.6 m</cmt>
+    <desc>Swedish cargo steamer (926 GRT, built 1920, est. ~63.6 m LOA) torpedoed and shelled 20 October 1939 by U-34 at 61°00'N, 00°48'E (50 nmi N of Sullom Voe). Unnamed UKHO_34548 (HMS Fox 1976) lies 5.46 nm away in 155 m depth, 70.0 m long (+10.1%), 16.5 m high, with zero competing losses within 18 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.468730" lon="-6.869980">
+    <name>SS Inger Toft [UKHO_1939]</name>
+    <cmt>UKHO_1939 | Tier 1 — Strong Proposal | 137.0 m depth · 77.0 × 14.0 m h=11.5 m vs 87.0 m × 12.6 m</cmt>
+    <desc>British-requisitioned Danish cargo ship of Convoy RU 156 (2,190 GRT, built 1920 by Swan Hunter, 285.6 x 41.5 ft = 87.0 x 12.6 m) torpedoed 16 March 1945 by U-722 at 57°25'N, 06°52'W. Unnamed UKHO_1939 (NetSurvey 2010 multibeam, previously misfiled as MFV Valiant but 'much too large') lies 3.13 nm away in 137.1 m depth, 77 x 14 x 11.5 m, intact and upright — independently flagged as likely Inger Toft by Scottish Shipwrecks.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.922130" lon="1.442420">
+    <name>SS Bisp [UKHO_1816]</name>
+    <cmt>UKHO_1816 | Tier 1 — Strong Proposal | 110.0 m depth · 60.0 m h=13.0 m vs 63.8 m × 9.2 m</cmt>
+    <desc>Norwegian coal steamer (1,000 GRT, built 1889 by Sunderland S.B. Co., 209.2 x 30.1 ft = 63.8 x 9.2 m) torpedoed 23/24 January 1940 by U-18 near 59°05'N, 01°13'E with all hands lost. Unnamed ROV-examined UKHO_1816 lies 11.96 nm SE in 110 m depth, 60.0 m long (-5.9% vs Lloyd's LOA), ROV confirming riveted steel construction, Admiralty anchor, and cargo hatch.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.604320" lon="-8.263280">
+    <name>Delta A [UKHO_1865]</name>
+    <cmt>UKHO_1865 | Tier 1 — Strong Proposal | 133.0 m depth · 36.6 m h=5.0 m vs 36.0 m</cmt>
+    <desc>Belgian steam trawler (241 GRT, est. ~36 m LOA) stopped and sunk 21 April 1918 by SM U-19 18 nmi south of St Kilda. Applying IGRF-14 April 1918 magnetic declination (~-19°W) rotates the southward bearing +5.90 nm closer (log BF +2.54) directly onto unnamed UKHO_1865 (120 ft = 36.6 m long, +1.7%, 5 m high in 133 m depth).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.664330" lon="1.470830">
+    <name>Sirius [UKHO_1810]</name>
+    <cmt>UKHO_1810 | Tier 1 — Strong Proposal | 119.0 m depth · 70.0 × 20.0 m h=7.2 m vs 65.7 m × 10.5 m</cmt>
+    <desc>Norwegian iron barque (1,053 GRT, built 1889 by Pickersgill &amp; Sons, 215.5 x 34.6 ft = 65.7 x 10.5 m) scuttled 22 March 1917 by SM U-57 at 58°40'N, 01°50'E. Unnamed UKHO_1810 lies on the exact same latitude (58°39.86'N, 01°28.25'E), 70.0 m long (+6.5%), with 1985 Phillips survey noting masts/superstructure standing up to 20 m above seabed.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.206830" lon="-5.545930">
+    <name>Zelos [UKHO_850]</name>
+    <cmt>UKHO_850 | Tier 1 — Strong Proposal | 112.0 m depth · 33.0 m h=7.0 m vs 36.0 m</cmt>
+    <desc>British steam trawler (227 GRT, est. ~36 m LOA) bombed and sunk 17 December 1939 by Luftwaffe X Fliegerkorps 29 nmi SW of Cape Wrath. IGRF-14 magnetic declination rotation improves the fix by +2.79 nm to 2.77 nm from unnamed UKHO_850 (33.0 m long, 7.0 m high in 112 m depth).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="59.314220" lon="-7.249780">
+    <name>SS Dania [UKHO_56319]</name>
+    <cmt>UKHO_56319 | Tier 2 — Moderate Proposal | 700.0 m depth · 80.0 m vs 89.2 m</cmt>
+    <desc>Russian Empire cargo steamer (2,648 GRT, est. 89.2 m LOA) sunk 10 June 1915 by SM U-33 55 nmi N by W of the Butt of Lewis. IGRF-14 June 1915 magnetic declination (~-19.5°W) rotates the bearing +18.31 nm closer directly to 2.18 nm from unnamed deep-water BP survey wreck UKHO_56319 (80 m overall, broken in two, 700 m depth).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.241030" lon="-5.845920">
+    <name>SS Perelle [UKHO_104153]</name>
+    <cmt>UKHO_104153 | Tier 2 — Moderate Proposal | 124.0 m depth · 56.7 × 12.79 m h=5.33 m vs 57.0 m</cmt>
+    <desc>British coaster (659 GRT, est. 57.0 m LOA) sunk 15 March 1942 after collision with USS Barnett 5 nmi south of the Mull of Kintyre. Newly discovered unnamed multibeam wreck UKHO_104153 (A-2-Sea Solutions, March 2025) lies 1.70 nm from the reported position in 124 m depth, 56.7 x 12.78 x 5.3 m (-0.5% length error), upright and intact.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="60.485880" lon="1.605220">
+    <name>SS Fridtjof Nansen [UKHO_103990]</name>
+    <cmt>UKHO_103990 | Tier 2 — Moderate Proposal | 122.0 m depth · 88.0 × 21.7 m h=7.79 m vs 83.9 m</cmt>
+    <desc>Norwegian coal steamer (2,190 GRT, est. 83.9 m LOA, Tyne-Christiania) torpedoed 29 May 1917 by SM U-28 at 60°31'N, 01°41'E. Newly discovered unnamed Fugro Marine May 2024 multibeam wreck UKHO_103990 lies 2.97 nm away at 60°29.153'N, 01°36.313'E in 122 m depth, 88.0 x 21.7 x 7.79 m (+4.9% length match).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="60.158950" lon="1.865280">
+    <name>SS General Radetzky [UKHO_178]</name>
+    <cmt>UKHO_178 | Tier 2 — Moderate Proposal | 102.0 m depth · 100.0 m h=10.0 m vs 83.0 m</cmt>
+    <desc>Russian Empire cargo steamer (2,118 GRT, est. ~83 m LOA) sunk 17 July 1915 by SM U-41 at 60°04'N, 01°52'E (65 nmi NE of Lerwick). Unnamed UKHO_178 (HMS Fox 1976) lies 5.55 nm due north on the exact meridian (60°09.54'N, 01°51.92'E) in 102 m depth, 100 m long and 10 m high.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.609630" lon="-2.384680">
+    <name>SS Dunnet Head [UKHO_70898]</name>
+    <cmt>UKHO_70898 | Tier 2 — Moderate Proposal | 66.0 m depth · 43.0 × 17.0 m h=2.3 m vs 46.2 m</cmt>
+    <desc>British coaster (343 GRT, est. 46.2 m LOA, Baltasound-Arbroath in ballast) torpedoed 4 June 1915 by SM U-19 35 nmi E by S of Dunnet Head. Unnamed 2007 multibeam wreck UKHO_70898 lies 4.64 nm from the bearing fix in 66 m depth, 43.0 x 17.0 x 2.3 m (-6.9% length match), very broken up with debris.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.525150" lon="-8.649570">
+    <name>Atlantic [UKHO_1863]</name>
+    <cmt>UKHO_1863 | Tier 2 — Moderate Proposal | 160.0 m depth · 67.0 × 9.1 m h=7.0 m vs 65.2 m</cmt>
+    <desc>Danish barque (1,087 GRT, est. 65.2 m LOA) sunk 8 July 1917 by SM U-53 20 nmi south of St Kilda. Unnamed UKHO_1863 (HMS Hecla 1977) lies 3.43 nm from the bearing fix in 160 m depth, 220 x 30 ft (67.0 x 9.1 m, +2.8% length match), standing upright 7 m high on smooth sand/mud.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="59.215150" lon="-3.580770">
+    <name>Leith N.B. [UKHO_60950]</name>
+    <cmt>UKHO_60950 | Tier 2 — Moderate Proposal | 66.0 m depth · 39.0 × 22.0 m h=7.5 m vs 35.2 m</cmt>
+    <desc>British steam trawler (203 GRT, 115.5 ft = 35.2 m LOA) holed by her trawl door and sunk 21 December 1944 27 mi NW of Noup Head, Orkney. Unnamed UKHO_60950 lies 2.03 nm from the IGRF-14 magnetic bearing (+1.78 nm gain) in 66 m depth; 2002 dive &amp; 2006 Gardline multibeam confirm ~39-40 m single-boiler triple-expansion steam trawler with 4-bladed prop and strong magnetic anomaly.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="59.403780" lon="1.624800">
+    <name>SS Geiranger [UKHO_623]</name>
+    <cmt>UKHO_623 | Tier 2 — Moderate Proposal | 116.0 m depth · 80.0 × 11.0 m h=10.0 m vs 66.8 m</cmt>
+    <desc>Norwegian cargo steamer (1,081 GRT, est. 66.8 m LOA) sunk 7 August 1915 by SM U-24 at 59°33'N, 01°39'E (70 nmi ESE of Sumburgh Head). Unnamed UKHO_623 (Gardline 1977/2022 multibeam) lies 8.83 nm due south on nearly the exact meridian (59°24.23'N, 01°37.49'E) in 116 m depth, 70-80 x 11 m, 10 m high.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="55.351450" lon="-6.262300">
+    <name>HMT Neptunian [UKHO_3775]</name>
+    <cmt>UKHO_3775 | Tier 2 — Moderate Proposal | 210.0 m depth · 40.16 × 12.66 m h=5.87 m vs 40.0 m</cmt>
+    <desc>Admiralty steam minesweeping trawler (315 GRT, est. ~40 m LOA) sunk 27 October 1918 after collision with HMT Lord Lister 5 mi NNW of Altacarry Lighthouse, Rathlin Island (55°22'N, 06°16.5'W). Unnamed 2021 multibeam wreck UKHO_3775 lies just 0.73 nm away in 210 m depth, intact at 40.16 x 12.66 x 5.87 m.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.030330" lon="-2.045650">
+    <name>HMS Astronomer [UKHO_1318]</name>
+    <cmt>UKHO_1318 | Tier 1 — Strong Proposal | 67.0 m depth · 148.0 × 22.3 m h=9.0 m vs 147.1 m × 17.7 m</cmt>
+    <desc>Royal Navy boom defence vessel (8,401 GRT, built 1917 by D.W. Henderson, 482.7 x 58.2 ft = 147.1 x 17.7 m) torpedoed 1 June 1940 by U-58 at 58°01'N, 02°12'W and drifted 5 hours before sinking after two coups de grâce. Unnamed 2012 NetSurvey multibeam wreck UKHO_1318 lies 4.99 nm due east in 67 m depth, 148.0 m long (+0.6% vs Lloyd's LOA) with moderate magnetic anomaly — far superior to UKHO_1162 (124 m, 23 m too short).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="57.907220" lon="-2.249430">
+    <name>Wigmore [UKHO_2163]</name>
+    <cmt>UKHO_2163 | Tier 2 — Moderate Proposal | 86.0 m depth · 50.0 m h=3.0 m vs 42.8 m</cmt>
+    <desc>British steam trawler of Convoy IFC (345 GRT, 140.4 ft = 42.8 m LOA) torpedoed 18 November 1939 by U-22 at 57°59'N, 02°06'W with all 16 hands lost. Unnamed UKHO_2163 (HMS Bulldog 1986) lies 6.62 nm SW in 86 m depth, ~50 m long (+16.8% vs LOA, 3 m high) and fits Wigmore cleanly after rejecting the undersized UKHO_2168 (26 m).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="54.384720" lon="-5.115920">
+    <name>SS Hartdale [UKHO_5086]</name>
+    <cmt>UKHO_5086 | Tier 1 — Strong Proposal | 110.0 m depth · 100.0 m h=12.0 m vs 100.5 m</cmt>
+    <desc>British cargo steamer (3,839 GRT, built 1910, Trechmann SS Co., ~100.5 m LOA) carrying coal from Glasgow to Alexandria, torpedoed 13 March 1915 by SM U-27 off South Rock (54°25'N, 05°08'W) with 2 lives lost. Unnamed UKHO_5086 (HMS Beagle 1999 DGPS HI 821: 100 m long, 12 m high, intact on its side in 110 m depth; 1945 AUBD 318/17 gave off oil) lies 2.02 nm SSW (-0.5% length match) and independently corroborates Unpath'd Waters / Archaeology Data Service attribution of UKHO_5086 to SS Hartdale.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="48.324730" lon="-5.546400">
+    <name>SS Santanderino [UKHO_25236]</name>
+    <cmt>UKHO_25236 | Tier 2 — Moderate Proposal | 114.0 m depth · 100.0 m h=3.0 m vs 96.1 m</cmt>
+    <desc>Spanish steel cargo steamer (3,346 GRT, built 1890 by D. &amp; W. Henderson &amp; Co., Glasgow, for M. M. de Arrotegui, Bilbao; Liverpool to Havana) torpedoed and sunk by SM U-66 (Kptlt. Thorwald von Bothmer) at 48°20'N 05°33'W (18 nmi SW of Ouessant) with 4 lives lost. UKHO_25236 (48°19.484'N 05°32.784'W, 114 m depth, broken 100.0 m hull standing 3 m high, lying 040/220°) lies 0.54 nm from the reported sinking coordinate, matches the 3,346 GRT allometric length (96.1 m, +4.1%), is unnamed in both UKHO and SHOM (French Chart 7066 / INT 1800), and has zero rival ~100 m unresolved losses within 8 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="47.037920" lon="-2.442700">
+    <name>SS Frimaire [UKHO_26522]</name>
+    <cmt>UKHO_26522 | Tier 1 — Strong Proposal | 15.0 m depth · 85.0 × 25.0 m vs 83.06 m × 12.19 m</cmt>
+    <desc>British steel cargo steamer (1,778 GRT, ex-Corso, built 1900 by Sir Raylton Dixon &amp; Co. Ltd., Middlesbrough, 83.06 m x 12.19 m, Plisson Steam Navigation Co. Ltd., London) torpedoed and sunk by SM UC-21 (Oblt.z.S. Reinhold Saltzwedel) at 47°03'N 02°26'W (21 nmi SSE of Belle-Île, St. Nazaire to Bayonne in ballast) with 12 lives lost. UKHO_26522 (47°02.45'N 02°26.42'W, 19 m general depth, 14.5 m least depth, 85.0 m well-broken wreck, UNKNOWN WK in French Wreck Records 1990) matches registered length to +2.3% (85.0 m vs 83.06 m) at 0.82 nm offset; recovered via &lt;=5.0 nm exact-coordinate diagnostic after all three nearby rivals were independently eliminated (SS Cairnstrath = UKHO_26496, SS Marne = UKHO_26658, SS Blaamanden = 65 m / 954 GRT known dived wreck at 25 m depth).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="51.355020" lon="2.401870">
+    <name>SS Viiu [UKHO_15507]</name>
+    <cmt>UKHO_15507 | Tier 2 — Moderate Proposal | 25.0 m depth · 76.0 m (250 ft, HMS Myrmidon 1967, lies 045/225°, pronounced NW/NE scour, SW 20.9 m Belgian 102)</cmt>
+    <desc>Estonian cargo steamer (1,908 GRT, carrying rescued survivors of mined British collier SS Henry Woodall) torpedoed at 00:50 on 11 May 1940 by Wolfgang Lüth's U-9 off West Hinder buoy (51°21'N, 02°25'E; 15 lost, 5 rescued by HMT Arctic Hunter). Unnamed UKHO_15507 lies 0.63 nm from U-9's logged fix and 1.35 nm west of consecutive UKHO_15506 (same-night U-9 victim SS Tringa), matching ~250 ft / 76 m hull length with +2.84 LL separation and zero other unnamed wrecks within 3 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="58.336700" lon="5.196830">
+    <name>SS Cygnus [UKHO_33660]</name>
+    <cmt>UKHO_33660 | Tier 1 — Strong Proposal | 320.0 m depth · 75.0 x 8.0 m (Norwegian Wreck Records 1985; cargo field spread 75 x 100 m at 320 m depth)</cmt>
+    <desc>Norwegian steel cargo steamer (1,334 GRT, built 1921 by Scheepswerf Merwede, Papendrecht, for Det Bergenske Dampskibsselskap, Bergen; 238.9 x 36.4 ft = 72.8 m BP / ~75 m LOA) torpedoed and sunk on 3 July 1940 off Egersund (58°18'N, 05°13'E) by Royal Navy submarine HMS Snapper (Lt. W. D. A. 'Bill' King). Unnamed deepwater UKHO_33660 lies in 320 m depth in the Norwegian Trench (58°20.202'N, 05°11.810'E), 2.29 nm from HMS Snapper's logged fix with a 75.0 m hull and 75 x 100 m cargo debris field, +3.99 LL separation, and zero other wrecks (known or unnamed) within 8.0 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="37.671400" lon="10.742750">
+    <name>German Siebel ferry SF 220 [UKHO_103888]</name>
+    <cmt>UKHO_103888 | Tier 3 — Exploratory Hypothesis | 292.0 m depth · 23.5 × 13.7 m (h=2.77 m) vs 24.3 × 13.9 m</cmt>
+    <desc>Luftwaffe Siebelfähre 41 catamaran landing craft (commissioned 1942; Gröner Bd. 7 / Historisches Marinearchiv: 24.3 × 13.9 m, 1.75:1 catamaran aspect ratio) mined and sunk at 21:00 on 28 February 1943 en route from Marsala to Tunis (KTB Seetransportstelle Tunis / Mar. Kdo. Italien Lage Mittelmeer Nr. 122: 37°39.5'N, 10°50.0'E; 1 killed, 11 wounded). Unnamed deepwater contact UKHO_103888 (37°40.284'N, 10°44.565'E), discovered for the first time by side-scan sonar in 2024 (amended 2024-05-10) at 292 m depth, measures 23.5 × 13.7 m × 2.77 m height (-3.3% length, -1.4% beam, 1.72:1 catamaran aspect ratio) — a geometric footprint incompatible with conventional monohulls (L/W ~ 4.5–7.0) and matching a Siebelfähre 41 pontoon deck. Lies 4.38 nm WNW (280.4°; IGRF-14 declination -4.48°) of SF 220's logged fix with zero other unnamed UKHO wrecks within 10 nm and 3.2× closer than the nearest alternative Siebel ferry losses (SF 87 / SF 210, sunk by air attack 13.9 nm east at 37°42'N, 11°02'E on 23 Feb 1943).</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="-5.411670" lon="106.602970">
+    <name>MV Hosei Maru (ex-MV Poseidon) [UKHO_64565]</name>
+    <cmt>UKHO_64565 | Tier 1 — Strong Proposal | 32.0 m depth · 58.0 × 9.0 m vs 58.46 × 9.27 m</cmt>
+    <desc>696 GRT Japanese coastal motor tanker Hosei Maru (built 1914 by Werkspoor N.V., Amsterdam as Dutch Shell tanker MV Poseidon; scuttled at Tjilatjap 6 March 1942, salvaged by IJN 1943; registered 58.46 × 9.27 × 3.71 m, dual-shaft Werkspoor diesels). En route Singapore–Batavia–Balikpapan with 400 tons of drummed paraffin and 39 passengers, intercepted on 10 April 1945 north of Batavia by Dutch submarine HNLMS O 19 (Lt. J. F. Drijfhout van Hooff) and sunk by 86 × 8.8 cm deck-gun shells after two bow torpedoes passed beneath her shallow hull (RN Submarine Museum / Cressman chronology fix: 05°25'S, 106°39'E). Unnamed UKHO_64565 (05°24.700'S, 106°36.178'E, 32 m depth, discovered by BP Indonesia during 20-inch ZUI–PCP pipeline inspection in May 2004, NM 3093/04, 'UPRIGHT, INTACT, HT 12MTRS PLUS TO TOP OF MASTS') measures 58.0 × 9.0 m (-0.8% length, -2.9% beam), lies 2.83 nm due west (276.0°; IGRF-14 +1.43°; Sinkhorn P = 0.715, LL +2.17), with zero other prime unnamed UKHO wrecks within 15 nm, zero known wrecks within 12 nm, and zero other WW1/WW2 losses within 17.4 nm.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="33.754400" lon="-7.392700">
+    <name>USS Edward Rutledge (AP-52 / ex-SS Exeter) [UKHO_40854]</name>
+    <cmt>UKHO_40854 | Tier 2 — Moderate Proposal | 30.0 m depth · 150.0 m (N/S) vs 144.2 m LOA (473 ft)</cmt>
+    <desc>9,360 GRT U.S. Navy attack transport USS Edward Rutledge (AP-52 / APA-24, built 1931 as American Export Lines 'Four Aces' liner SS Exeter, 144.2 m LOA / 473 ft, 450 ft WL, 18.7 m beam). Anchored in 23 fathoms (42.1 m) in Fedala Roads during Operation Torch (Naval Battle of Casablanca), she was struck by two torpedoes from U-130 at 17:31 on 12 November 1942. Per NHHC War Damage Report No. 32 (14 Aug 1943), unlike USS Joseph Hewes (sank at anchor in 26 fm / 47.5 m) and USS Tasker H. Bliss (burned/sank in 25 fm / 45.7 m), only Edward Rutledge slipped her anchor chain and drifted shoreward with wind and tide until her rudder struck bottom, then slowly rolled over keel-up to starboard and sank at 18:48. Unnamed UKHO_40854 (33°45.247'N, 07°23.544'W, located 17 June 1945 by French mine-clearance sweep, French Wreck Records 10937/011, SOI Gibraltar H3341/45, still charted WK 27MTRS on French NMBLK 43/129/16) lies in 30.0 m water depth 3.0 nm NNW of Cape Fedala, measures 150.0 m (+4.0% vs 144.2 m LOA) oriented N/S (0°), and exhibits 27.4 m least depth (2.6 m low inverted-hull relief). IGRF-14 declination -11.25° (Nov 1942) / -10.86° (Jun 1945). Alternative Fedala candidates evaluated: USS Hugh L. Scott (AP-43, 163.1 m, P = 4.2%), USS Tasker H. Bliss (AP-42, 163.1 m, P = 2.3%), USS Joseph Hewes (AP-50, 144.2 m, P = 1.7%), uncataloged prior (15.0%). Protected U.S. Navy War Grave under the Sunken Military Craft Act; pending ROV/physical verification.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+  <wpt lat="64.804200" lon="7.050000">
+    <name>U-990 (Type VIIC Submarine) [UKHO_55267]</name>
+    <cmt>UKHO_55267 | Tier 2 — Moderate Proposal | 273.0 m depth · 70.0 m × 10.0 m ht (BOWS NE 040°) vs 67.1 m × 9.6 m Type VIIC</cmt>
+    <desc>German Type VIIC submarine U-990 (built 1943 by Blohm &amp; Voss, Hamburg; 67.1 m LOA, 9.6 m height keel-to-conning-tower; Kptlt. Hubert Nordheimer). On 24–25 May 1944 during a Bergen–Narvik transfer, U-990 diverted to rescue 21 survivors of crippled U-476 in grid AF 5574 (65°08'N, 04°53'E), scuttled U-476 at 01:02, rendezvoused with Vorpostenboot Vp. 5901 (Falkland, routed via 64°28'N, 08°06'E) at 02:45–03:30, and trailed Vp. 5901 en route to Trondheim. At 07:28–07:34 on 25 May 1944, an RAF No. 59 Squadron B-24 Liberator sank U-990 by the bow with depth charges; Vp. 5901 rescued 34 survivors in 75–90 minutes and moored in Trondheim at 19:15. Unnamed UKHO_55267 (64°48.25'N, 07°03.00'E, 273 m depth, located 30 June 1982, 'BOWS NE, UPRIGHT AND INTACT, HEIGHT OFF SEA BED 10M') measures 70.0 m (+4.3% vs 67.1 m LOA) and 10.0 m height (+4.2% vs 9.6 m). Crucially, UKHO_55267 lies only 5.8 nm cross-track from the direct U-476 (65°08'N, 04°53'E) -&gt; Vp. 5901 waypoint (64°28'N, 08°06'E) transit line (vs 25.6 nm off-track for the RAF Liberator's rain-squall fix at 65°05'N, 07°28'E, 19.8 nm NNE), yields an exact 9.0 kt outbound average (58.5 nm / 6.5 h) and an exact 11.7 kt Vp. 5901 return speed to Trondheim (120.2 nm / 10.25 h), and has zero other WW1/WW2 losses within 49.8 nm. IGRF-14 declination -7.63° (25 May 1944). Graded Tier 2 (P = 71.4% with a conservative 25% modern Norwegian trawler/vessel prior) pending ROV/AUV visual verification. Protected Kriegsmarine war grave.</desc>
+    <sym>Wreck</sym>
+  </wpt>
+</gpx>

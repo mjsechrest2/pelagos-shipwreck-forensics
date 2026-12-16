@@ -1324,7 +1324,7 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
       <div class="map-toolbar">
         <div class="btn-group" id="region-jumps">
           <button class="pill-btn active" data-view="ireland">Ireland &amp; UK</button>
-          <button class="pill-btn" data-view="global">All 21 Regions</button>
+          <button class="pill-btn" data-view="global">All 31 Regions</button>
           <button class="pill-btn" data-view="north">North Sea &amp; Norway</button>
           <button class="pill-btn" data-view="med">Mediterranean</button>
           <button class="pill-btn" data-view="sea">SE Asia</button>
@@ -1336,6 +1336,19 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
           <button class="pill-btn" data-era="Blind/Control">Controls (3)</button>
           <button class="pill-btn" id="toggle-vectors">Compass Shifts</button>
           <button class="pill-btn" id="toggle-basemap">Switch to OSM</button>
+        </div>
+      </div>
+      <div class="map-toolbar" style="margin-top:-6px; margin-bottom:14px;">
+        <div class="btn-group" id="map-tier-filters">
+          <button class="pill-btn active" data-mtier="all">All Tiers</button>
+          <button class="pill-btn" data-mtier="Confirmed Control">Controls (3)</button>
+          <button class="pill-btn" data-mtier="Tier 1">Tier 1 Strong (86)</button>
+          <button class="pill-btn" data-mtier="Tier 2">Tier 2 Moderate (87)</button>
+          <button class="pill-btn" data-mtier="Tier 3">Tier 3 Exploratory (69)</button>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <input type="search" id="map-jump-input" list="wreck-datalist" placeholder="Jump to wreck (e.g. Imataka, GSI_389)..." aria-label="Jump to wreck on map" style="padding:6px 11px; border:1px solid #d6d3d1; border-radius:6px; font-size:0.82rem; min-width:230px; background:#fff;" />
+          <datalist id="wreck-datalist"></datalist>
         </div>
       </div>
 
@@ -1353,9 +1366,9 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
   <section id="regions">
     <div class="container">
       <div class="kicker">Regional Dossiers</div>
-      <h2>All 21 Surveyed Ocean Regions</h2>
+      <h2>All 31 Surveyed Ocean Regions (100% Global Coverage)</h2>
       <p class="sec-intro">
-        Every region has a complete dossier and downloadable CSV—including the eight honest-null regions (Iberia, US East Coast, Baltic Sea, Gulf of Mexico &amp; Caribbean, U.S. West Coast &amp; Pacific, Red Sea &amp; Persian Gulf, Black Sea &amp; Aegean, and South Atlantic &amp; Falklands) where screening produced zero new proposals.
+        Every region has a complete dossier and downloadable CSV—including all 18 honest-null regions where rigorous archival, sonar, and red-team screening produced zero new unconfirmed proposals.
       </p>
       <div class="regions-grid">
       <article class="region-card">
@@ -1697,6 +1710,7 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
         <a class="dl-link primary" href="data/pelagos_v33_master_245_wrecks.csv" download>Download Master CSV (245)</a>
         <a class="dl-link" href="data/pelagos_v33_master_245_wrecks.geojson" download>Download GeoJSON</a>
         <a class="dl-link" href="data/pelagos_v33_master_245_wrecks.json" download>Download JSON</a>
+        <a class="dl-link" href="data/pelagos_v33_master_245_wrecks.gpx" download>Download Master GPX (245)</a>
         <a class="dl-link primary" href="data/Pelagos_v33_Final_Global_Report.pdf" download>Final Global Report (PDF)</a>
         <a class="dl-link" href="data/Pelagos_v33_Brief_Ireland_INFOMAR_NMS.pdf" download>Ireland Brief (PDF)</a>
         <a class="dl-link" href="data/Pelagos_v33_Brief_UK_UKHO_Heritage.pdf" download>UK Brief (PDF)</a>
@@ -1877,7 +1891,22 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
   </section>
 </main>
 
-<footer>
+  <section class="alt" style="padding:36px 0; border-top:1px solid #e6e2d8;">
+    <div class="container">
+      <div class="kicker">Academic &amp; Hydrographic Citation</div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:16px;">
+        <div style="flex:1; min-width:280px;">
+          <p style="margin:0 0 8px; font-size:0.9rem; color:#44403c;">
+            Sechrest, M. (2026). <em>Pelagos v33.0: Open-Source Maritime Forensic Shipwreck Hypothesis Registry (31 Ocean Regions)</em>. GitHub Pages / UKHO ADMIRALTY &amp; INFOMAR Audit.
+          </p>
+          <code class="mono" style="display:block; background:#fff; border:1px solid #e6e2d8; border-radius:6px; padding:10px 12px; font-size:0.76rem; color:#292524; overflow-x:auto;">https://mjsechrest2.github.io/pelagos-shipwreck-forensics/</code>
+        </div>
+        <button type="button" class="dl-link" onclick="copyTextFeedback(this, 'Sechrest, M. (2026). Pelagos v33.0: Open-Source Maritime Forensic Shipwreck Hypothesis Registry (31 Ocean Regions). https://mjsechrest2.github.io/pelagos-shipwreck-forensics/', 'Copy Citation')">Copy Citation</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
   <div class="container">
     <p style="margin:0 0 8px;"><strong>Pelagos v33.0</strong> · Research by Michael Sechrest · Open-source maritime forensic hypothesis registry.</p>
     <p style="margin:0;">Public seabed survey data courtesy of Geological Survey Ireland / Marine Institute (INFOMAR), the UK Hydrographic Office (ADMIRALTY), and NOAA Office of Coast Survey. <a href="https://github.com/mjsechrest2/pelagos-shipwreck-forensics" target="_blank" rel="noopener">View source code, data &amp; audit logs on GitHub →</a></p>
@@ -1952,6 +1981,7 @@ const markerLayer = L.layerGroup().addTo(map);
 const vectorLayer = L.layerGroup();
 let showVectors = false;
 let currentMapEra = 'all';
+let currentMapTier = 'all';
 
 function tierColor(tier) {
   if (tier === 'Confirmed Control') return '#2d6a4f';
@@ -1965,6 +1995,7 @@ function renderMap() {
   vectorLayer.clearLayers();
   WRECKS.forEach(w => {
     if (currentMapEra !== 'all' && w.era !== currentMapEra) return;
+    if (currentMapTier !== 'all' && !w.confidence_tier.startsWith(currentMapTier)) return;
     const color = tierColor(w.confidence_tier);
     const m = L.circleMarker([w.lat, w.lon], {
       radius: w.confidence_tier === 'Confirmed Control' ? 7 : 5.5,
@@ -2016,6 +2047,35 @@ document.querySelectorAll('#map-era-filters button[data-era]').forEach(btn => {
     renderMap();
   });
 });
+document.querySelectorAll('#map-tier-filters button[data-mtier]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#map-tier-filters button[data-mtier]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentMapTier = btn.dataset.mtier;
+    renderMap();
+  });
+});
+(function() {
+  const dl = document.getElementById('wreck-datalist');
+  const inp = document.getElementById('map-jump-input');
+  if (!dl || !inp) return;
+  dl.innerHTML = WRECKS.map(w => `<option value="${esc(w.name)} (${esc(w.wreck_id)})"></option>`).join('');
+  function tryJump() {
+    const val = inp.value.trim().toLowerCase();
+    if (!val) return;
+    const match = WRECKS.find(w =>
+      `${w.name} (${w.wreck_id})`.toLowerCase() === val ||
+      w.wreck_id.toLowerCase() === val ||
+      w.name.toLowerCase() === val
+    ) || WRECKS.find(w => w.name.toLowerCase().includes(val) || w.wreck_id.toLowerCase().includes(val));
+    if (match) {
+      map.flyTo([match.lat, match.lon], 10, { duration: 0.85 });
+      openModal(match.id);
+    }
+  }
+  inp.addEventListener('change', tryJump);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); tryJump(); } });
+})();
 document.getElementById('toggle-vectors').addEventListener('click', function() {
   showVectors = !showVectors;
   this.classList.toggle('active', showVectors);
@@ -2299,11 +2359,13 @@ function renderPlates() {
     </div>
   `).join('');
 }
+let currentPlateIdx = -1;
 window.openLightbox = function(idx) {
   const p = PLATES[idx];
   if (!p) return;
+  currentPlateIdx = idx;
   document.getElementById('lb-img').src = p.src;
-  document.getElementById('lb-cap').textContent = p.title || '';
+  document.getElementById('lb-cap').textContent = `${p.title || ''} (${idx + 1} / ${PLATES.length} · ←/→ to browse)`;
   lb.classList.add('open');
 };
 lb.addEventListener('click', () => lb.classList.remove('open'));
@@ -2356,6 +2418,12 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
     closeModal();
     lb.classList.remove('open');
+  } else if (lb.classList.contains('open')) {
+    if (e.key === 'ArrowRight' && currentPlateIdx >= 0) {
+      openLightbox((currentPlateIdx + 1) % PLATES.length);
+    } else if (e.key === 'ArrowLeft' && currentPlateIdx >= 0) {
+      openLightbox((currentPlateIdx - 1 + PLATES.length) % PLATES.length);
+    }
   }
 });
 
