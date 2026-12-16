@@ -6,7 +6,7 @@
 
 Pelagos is an open-source maritime forensic shipwreck hypothesis registry combining **INFOMAR**, **UKHO ADMIRALTY**, and **NOAA Office of Coast Survey (AWOIS)** hydrographic inventories, **IGRF-14 historical geomagnetic declination rotation** (`ppigrf`), **anchor-locked U-boat patrol kinematics**, **global 1-to-1 Sinkhorn-Knopp optimal assignment**, and **mandatory archival, hydrographic, diver, and magnetometer falsification**.
 
-The live portal includes an interactive **IGRF-14 Compass Declination & Bearing Simulator**, an animated **Red-Team Forensic Funnel**, a clickable **Confidence-Tier & Regional Evidence Dashboard**, and full downloadable CSV, GeoJSON, JSON, and PDF dossiers.
+The live portal includes an interactive **IGRF-14 Compass Declination & Bearing Simulator**, an animated **Red-Team Forensic Funnel**, **direct `?wreck=` shareable deep-links** (e.g., [`?wreck=GSI_389`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/?wreck=GSI_389)), per-wreck and master **245-waypoint `.gpx` chartplotter exports**, nearest audited neighbors, sortable catalog columns, and full downloadable CSV, GeoJSON, JSON, GPX, and PDF dossiers.
 
 ## 31-Region Exhausted & Audited Registry (`Pelagos v33.0`)
 
@@ -77,6 +77,7 @@ All **245 strictly unique graded entries** and **838 red-team rejections** acros
 - **Master CSV (245 entries):** [`docs/data/pelagos_v33_master_245_wrecks.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.csv)
 - **Master GeoJSON (245 features):** [`docs/data/pelagos_v33_master_245_wrecks.geojson`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.geojson)
 - **Master JSON (245 records):** [`docs/data/pelagos_v33_master_245_wrecks.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.json)
+- **Master GPX Waypoints (245 entries):** [`docs/data/pelagos_v33_master_245_wrecks.gpx`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_master_245_wrecks.gpx)
 - **All 838 Red-Team Rejections (CSV):** [`docs/data/pelagos_v33_all_838_rejections.csv`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_all_838_rejections.csv)
 - **All 838 Red-Team Rejections (JSON):** [`docs/data/pelagos_v33_all_838_rejections.json`](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/data/pelagos_v33_all_838_rejections.json)
 

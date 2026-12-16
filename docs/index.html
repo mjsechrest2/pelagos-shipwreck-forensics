@@ -1409,6 +1409,11 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
       <p class="sec-intro">
         Every region has a complete dossier and downloadable CSV—including all 18 honest-null regions where rigorous archival, sonar, and red-team screening produced zero new unconfirmed proposals.
       </p>
+      <div class="btn-group" id="region-type-filters" style="margin-bottom:18px;">
+        <button class="pill-btn active" data-rtype="all">All 31 Regions (31)</button>
+        <button class="pill-btn" data-rtype="active">Active Regions with Proposals (13)</button>
+        <button class="pill-btn" data-rtype="null">Honest-Null Audits (18)</button>
+      </div>
       <div class="regions-grid">
       <article class="region-card">
         <div class="region-top">
@@ -1838,13 +1843,14 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
 
       <div class="dl-bar">
         <a class="dl-link primary" href="data/pelagos_v33_all_838_rejections.csv" download>Download All 838 Rejections (CSV)</a>
-        <a class="dl-link" href="data/pelagos_v33_all_838_rejections.json" download>Download JSON (738)</a>
+        <a class="dl-link" href="data/pelagos_v33_all_838_rejections.json" download>Download JSON (838)</a>
+        <button class="dl-link" id="export-rej-csv-btn" type="button">Export Filtered Rejections</button>
       </div>
 
       <div class="catalog-controls">
         <input type="search" id="rej-search" placeholder="Search rejected ship, wreck ID, method, or reason..." aria-label="Search all 838 rejections" />
         <select id="rej-region" aria-label="Filter rejections by region">
-            <option value="all">All 31 Ocean Regions (738)</option>
+            <option value="all">All 31 Ocean Regions (838)</option>
             <option value="Irish Waters">Irish Waters (57)</option>
             <option value="Western Approaches">Western Approaches (63)</option>
             <option value="English Channel &amp; Dover Strait">English Channel &amp; Dover Strait (22)</option>
@@ -2420,6 +2426,7 @@ renderPlates();
 
 // --- 6. All 838 Red-Team Rejections Table ---
 let rejLimit = 25;
+let lastFilteredRej = ALL_REJECTIONS;
 function renderRejections() {
   const q = document.getElementById('rej-search').value.trim().toLowerCase();
   const reg = document.getElementById('rej-region').value;
@@ -2431,6 +2438,7 @@ function renderRejections() {
     }
     return true;
   });
+  lastFilteredRej = filtered;
   const shown = filtered.slice(0, rejLimit);
   document.getElementById('rej-count').textContent = `Showing ${shown.length} of ${filtered.length} matching rejections (838 total across 31 regions)`;
   document.getElementById('rej-tbody').innerHTML = shown.map(r => `
@@ -2452,6 +2460,32 @@ document.querySelectorAll('.rej-limit-btn').forEach(btn => {
     btn.classList.add('active');
     rejLimit = parseInt(btn.dataset.limit, 10);
     renderRejections();
+document.getElementById('export-rej-csv-btn').addEventListener('click', () => {
+  const headers = ['Ref_ID', 'Candidate', 'Region', 'Wreck_ID', 'Method', 'Reason'];
+  const rows = [headers.join(',')];
+  lastFilteredRej.forEach(r => {
+    const vals = [r.ref_id, r.candidate, r.region, r.wreck_id, r.method, r.reason];
+    rows.push(vals.map(v => '"' + String(v ?? '').replace(/"/g, '""') + '"').join(','));
+  });
+  const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pelagos_v33_filtered_rejections.csv';
+  a.click();
+});
+document.querySelectorAll('#region-type-filters button[data-rtype]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#region-type-filters button[data-rtype]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const rtype = btn.dataset.rtype;
+    document.querySelectorAll('.regions-grid .region-card').forEach(card => {
+      const isNull = !!card.querySelector('.r-pill-null');
+      if (rtype === 'all') card.style.display = '';
+      else if (rtype === 'active') card.style.display = isNull ? 'none' : '';
+      else card.style.display = isNull ? '' : 'none';
+    });
+  });
+});
   });
 });
 renderRejections();
