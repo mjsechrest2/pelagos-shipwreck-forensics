@@ -642,7 +642,22 @@
       outline: 2px solid #8c6a2b; outline-offset: 2px;
     }
 
-  </style>
+  
+/* Sortable table headers & modal diver/surveyor tools */
+th.sortable { cursor: pointer; user-select: none; white-space: nowrap; transition: color 0.15s ease; }
+th.sortable:hover { color: #8c6a2b; }
+th.sortable .sort-ind { font-size: 0.72em; margin-left: 4px; opacity: 0.45; }
+th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
+.modal-tools { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e7e5e4; display: flex; flex-wrap: wrap; gap: 8px; }
+.modal-tools .dl-link { font-size: 0.78rem; padding: 6px 11px; }
+.modal-neighbors { margin-top: 16px; padding-top: 12px; border-top: 1px solid #e7e5e4; }
+.modal-neighbors-title { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #78716c; margin-bottom: 8px; }
+.nbr-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.nbr-btn { background: #faf9f5; border: 1px solid #d6d3d1; border-radius: 6px; padding: 6px 10px; font-size: 0.79rem; color: #1c1917; cursor: pointer; text-align: left; transition: border-color 0.15s ease, background 0.15s ease; }
+.nbr-btn:hover { border-color: #8c6a2b; background: #fff; }
+.nbr-dist { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #8c6a2b; margin-left: 6px; }
+
+</style>
 
 <!-- PELAGOS VISUALS & ANIMATIONS CSS -->
 <style id="pelagos-visuals-css">
@@ -1034,7 +1049,7 @@
         <div class="step-card">
           <div class="step-num">Step 04</div>
           <h3>Mandatory Falsification</h3>
-          <p>Physical evidence always overrides statistical scores. Even candidates with high mathematical posteriors (up to 92%) were rejected when sonar morphology, hull material, diver reports, or archives ruled them out—838 times across 21 regions.</p>
+          <p>Physical evidence always overrides statistical scores. Even candidates with high mathematical posteriors (up to 92%) were rejected when sonar morphology, hull material, diver reports, or archives ruled them out—838 times across 31 regions.</p>
         </div>
       </div>
 
@@ -1722,11 +1737,11 @@
         <table class="reg-table clickable">
           <thead>
             <tr>
-              <th>Vessel</th>
-              <th>Confidence Tier</th>
+              <th class="sortable" data-sort="name">Vessel <span class="sort-ind">⇅</span></th>
+              <th class="sortable" data-sort="posterior">Confidence Tier <span class="sort-ind">⇅</span></th>
               <th>Region &amp; Source</th>
               <th>Wreck ID</th>
-              <th>Depth &amp; Size</th>
+              <th class="sortable" data-sort="depth">Depth &amp; Size <span class="sort-ind">⇅</span></th>
               <th>Evidence Summary</th>
             </tr>
           </thead>
@@ -2017,9 +2032,18 @@ document.getElementById('toggle-basemap').addEventListener('click', function() {
   }
 });
 
-// --- 2. Searchable Master Catalog ---
+// --- 2. Searchable & Sortable Master Catalog ---
 let currentLimit = 25;
 let lastFiltered = WRECKS;
+let sortKey = null;
+let sortDir = -1;
+
+function tierRank(t) {
+  if (t === 'Confirmed Control') return 4;
+  if (t && t.startsWith('Tier 1')) return 3;
+  if (t && t.startsWith('Tier 2')) return 2;
+  return 1;
+}
 
 function renderCatalog() {
   const q = document.getElementById('cat-search').value.trim().toLowerCase();
@@ -2034,8 +2058,26 @@ function renderCatalog() {
     }
     return true;
   });
+  if (sortKey) {
+    lastFiltered = lastFiltered.slice().sort((a, b) => {
+      if (sortKey === 'name') {
+        return sortDir * a.name.localeCompare(b.name);
+      }
+      if (sortKey === 'posterior') {
+        const pa = a.posterior != null ? a.posterior : (tierRank(a.confidence_tier) * 100);
+        const pb = b.posterior != null ? b.posterior : (tierRank(b.confidence_tier) * 100);
+        return sortDir * (pa - pb);
+      }
+      if (sortKey === 'depth') {
+        const da = a.depth_m != null ? a.depth_m : (sortDir > 0 ? 99999 : -1);
+        const db = b.depth_m != null ? b.depth_m : (sortDir > 0 ? 99999 : -1);
+        return sortDir * (da - db);
+      }
+      return 0;
+    });
+  }
   const shown = lastFiltered.slice(0, currentLimit);
-  document.getElementById('cat-count').textContent = `Showing ${shown.length} of ${lastFiltered.length} matching entries (245 total across 21 regions)`;
+  document.getElementById('cat-count').textContent = `Showing ${shown.length} of ${lastFiltered.length} matching entries (245 total across 31 regions)`;
   document.getElementById('cat-tbody').innerHTML = shown.map(w => `
     <tr onclick="openModal(${w.id})" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal(${w.id});}">
       <td><strong>${esc(w.name)}</strong><div style="font-size:0.77rem; color:#78716c;">${esc(w.era)}${w.date ? ' · ' + esc(w.date) : ''}${w.attacker ? ' · ' + esc(w.attacker) : ''}</div></td>
@@ -2058,6 +2100,26 @@ document.querySelectorAll('.page-size-btn').forEach(btn => {
     renderCatalog();
   });
 });
+document.querySelectorAll('th.sortable').forEach(th => {
+  th.addEventListener('click', () => {
+    const key = th.dataset.sort;
+    if (sortKey === key) {
+      sortDir = -sortDir;
+    } else {
+      sortKey = key;
+      sortDir = key === 'name' ? 1 : -1;
+    }
+    document.querySelectorAll('th.sortable').forEach(el => {
+      el.classList.remove('active');
+      const ind = el.querySelector('.sort-ind');
+      if (ind) ind.textContent = '⇅';
+    });
+    th.classList.add('active');
+    const ind = th.querySelector('.sort-ind');
+    if (ind) ind.textContent = sortDir > 0 ? '▲' : '▼';
+    renderCatalog();
+  });
+});
 renderCatalog();
 
 document.getElementById('export-csv-btn').addEventListener('click', () => {
@@ -2074,11 +2136,86 @@ document.getElementById('export-csv-btn').addEventListener('click', () => {
   a.click();
 });
 
-// --- 3. Vessel Detail Modal ---
+// --- 3. Vessel Detail Modal + Deep-Linking + Diver/Surveyor Tools ---
 const modal = document.getElementById('vessel-modal');
-window.openModal = function(id) {
+
+function haversineNm(lat1, lon1, lat2, lon2) {
+  const R = 3440.065;
+  const toRad = d => d * Math.PI / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLon = toRad(lon2 - lon1);
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+function xmlEsc(s) {
+  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+window.downloadWreckGPX = function(id) {
   const w = WRECKS.find(x => x.id === id);
   if (!w) return;
+  const desc = `${w.wreck_id} | ${w.confidence_tier} | ${w.dimensions} | ${w.proof}`;
+  const gpx = `<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Pelagos Maritime Forensics v33.0" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>${xmlEsc(w.name)} (${xmlEsc(w.wreck_id)})</name>
+    <desc>Research by Michael Sechrest — Pelagos Proposed Shipwreck Attribution</desc>
+  </metadata>
+  <wpt lat="${w.lat.toFixed(6)}" lon="${w.lon.toFixed(6)}">
+    <name>${xmlEsc(w.name)} [${xmlEsc(w.wreck_id)}]</name>
+    <cmt>${xmlEsc(desc)}</cmt>
+    <desc>${xmlEsc(w.notes || desc)}</desc>
+    <sym>Wreck</sym>
+  </wpt>
+</gpx>`;
+  const blob = new Blob([gpx], { type: 'application/gpx+xml;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${w.wreck_id.replace(/[^a-zA-Z0-9_-]/g, '_')}_${w.name.replace(/[^a-zA-Z0-9_-]/g, '_')}.gpx`;
+  a.click();
+};
+
+window.copyTextFeedback = function(btn, text, label) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = 'Copied ✓';
+      setTimeout(() => { btn.textContent = label; }, 1600);
+    });
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    btn.textContent = 'Copied ✓';
+    setTimeout(() => { btn.textContent = label; }, 1600);
+  }
+};
+
+window.flyToWreck = function(id) {
+  const w = WRECKS.find(x => x.id === id);
+  if (!w) return;
+  closeModal();
+  const mapEl = document.getElementById('map-canvas');
+  if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  map.flyTo([w.lat, w.lon], 10, { duration: 0.9 });
+};
+
+function closeModal() {
+  modal.classList.remove('open');
+  if (window.history && window.history.replaceState && window.location.search.includes('wreck=')) {
+    window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+  }
+}
+
+window.openModal = function(id, syncUrl = true) {
+  const w = WRECKS.find(x => x.id === id);
+  if (!w) return;
+  if (syncUrl && window.history && window.history.replaceState) {
+    window.history.replaceState(null, '', '?wreck=' + encodeURIComponent(w.wreck_id));
+  }
   document.getElementById('m-era').innerHTML = `${tierTag(w.confidence_tier)} <span class="mono" style="margin-left:8px; font-size:0.78rem; color:#8c6a2b;">${esc(w.theater)} · ${esc(w.source)}</span>`;
   document.getElementById('m-title').textContent = w.name;
   document.getElementById('m-sub').textContent = `${w.wreck_id}  ·  ${fmtCoord(w.lat, w.lon)}${w.date ? '  ·  Lost ' + w.date : ''}`;
@@ -2091,6 +2228,26 @@ window.openModal = function(id) {
   if (w.dossier_url && !w.dossier_url.startsWith('#')) {
     actions += `<a href="${esc(w.dossier_url)}" class="dl-link">Open Regional Dossier →</a>`;
   }
+  const shareUrl = `${window.location.origin}${window.location.pathname}?wreck=${encodeURIComponent(w.wreck_id)}`;
+  const coordStr = `${w.lat.toFixed(5)}, ${w.lon.toFixed(5)}`;
+  const gmapsUrl = `https://www.google.com/maps?q=${w.lat.toFixed(5)},${w.lon.toFixed(5)}`;
+
+  const neighbors = WRECKS
+    .filter(x => x.id !== w.id)
+    .map(x => ({ w: x, dist: haversineNm(w.lat, w.lon, x.lat, x.lon) }))
+    .filter(x => x.dist <= 50)
+    .sort((a, b) => a.dist - b.dist)
+    .slice(0, 3);
+
+  const nbrHtml = neighbors.length ? `
+    <div class="modal-neighbors">
+      <div class="modal-neighbors-title">Nearest Audited Neighbors (&le; 50 nm)</div>
+      <div class="nbr-list">
+        ${neighbors.map(n => `<button type="button" class="nbr-btn" onclick="openModal(${n.w.id})"><strong>${esc(n.w.name)}</strong><span class="nbr-dist">${n.dist.toFixed(1)} nm</span></button>`).join('')}
+      </div>
+    </div>
+  ` : '';
+
   document.getElementById('m-body').innerHTML = `
     ${imgHtml}
     <p><strong>Evidence Basis:</strong> ${esc(w.evidence_basis)}</p>
@@ -2098,12 +2255,20 @@ window.openModal = function(id) {
     <p><strong>Depth &amp; Dimensions:</strong> ${esc(w.dimensions)}</p>
     <p><strong>Model Metrics:</strong> ${esc(w.proof)}${w.posterior != null ? ` (Posterior: ${w.posterior}%)` : ''}</p>
     <p><strong>Case Notes:</strong> ${esc(w.notes)}</p>
-    ${actions ? `<div style="margin-top:18px; display:flex; flex-wrap:wrap; gap:8px;">${actions}</div>` : ''}
+    ${actions ? `<div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:8px;">${actions}</div>` : ''}
+    <div class="modal-tools">
+      <button type="button" class="dl-link" onclick="copyTextFeedback(this, '${esc(shareUrl)}', 'Copy Share Link')">Copy Share Link</button>
+      <button type="button" class="dl-link" onclick="copyTextFeedback(this, '${esc(coordStr)}', 'Copy Coords')">Copy Coords</button>
+      <button type="button" class="dl-link" onclick="downloadWreckGPX(${w.id})">Download GPX (.gpx)</button>
+      <a href="${esc(gmapsUrl)}" target="_blank" rel="noopener" class="dl-link">Google Maps ↗</a>
+      <button type="button" class="dl-link" onclick="flyToWreck(${w.id})">Fly on Map</button>
+    </div>
+    ${nbrHtml}
   `;
   modal.classList.add('open');
 };
-document.getElementById('m-close').addEventListener('click', () => modal.classList.remove('open'));
-modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
+document.getElementById('m-close').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 
 // --- 4. Specialist Odds Translator ---
 const bfSlider = document.getElementById('bf-slider');
@@ -2163,7 +2328,7 @@ function renderRejections() {
     return true;
   });
   const shown = filtered.slice(0, rejLimit);
-  document.getElementById('rej-count').textContent = `Showing ${shown.length} of ${filtered.length} matching rejections (838 total across 21 regions)`;
+  document.getElementById('rej-count').textContent = `Showing ${shown.length} of ${filtered.length} matching rejections (838 total across 31 regions)`;
   document.getElementById('rej-tbody').innerHTML = shown.map(r => `
     <tr>
       <td class="mono" style="font-size:0.76rem; color:#78716c;">${esc(r.ref_id)}</td>
@@ -2189,10 +2354,29 @@ renderRejections();
 
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
-    modal.classList.remove('open');
+    closeModal();
     lb.classList.remove('open');
   }
 });
+
+// --- 7. URL Deep-Link Boot (?wreck=GSI_389 or ?id=3) ---
+(function() {
+  const params = new URLSearchParams(window.location.search);
+  const wreckParam = params.get('wreck');
+  const idParam = params.get('id');
+  let target = null;
+  if (wreckParam) {
+    const q = wreckParam.trim().toLowerCase();
+    target = WRECKS.find(w => w.wreck_id.toLowerCase() === q || w.name.toLowerCase() === q);
+  } else if (idParam) {
+    const num = parseInt(idParam, 10);
+    if (!isNaN(num)) target = WRECKS.find(w => w.id === num);
+  }
+  if (target) {
+    map.setView([target.lat, target.lon], 9);
+    openModal(target.id, false);
+  }
+})();
 </script>
 
 <script id="pelagos-visuals-js">
