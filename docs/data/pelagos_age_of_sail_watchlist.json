@@ -1,7 +1,7 @@
 {
-  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 Waves 1-3 Archival Swarm",
+  "track": "Track B — Age of Sail, Galleons, Antiquity & Freshwater Controls (86 BCE–1913) · Waves 1-4 Archival Swarm",
   "status": "Exploratory archival & dual-sensor registry (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
-  "updated_utc": "2026-12-17T05:12:16Z",
+  "updated_utc": "2026-12-17T05:31:43Z",
   "author": "Research by Michael Sechrest",
   "heritage_policy": "Public hydrographic and archival research only for maritime heritage agencies, historians, and UNESCO 2001 Convention stewardship. Never intended to encourage salvage or disturbance.",
   "geomagnetic_model": {
@@ -11,12 +11,13 @@
     "url": "https://geomag.colorado.edu/gufm1"
   },
   "swarm_summary": {
-    "agents_deployed": 13,
-    "basins_audited": 6,
-    "unlocated_priority_targets": 37,
-    "located_or_salvaged_reclassifications": 21,
-    "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12\u2030 salinity).",
-    "angra_bay_note": "Angra A, C, D ruled out for 1555-1556; Angra B (16th c. Biscay/Spanish), E, F, and G (~50 m, Indian Ocean cowrie shells) remain unattributed."
+    "agents_deployed": 16,
+    "basins_audited": 8,
+    "unlocated_priority_targets": 49,
+    "located_or_salvaged_reclassifications": 27,
+    "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12‰ salinity).",
+    "angra_bay_note": "Angra A, C, D ruled out for 1555-1556; Angra B (16th c. Biscay/Spanish), E, F, and G (~50 m, Indian Ocean cowrie shells) remain unattributed.",
+    "anoxic_and_cold_controls": 12
   },
   "unlocated_targets": [
     {
@@ -24,7 +25,7 @@
       "year": "1641",
       "group": "English Galleon",
       "basin": "Cornwall / Western Approaches (~10 leagues from Land's End)",
-      "cargo_notes": "State Papers (Sep 1641): \u00a3400,000+ loss incl. \u00a3300,000 Antwerp bullion",
+      "cargo_notes": "State Papers (Sep 1641): £400,000+ loss incl. £300,000 Antwerp bullion",
       "sensor": "MBES + marine magnetometer (HMS Victory 1744 control: 35-gamma anomaly)",
       "status": "Unlocated (2019 Spirited Lady anchor unconfirmed/likely later Dutch)",
       "url": "https://en.wikipedia.org/wiki/Royal_Merchant"
@@ -33,17 +34,17 @@
       "vessel": "Cinco Chagas (Las Cinque Chagas)",
       "year": "1594",
       "group": "Portuguese Carrack",
-      "basin": "Azores (~18 mi S of Faial\u2013Pico channel, >1,600 m)",
+      "basin": "Azores (~18 mi S of Faial–Pico channel, >1,600 m)",
       "cargo_notes": "East Indies cargo + salvaged jewels/passengers (primary valuations debated)",
       "sensor": "Deep-water AUV (MBES, side-scan, optical/mag)",
       "status": "Unlocated; Portugal UNESCO 2001 & Azores Charter protected",
       "url": "https://en.wikipedia.org/wiki/Cinco_Chagas"
     },
     {
-      "vessel": "Nuestra Se\u00f1ora del Juncal & Santa Teresa",
+      "vessel": "Nuestra Señora del Juncal & Santa Teresa",
       "year": "1631",
-      "group": "Spanish Flota de Nueva Espa\u00f1a",
-      "basin": "Campeche Bank, Gulf of Mexico (~8 leagues N of Bajo de las \u00c1reas)",
+      "group": "Spanish Flota de Nueva España",
+      "basin": "Campeche Bank, Gulf of Mexico (~8 leagues N of Bajo de las Áreas)",
       "cargo_notes": "19-ship fleet: 3,644,198 pesos bullion + cochineal/indigo (Juncal est. up to 2.46M pesos)",
       "sensor": "Marine magnetometer + sub-bottom profiler (storm-buried shelf)",
       "status": "Unlocated (INAH/UNAM/Spain joint searches ongoing; UNESCO 2001)",
@@ -70,7 +71,7 @@
       "url": "https://en.wikipedia.org/wiki/1715_Treasure_Fleet"
     },
     {
-      "vessel": "La Rata Santa Mar\u00eda Encoronada",
+      "vessel": "La Rata Santa María Encoronada",
       "year": "1588",
       "group": "Spanish Armada (Levant)",
       "basin": "Blacksod / Tullaghan Bay, Co. Mayo, Ireland",
@@ -90,10 +91,10 @@
       "url": "https://en.wikipedia.org/wiki/Spanish_Armada_in_Ireland"
     },
     {
-      "vessel": "San Marcos (S\u00e3o Marcos)",
+      "vessel": "San Marcos (São Marcos)",
       "year": "1588",
       "group": "Spanish Armada (Portugal)",
-      "basin": "Lurga Point / Mattle Island\u2013Curragh Shoal, Co. Clare, Ireland",
+      "basin": "Lurga Point / Mattle Island–Curragh Shoal, Co. Clare, Ireland",
       "cargo_notes": "790 tons, 33 bronze guns",
       "sensor": "MBES ballast mound + mag (iron anchors/fasteners only)",
       "status": "Unlocated (2014 search launched)",
@@ -110,7 +111,7 @@
       "url": "https://historyireland.com/spanish-armada-wrecks-on-the-irish-coast/"
     },
     {
-      "vessel": "Falc\u00f3n Blanco Mediano",
+      "vessel": "Falcón Blanco Mediano",
       "year": "1588",
       "group": "Spanish Armada (Urcas)",
       "basin": "Disputed: Barna (Galway Bay) vs. Inishbofin, Co. Galway",
@@ -120,7 +121,7 @@
       "url": "http://www.irishwrecksonline.net/Lists/GalwayListA.htm"
     },
     {
-      "vessel": "San Nicol\u00e1s Prodaneli",
+      "vessel": "San Nicolás Prodaneli",
       "year": "1588",
       "group": "Spanish Armada (Levant)",
       "basin": "Possibly Broadhaven Bay, Co. Mayo, Ireland",
@@ -130,7 +131,7 @@
       "url": "https://en.wikipedia.org/wiki/List_of_ships_of_the_Spanish_Armada"
     },
     {
-      "vessel": "La Concepci\u00f3n de Juanes del Cano",
+      "vessel": "La Concepción de Juanes del Cano",
       "year": "1588",
       "group": "Spanish Armada (Biscay)",
       "basin": "Carna, Co. Galway, Ireland",
@@ -153,7 +154,7 @@
       "vessel": "Fortuyn (Fortuin)",
       "year": "1724",
       "group": "VOC (DAS 2555.1)",
-      "basin": "Indian Ocean (13\u00b020'S wreckage; Christmas Is. / Cocos links)",
+      "basin": "Indian Ocean (13°20'S wreckage; Christmas Is. / Cocos links)",
       "cargo_notes": "Verified: 200,000 guilders in silver bars & coins",
       "sensor": "Reef mag (shallow) / deep MBES (offshore)",
       "status": "Unlocated (Pelsaert Group cleared 2014)",
@@ -163,7 +164,7 @@
       "vessel": "Aagtekerke",
       "year": "1726",
       "group": "VOC (DAS 2622.1)",
-      "basin": "Cape \u2192 Batavia corridor (Indian Ocean)",
+      "basin": "Cape → Batavia corridor (Indian Ocean)",
       "cargo_notes": "Verified: 200,000 guilders in silver bars & gold; probable ivory",
       "sensor": "Deep MBES/SAS or coastal reef mag",
       "status": "Unlocated (2014 aerial mag cleared Pelsaert Group)",
@@ -173,7 +174,7 @@
       "vessel": "Ridderschap van Holland",
       "year": "1694",
       "group": "VOC (DAS 1671.5)",
-      "basin": "Indian Ocean (wreckage reports near S Madagascar / \u00cele Sainte-Marie)",
+      "basin": "Indian Ocean (wreckage reports near S Madagascar / Île Sainte-Marie)",
       "cargo_notes": "WAM lists 'General' cargo (no verified bullion manifest)",
       "sensor": "Deep AUV or Madagascar margin mag",
       "status": "Unlocated",
@@ -183,7 +184,7 @@
       "vessel": "Slot ter Hoge (2nd ship)",
       "year": "1790",
       "group": "VOC (DAS 8287.3)",
-      "basin": "Indian Ocean (homeward Batavia \u2192 Cape)",
+      "basin": "Indian Ocean (homeward Batavia → Cape)",
       "cargo_notes": "Homeward return cargo expected (not itemized in MaSS snippet)",
       "sensor": "Deep wide-area bathymetry (search box currently too broad)",
       "status": "Unlocated (distinct from located 1724 Porto Santo wreck)",
@@ -193,7 +194,7 @@
       "vessel": "Vrouwe Everhardina",
       "year": "1784",
       "group": "VOC (DAS 4422.2)",
-      "basin": "South China Sea / Chinese coast (Batavia \u2192 Japan storm)",
+      "basin": "South China Sea / Chinese coast (Batavia → Japan storm)",
       "cargo_notes": "Cargo not itemized in MaSS snippet",
       "sensor": "Shelf MBES / side-scan + mag",
       "status": "Unlocated",
@@ -204,7 +205,7 @@
       "year": "1809",
       "group": "English EIC",
       "basin": "South China Sea (parted convoy 19 Oct 1809)",
-      "cargo_notes": "Parliamentary record: \u00a322,000 cargo loss (specie not itemized)",
+      "cargo_notes": "Parliamentary record: £22,000 cargo loss (specie not itemized)",
       "sensor": "Needs logbook pinning before AUV/SAS sweep",
       "status": "Unlocated",
       "url": "https://en.wikipedia.org/wiki/True_Briton_(1790_EIC_ship)"
@@ -214,7 +215,7 @@
       "year": "1804",
       "group": "English EIC",
       "basin": "Atlantic Ocean, N of St Helena (last seen 8 Jun 1804)",
-      "cargo_notes": "EIC-valued cargo loss \u00a328,860 (specie not itemized)",
+      "cargo_notes": "EIC-valued cargo loss £28,860 (specie not itemized)",
       "sensor": "Needs HMS Courageaux convoy logs before AUV/SAS sweep",
       "status": "Unlocated",
       "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_(1803_EIC_ship)"
@@ -233,7 +234,7 @@
       "vessel": "San Francisco Xavier",
       "year": "1705",
       "group": "Manila Galleon",
-      "basin": "Manila\u2013Acapulco Pacific corridor",
+      "basin": "Manila–Acapulco Pacific corridor",
       "cargo_notes": "Overdue situado (1706); ruled out as Oregon Beeswax Wreck",
       "sensor": "Wide Pacific corridor; unpinned",
       "status": "Unlocated (1705/1707 accounts differ)",
@@ -250,7 +251,7 @@
       "url": "https://en.wikipedia.org/wiki/Flor_de_la_Mar"
     },
     {
-      "vessel": "Santa Mar\u00eda de Yciar (41WY26)",
+      "vessel": "Santa María de Yciar (41WY26)",
       "year": "1554",
       "group": "1554 Padre Island Flota",
       "basin": "Mansfield Cut / Willacy County, Texas, USA",
@@ -260,7 +261,7 @@
       "url": "https://thc.texas.gov/learn/archeological-spotlight/1554-spanish-plate-fleet"
     },
     {
-      "vessel": "Nuestra Se\u00f1ora de Atocha \u2014 Stern Castle",
+      "vessel": "Nuestra Señora de Atocha — Stern Castle",
       "year": "1622",
       "group": "1622 Tierra Firme Flota (missing section)",
       "basin": "Quicksands / Marquesas Keys, FL, USA",
@@ -272,7 +273,7 @@
     {
       "vessel": "Santa Cruz",
       "year": "1592",
-      "group": "Carreira da \u00cdndia (800 t nau)",
+      "group": "Carreira da Índia (800 t nau)",
       "basin": "Coast of Corvo Island, Azores",
       "cargo_notes": "Burned fleeing Battle of Flores; cargo partly burned / English salvage",
       "sensor": "High-res MBES + SSS + marine mag (steep volcanic shelf)",
@@ -280,29 +281,29 @@
       "url": "https://en.wikipedia.org/wiki/Battle_of_Flores_(1592)"
     },
     {
-      "vessel": "S\u00e3o Francisco",
+      "vessel": "São Francisco",
       "year": "1597",
-      "group": "Carreira da \u00cdndia (nau)",
-      "basin": "S\u00e3o Miguel Island, Azores",
-      "cargo_notes": "Homeward India \u2192 Brazil \u2192 PR \u2192 Lisbon; burned fleeing English privateers",
+      "group": "Carreira da Índia (nau)",
+      "basin": "São Miguel Island, Azores",
+      "cargo_notes": "Homeward India → Brazil → PR → Lisbon; burned fleeing English privateers",
       "sensor": "Shallow MBES/SSS + tow-mag (volcanic basalt)",
       "status": "Unlocated",
       "url": "https://www.wrecksite.eu/wreck.aspx?216753"
     },
     {
-      "vessel": "Nossa Senhora da Assun\u00e7\u00e3o",
+      "vessel": "Nossa Senhora da Assunção",
       "year": "1556",
-      "group": "Carreira da \u00cdndia (nau)",
+      "group": "Carreira da Índia (nau)",
       "basin": "Angra Bay, Terceira Island, Azores",
-      "cargo_notes": "Lost same storm/day (6 Aug 1556) as N.S. da Vit\u00f3ria; manifest unverified",
+      "cargo_notes": "Lost same storm/day (6 Aug 1556) as N.S. da Vitória; manifest unverified",
       "sensor": "Sheltered volcanic bay SBP + dense mag + coring",
       "status": "Unlocated / unattributed (check Angra C/D)",
       "url": "https://pt.wikipedia.org/wiki/Ba%C3%ADa_de_Angra_do_Hero%C3%ADsmo"
     },
     {
-      "vessel": "Nossa Senhora da Vit\u00f3ria",
+      "vessel": "Nossa Senhora da Vitória",
       "year": "1556",
-      "group": "Carreira da \u00cdndia (nau)",
+      "group": "Carreira da Índia (nau)",
       "basin": "Angra Bay, Terceira Island, Azores",
       "cargo_notes": "Lost 6 Aug 1556 in Angra Bay; manifest unverified",
       "sensor": "Sheltered volcanic bay SBP + dense mag",
@@ -312,7 +313,7 @@
     {
       "vessel": "Algarvia Velha",
       "year": "1555",
-      "group": "Carreira da \u00cdndia (nau)",
+      "group": "Carreira da Índia (nau)",
       "basin": "Angra Bay, Terceira Island, Azores",
       "cargo_notes": "Homeward return from India; cargo unverified",
       "sensor": "Sheltered volcanic bay SBP + mag",
@@ -322,27 +323,27 @@
     {
       "vessel": "Unnamed 300-ton nau",
       "year": "1566",
-      "group": "Carreira da \u00cdndia / Atlantic Crown",
-      "basin": "Azores ('mares dos A\u00e7ores')",
+      "group": "Carreira da Índia / Atlantic Crown",
+      "basin": "Azores ('mares dos Açores')",
       "cargo_notes": "Archival listing records ~60,000 cruzados aboard",
       "sensor": "Needs ANTT / AHU archival pinning before MBES/AUV tasking",
       "status": "Unlocated",
       "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
     },
     {
-      "vessel": "S\u00e3o Jacinto",
+      "vessel": "São Jacinto",
       "year": "1606",
-      "group": "Carreira da \u00cdndia (nau)",
+      "group": "Carreira da Índia (nau)",
       "basin": "Terceira / Azores (conflicted vs. Tagus arrival)",
-      "cargo_notes": "Needs Casa da \u00cdndia primary log verification",
+      "cargo_notes": "Needs Casa da Índia primary log verification",
       "sensor": "Archival reconciliation required before survey",
       "status": "Unlocated / conflicted record",
       "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
     },
     {
-      "vessel": "Santo Ant\u00f3nio",
+      "vessel": "Santo António",
       "year": "1634",
-      "group": "Carreira da \u00cdndia (caravel)",
+      "group": "Carreira da Índia (caravel)",
       "basin": "Off Santa Maria Island, Azores",
       "cargo_notes": "Dispatch/cargo vessel; manifest unverified",
       "sensor": "Exposed volcanic shelf tow-mag + MBES",
@@ -350,9 +351,9 @@
       "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
     },
     {
-      "vessel": "Nossa Senhora da Concei\u00e7\u00e3o",
+      "vessel": "Nossa Senhora da Conceição",
       "year": "1621",
-      "group": "Carreira da \u00cdndia (nau)",
+      "group": "Carreira da Índia (nau)",
       "basin": "Off Ericeira, Iberian coast, Portugal",
       "cargo_notes": "Attacked by Algerian corsairs; survivor account by Mascarenhas",
       "sensor": "Shelf MBES + SSS + marine mag (verify sank vs. towed)",
@@ -373,7 +374,7 @@
       "vessel": "San Antonio",
       "year": "1603",
       "group": "Manila Galleon",
-      "basin": "Open Pacific (Manila \u2192 Acapulco)",
+      "basin": "Open Pacific (Manila → Acapulco)",
       "cargo_notes": "Morga (1609): 'most richly laden'; rotten timbers reported",
       "sensor": "Open-Pacific disappearance; unconstrained search box",
       "status": "Genuinely unlocated",
@@ -384,10 +385,130 @@
       "year": "1780",
       "group": "Royal Navy 28-gun frigate",
       "basin": "Hell Gate / East River, New York (16 fathoms at loss)",
-      "cargo_notes": "Archive: court-martial omits payroll/gold. Myth: \u00a3600k-\u00a3960k/$1M-$5M gold",
+      "cargo_notes": "Archive: court-martial omits payroll/gold. Myth: £600k-£960k/$1M-$5M gold",
       "sensor": "Severe 1850s-1885 Corps of Engineers blasting / landfill disruption",
       "status": "Unlocated / disputed treasure myth",
       "url": "https://en.wikipedia.org/wiki/HMS_Hussar_(1763)"
+    },
+    {
+      "vessel": "Le Griffon",
+      "year": "1679",
+      "group": "French exploration barque (La Salle)",
+      "basin": "Northern Lake Michigan or Lake Huron (unconfirmed)",
+      "cargo_notes": "~45-ton wooden barque (7 cannons) loaded with furs; first full-sized sailing ship on upper Great Lakes",
+      "sensor": "Cold, shipworm-free freshwater; numerous unverified shore/dive claims",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/Le_Griffon"
+    },
+    {
+      "vessel": "HMS Speedy",
+      "year": "1804",
+      "group": "Provincial Marine 2-masted schooner",
+      "basin": "Lake Ontario (south of Brighton / Presqu'ile Point)",
+      "cargo_notes": "~80-ft green-timber schooner carrying judges, court officials & prisoner Ogetonicut; all aboard lost",
+      "sensor": "Cold freshwater; side-scan sonar + magnetometer over limestone shoals",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/HMS_Speedy_(1798)"
+    },
+    {
+      "vessel": "SS Chicora",
+      "year": "1895",
+      "group": "Wooden winter passenger-cargo steamer",
+      "basin": "Lake Michigan (Saugatuck–St. Joseph mid-lake)",
+      "cargo_notes": "200-ft steamer (1,123 GRT) carrying flour; all 26 lost; superstructure detached in ice",
+      "sensor": "Cold deep freshwater; intact lower hull likely on soft basin floor",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/SS_Chicora"
+    },
+    {
+      "vessel": "SS Bannockburn",
+      "year": "1902",
+      "group": "Steel bulk freighter",
+      "basin": "Lake Superior (Caribou Island / Stannard Rock)",
+      "cargo_notes": "245-ft steel freighter carrying 85,000 bu wheat; 'Flying Dutchman of the Great Lakes'",
+      "sensor": "High-relief steel hull suitable for deep-tow SSS / AUV MBES + mag",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/SS_Bannockburn"
+    },
+    {
+      "vessel": "SS Marquette & Bessemer No. 2",
+      "year": "1909",
+      "group": "Steel twin-screw railroad car ferry",
+      "basin": "Lake Erie (west/southwest of Long Point)",
+      "cargo_notes": "338-ft ferry carrying 30 loaded rail cars (coal, steel beams, iron castings); 30-38 lost",
+      "sensor": "Massive ferrous mass; possibly partly buried in soft Lake Erie silt (SBP + mag)",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/SS_Marquette_%26_Bessemer_No._2"
+    },
+    {
+      "vessel": "SS Leafield",
+      "year": "1913",
+      "group": "Steel bulk freighter (Great Storm)",
+      "basin": "Lake Superior (near Angus Island / Thunder Bay)",
+      "cargo_notes": "~248-269 ft steel freighter (1,454 GRT), Algoma Steamship Line; all 18 lost",
+      "sensor": "Deep cold freshwater MBES + SSS / magnetometer sweep",
+      "status": "Genuinely unlocated",
+      "url": "https://en.wikipedia.org/wiki/SS_Leafield"
+    },
+    {
+      "vessel": "Sulla's Art-Laden Holkas",
+      "year": "86 BCE",
+      "group": "Roman transport (looted Greek art)",
+      "basin": "Off Cape Malea, southern Peloponnese, Aegean",
+      "cargo_notes": "Looted Greek art bound for Italy, incl. Zeuxis's Centaur Family (Lucian); distinct from Antikythera",
+      "sensor": "Non-magnetic cargo; relies on amphora/marble ballast mound & MBES/photogrammetry",
+      "status": "Genuinely unlocated",
+      "url": "https://pos.sissa.it/170/006/pdf"
+    },
+    {
+      "vessel": "Battle of Preveza Losses",
+      "year": "1538",
+      "group": "Holy League galleys & carracks",
+      "basin": "Near Preveza, Ionian Sea (38°57'N 20°45'E)",
+      "cargo_notes": "1-13+ allied galleys/carracks sunk (sources vary widely); bronze ordnance & iron ballast",
+      "sensor": "Multi-beam + SBP over coastal silt; Greek archaeological protection",
+      "status": "Unlocated / uncatalogued",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Preveza"
+    },
+    {
+      "vessel": "Battle of Djerba Losses",
+      "year": "1560",
+      "group": "Christian allied galley fleet",
+      "basin": "Off Djerba, Tunisia (33.78°N 10.88°E)",
+      "cargo_notes": "27 galleys and smaller vessels lost during Ottoman naval victory",
+      "sensor": "Shallow carbonate shelf + seagrass; SBP & visual/AUV survey",
+      "status": "Unlocated / uncatalogued",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Djerba"
+    },
+    {
+      "vessel": "Battle of Lepanto Sunk Galleys",
+      "year": "1571",
+      "group": "Ottoman & Holy League galleys",
+      "basin": "Gulf of Patras, Ionian Sea (38°15'N 21°15'E)",
+      "cargo_notes": "83 Ottoman & 13 Holy League galleys sunk/destroyed (flagship Sultana was captured, not sunk)",
+      "sensor": "Deep silt accumulation; non-ferrous bronze guns invisible to magnetometers",
+      "status": "Unlocated / uncatalogued",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+    },
+    {
+      "vessel": "HMS Queen Charlotte",
+      "year": "1800",
+      "group": "Royal Navy 100-gun first-rate flagship",
+      "basin": "Off Capraia, near Livorno, Italy (conflicted w/ Cabrera)",
+      "cargo_notes": "Burned/exploded flagship of Vice-Adm. Lord Keith; 1813 salvage rig recorded",
+      "sensor": "Iron guns/anchors/ballast strong magnetic target; verify site off Capraia",
+      "status": "Unlocated / unconfirmed hull",
+      "url": "https://en.wikipedia.org/wiki/HMS_Queen_Charlotte_(1790)"
+    },
+    {
+      "vessel": "HMS Ajax",
+      "year": "1807",
+      "group": "Royal Navy 74-gun ship of the line",
+      "basin": "Off Tenedos (Bozcaada), NE Aegean, Turkey",
+      "cargo_notes": "Trafalgar veteran; caught fire, drifted ashore/exploded; no modern wreck survey retrieved",
+      "sensor": "Nearshore cast-iron ordnance & anchors; Turkish Law No. 2863 protection",
+      "status": "Unlocated / unconfirmed hull",
+      "url": "https://www.nationalarchives.gov.uk/trafalgarancestors/details.asp?id=1616"
     }
   ],
   "red_team_reclassifications": [
@@ -396,7 +517,7 @@
       "finding": "Located 9 Feb 1997 in Ari Atoll, Maldives; largely salvaged in 1726 (buried under up to 3 m coral)."
     },
     {
-      "vessel": "Santa Mar\u00eda de la Rosa (1588, Armada)",
+      "vessel": "Santa María de la Rosa (1588, Armada)",
       "finding": "Located 1968 in Blasket Sound, Co. Kerry (35-40 m); stern & guns remain unfound."
     },
     {
@@ -405,46 +526,46 @@
     },
     {
       "vessel": "HMS Blenheim (1807)",
-      "finding": "Royal Navy 74-gun razee flagship \u2014 NOT an EIC East Indiaman; no EIC bullion manifest."
+      "finding": "Royal Navy 74-gun razee flagship — NOT an EIC East Indiaman; no EIC bullion manifest."
     },
     {
-      "vessel": "Santa Margarita (1601) & San Jos\u00e9 (1694)",
+      "vessel": "Santa Margarita (1601) & San José (1694)",
       "finding": "Both Manila Galleons already located (Rota, N. Marianas & Lubang Island, Philippines)."
     },
     {
       "vessel": "San Felipe (1596, Manila Galleon)",
-      "finding": "Stranded/towed into Urado Bay, Japan and confiscated \u2014 not a sunken open-ocean hull."
+      "finding": "Stranded/towed into Urado Bay, Japan and confiscated — not a sunken open-ocean hull."
     },
     {
       "vessel": "Pelsaert Group (Houtman Abrolhos)",
       "finding": "2014 aerial mag survey (5,267 line-km) + 2022 Zeewijk 3D photogrammetry cleared second-wreck hypothesis."
     },
     {
-      "vessel": "San Andr\u00e9s (1554, Padre Island Flota)",
+      "vessel": "San Andrés (1554, Padre Island Flota)",
       "finding": "Survived April 1554 storm, reached Havana, scrapped; NOT a Texas shipwreck."
     },
     {
-      "vessel": "San Esteban (41KN10) & Esp\u00edritu Santo (41WY3, 1554)",
+      "vessel": "San Esteban (41KN10) & Espíritu Santo (41WY3, 1554)",
       "finding": "Located/excavated controls protected under Antiquities Code of Texas (1969)."
     },
     {
       "vessel": "Santa Margarita (1622) & N.S. del Rosario (1622, 2 ships)",
-      "finding": "All located controls (Quicksands FL, Dry Tortugas shallows FOJE-UW-9, and 394-406 m deep nav\u00edo)."
+      "finding": "All located controls (Quicksands FL, Dry Tortugas shallows FOJE-UW-9, and 394-406 m deep navío)."
     },
     {
-      "vessel": "N.S. da Luz (1615), N.S. dos M\u00e1rtires (1606), S\u00e3o Bento (1554), Santiago (1585)",
-      "finding": "All located/excavated (or reef-looted) Portuguese Carreira da \u00cdndia controls."
+      "vessel": "N.S. da Luz (1615), N.S. dos Mártires (1606), São Bento (1554), Santiago (1585)",
+      "finding": "All located/excavated (or reef-looted) Portuguese Carreira da Índia controls."
     },
     {
-      "vessel": "S\u00e3o Filipe (1587) & Madre de Deus (1592)",
-      "finding": "Captured prizes taken to England \u2014 NOT sunken seafloor wrecks."
+      "vessel": "São Filipe (1587) & Madre de Deus (1592)",
+      "finding": "Captured prizes taken to England — NOT sunken seafloor wrecks."
     },
     {
       "vessel": "N.S. del Pilar de Zaragoza (1690, Guam)",
       "finding": "Located & commercially worked reef site (Cocos Reef, Guam); salvaged 1690-1700 & modern era."
     },
     {
-      "vessel": "San Agust\u00edn (1595) & San Juanillo (1578)",
+      "vessel": "San Agustín (1595) & San Juanillo (1578)",
       "finding": "Dispersed/shore scatter confirmed (Drakes Bay CA & Baja CA); no intact hull located."
     },
     {
@@ -453,11 +574,11 @@
     },
     {
       "vessel": "SS/RMS Royal Charter (1859, Anglesey)",
-      "finding": "Iron & Steam gold control: 79,000 oz bullion (\u00a3322k insured), ~\u00a3300k lifted post-wreck (4-5 m depth)."
+      "finding": "Iron & Steam gold control: 79,000 oz bullion (£322k insured), ~£300k lifted post-wreck (4-5 m depth)."
     },
     {
       "vessel": "Angra A, C & D (Terceira, Azores)",
-      "finding": "Ruled out as 1555-1556 Portuguese Carreira da \u00cdndia losses (19th c. copper-fastened; late 17th c. Dutch; early-mid 17th c. Spanish mercury cargo)."
+      "finding": "Ruled out as 1555-1556 Portuguese Carreira da Índia losses (19th c. copper-fastened; late 17th c. Dutch; early-mid 17th c. Spanish mercury cargo)."
     },
     {
       "vessel": "Huis te Warmelo (1715, Baltic Sea)",
@@ -474,23 +595,47 @@
     {
       "vessel": "SS Prince (1854) & Romanov Champagne Wreck (~1856-57)",
       "finding": "Post-1850 exclusions; SS Prince unloaded money cargo in Istanbul before Crimea."
+    },
+    {
+      "vessel": "SS W.C. Richardson (1909, Lake Erie)",
+      "finding": "NOT unlocated: broken/scattered remains lie in ~40 ft off Waverly Shoal, ~1.5 mi from Buffalo NY east harbor wall."
+    },
+    {
+      "vessel": "SS Western Reserve (1892) & SS James Carruthers (1913)",
+      "finding": "Both located in 2025 (Lake Superior ~600 ft, broken in two; Lake Huron ~190 ft, capsized upside down)."
+    },
+    {
+      "vessel": "SS Wexford (1913) & SS Hydrus (1913, Lake Huron)",
+      "finding": "Located Great Storm controls (2000 upright ~75 ft off Grand Bend; 2015 ~160+ ft NE of Pointe Aux Barques)."
+    },
+    {
+      "vessel": "Alvin Clark (1864), Lady Elgin (1860), Rouse Simmons (1912)",
+      "finding": "Located Great Lakes wooden controls (Alvin Clark raised 1969/deteriorated 1994; Lady Elgin 55 ft; Rouse Simmons 165-172 ft)."
+    },
+    {
+      "vessel": "HMS Athenienne (1806, Skerki Bank)",
+      "finding": "NOT unlocated: salvaged silver 8-reales coins attributed to wreck have entered numismatic market."
+    },
+    {
+      "vessel": "Polluce (1841, Elba) & L'Orient (1798, Aboukir Bay)",
+      "finding": "Located Mediterranean bullion/flagship controls (Polluce looted 2000/recovered 2005; L'Orient mapped 1998-99 in 10-11 m)."
     }
   ],
   "anoxic_and_cold_preservation_controls": [
     {
       "site": "Black Sea MAP (2015-2019)",
-      "span": "4th c. BC \u2013 19th c. AD",
+      "span": "4th c. BC – 19th c. AD",
       "depth": "40-2,200 m (anoxic <~150 m)",
       "note": "65 shipwrecks mapped; intact masts & rigging survive on multibeam/photogrammetry."
     },
     {
-      "site": "Mars (Makal\u00f6s)",
+      "site": "Mars (Makalös)",
       "span": "1564",
       "depth": "75 m, Baltic Sea",
-      "note": "Brackish (~6\u2030) shipworm-free water; intact hull sides + 500 m debris field."
+      "note": "Brackish (~6‰) shipworm-free water; intact hull sides + 500 m debris field."
     },
     {
-      "site": "Sv\u00e4rdet",
+      "site": "Svärdet",
       "span": "1676",
       "depth": "~70 m, Baltic Sea",
       "note": "Cold brackish Baltic; standing deck structures & bronze ordnance."
@@ -518,6 +663,36 @@
       "span": "1771 / 1747",
       "depth": "~40+ m / ~40 m, Archipelago Sea",
       "note": "Intact upright wooden hulls with standing masts; Catherine the Great Dutch art cargo / Peter I gold roubles."
+    },
+    {
+      "site": "HMS Ontario (1780) & Hamilton/Scourge (1813)",
+      "span": "1780 / 1813",
+      "depth": ">150 m / ~90 m, Lake Ontario",
+      "note": "Cold, dark, shipworm-free freshwater preserved intact wooden hulls, unbroken glass windows & deck-mounted guns."
+    },
+    {
+      "site": "Uluburun (Late Bronze Age)",
+      "span": "c. 1316-1304 BCE",
+      "depth": "44-52 m, Turkey (Turkish Law No. 2863)",
+      "note": "20-ton royal cargo: copper/tin/glass ingots, ebony, ivory, gold jewelry & Nefertiti scarab (INA 1984-1994)."
+    },
+    {
+      "site": "Kyrenia (c. 294 BCE), Mahdia & Antikythera",
+      "span": "c. 294-50 BCE",
+      "depth": "33-52 m, Cyprus / Tunisia / Greece",
+      "note": "Classic antiquity excavation controls: amphorae, Greek bronzes, silver tetradrachms & Antikythera mechanism."
+    },
+    {
+      "site": "Mljet / Tatinica (Byzantine Gold Wreck)",
+      "span": "Late 7th-early 8th c. CE",
+      "depth": "32-40 m, Croatia",
+      "note": ">600 g gold (>40 items: Heraclian coins, jeweled buckle, signet ring); 9 excavation campaigns completed 2025."
+    },
+    {
+      "site": "Gnalić (Gagliana grossa) & Yassıada / Serçe Limanı",
+      "span": "626 CE / 1025 CE / 1583",
+      "depth": "25-39 m, Croatia / Turkey",
+      "note": "20,000+ Murano glass & silk items (Gnalić), 900 amphorae (Yassıada) & ~1M Islamic glass cullet shards (Serçe Limanı)."
     }
   ]
 }
