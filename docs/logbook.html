@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Pelagos Captain's Logbook — Historical Wrecks, Galleons &amp; Iron Steamers (1500–1913)</title>
+  <meta name="description" content="Archival maritime logbook tracking Pelagos's exploratory Pre-1914 Iron &amp; Steam pilot and 6-Agent Age of Sail, Galleon &amp; Bullion Swarm (1500–1849). Research by Michael Sechrest." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IM+Fell+English:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --desk: #1e1712;
+      --leather: #3a2315;
+      --leather-dark: #25150c;
+      --parchment: #f3e6c9;
+      --parchment-2: #ead7ad;
+      --parchment-edge: #c9ab73;
+      --ink: #2b1d12;
+      --ink-soft: #5c432b;
+      --sepia: #7c5832;
+      --wax: #8b2020;
+      --wax-dark: #5e1313;
+      --verdigris: #2c5e4f;
+      --gold: #9a7428;
+      --rule: rgba(92, 67, 43, 0.28);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at top, #31251c 0%, var(--desk) 62%, #130e0a 100%);
+      padding: 22px 14px 48px;
+      line-height: 1.55;
+    }
+
+    .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace; }
+    .display { font-family: "Cinzel", Georgia, serif; }
+
+    /* Bound book shell */
+    .book-frame {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: linear-gradient(90deg, var(--leather-dark) 0%, var(--leather) 14px, var(--leather-dark) 22px, var(--leather) 100%);
+      padding: 14px 14px 16px 24px;
+      border-radius: 10px 14px 14px 10px;
+      box-shadow:
+        0 26px 65px rgba(0,0,0,0.65),
+        inset 0 1px 0 rgba(255,220,170,0.16),
+        inset -2px 0 6px rgba(0,0,0,0.45);
+      border: 1px solid #4e311e;
+    }
+
+    .parchment-page {
+      background:
+        radial-gradient(circle at 12% 8%, rgba(255,250,235,0.65), transparent 45%),
+        radial-gradient(circle at 88% 92%, rgba(168,125,62,0.22), transparent 50%),
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 31px,
+          rgba(124, 88, 50, 0.065) 32px
+        ),
+        linear-gradient(135deg, var(--parchment) 0%, #efdfb8 52%, var(--parchment-2) 100%);
+      border-radius: 4px 8px 8px 4px;
+      padding: 30px clamp(18px, 4vw, 46px) 42px;
+      box-shadow:
+        inset 18px 0 32px -18px rgba(72,44,18,0.42),
+        inset 0 0 42px rgba(138, 98, 46, 0.22),
+        0 0 0 1px var(--parchment-edge);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .parchment-page::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(92, 67, 43, 0.32);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+    .parchment-page::after {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border: 1px dashed rgba(92, 67, 43, 0.22);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .inner { position: relative; z-index: 1; }
+
+    /* Top utility strip */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 1px double var(--rule);
+    }
+    .back-link {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1px solid rgba(92,67,43,0.45);
+      border-radius: 3px;
+      background: rgba(255,250,235,0.45);
+      transition: background 0.15s ease;
+    }
+    .back-link:hover { background: rgba(255,250,235,0.85); }
+
+    .dl-group { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Header crest */
+    .log-header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid rgba(72,44,18,0.35);
+      margin-bottom: 22px;
+    }
+    @media (max-width: 720px) {
+      .log-header { grid-template-columns: 1fr; text-align: center; }
+      .compass-crest { margin: 0 auto; }
+    }
+    .log-kicker {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--sepia);
+      margin-bottom: 6px;
+    }
+    .log-header h1 {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(1.75rem, 3.8vw, 2.65rem);
+      line-height: 1.12;
+      margin: 0 0 8px;
+      color: #21150c;
+      letter-spacing: 0.03em;
+    }
+    .log-sub {
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ink-soft);
+      margin: 0 0 12px;
+      max-width: 64ch;
+    }
+    .seal-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    @media (max-width: 720px) { .seal-row { justify-content: center; } }
+
+    .wax-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: radial-gradient(circle at 32% 30%, #b33030 0%, var(--wax) 58%, var(--wax-dark) 100%);
+      color: #f9ebd0;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 13px;
+      border-radius: 999px;
+      box-shadow: 0 3px 8px rgba(60,10,10,0.38), inset 0 1px 1px rgba(255,210,190,0.28);
+      border: 1px solid #6b1515;
+    }
+    .ledger-badge {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+      padding: 4px 9px;
+      border: 1px solid rgba(92,67,43,0.35);
+      background: rgba(255,250,235,0.45);
+      border-radius: 2px;
+    }
+
+    .compass-crest {
+      width: 118px;
+      height: 118px;
+      opacity: 0.88;
+      filter: drop-shadow(0 2px 3px rgba(60,35,15,0.18));
+    }
+
+    /* Summary tallies */
+    .tally-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .tally {
+      background: rgba(255,250,235,0.46);
+      border: 1px solid rgba(92,67,43,0.3);
+      border-left: 3px solid var(--sepia);
+      padding: 11px 14px;
+      border-radius: 2px;
+    }
+    .tally .num {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #21150c;
+      line-height: 1.1;
+    }
+    .tally .lbl {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+
+    /* Chapter tabs + search */
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding: 10px 12px;
+      background: rgba(92,67,43,0.08);
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+    }
+    .chapter-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab-btn {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      padding: 6px 11px;
+      border: 1px solid rgba(92,67,43,0.4);
+      background: rgba(255,250,235,0.55);
+      color: var(--ink);
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover { background: rgba(255,250,235,0.92); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: var(--parchment);
+      border-color: var(--ink);
+    }
+    .search-box {
+      font-family: "IM Fell English", Georgia, serif;
+      font-size: 0.92rem;
+      padding: 6px 11px;
+      min-width: 230px;
+      border: 1px solid rgba(92,67,43,0.45);
+      background: rgba(255,250,235,0.78);
+      color: var(--ink);
+      border-radius: 2px;
+    }
+    .search-box::placeholder { color: #846a4e; font-style: italic; }
+
+    /* Chapter headings */
+    .chapter-title {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.05em;
+      color: #21150c;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+      margin: 24px 0 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chapter-title small {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+      color: var(--sepia);
+      font-weight: 400;
+    }
+
+    /* Folio cards */
+    .folio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+    }
+    .folio {
+      background: rgba(255,251,240,0.58);
+      border: 1px solid rgba(92,67,43,0.34);
+      border-radius: 3px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: 0 2px 5px rgba(52,32,12,0.08);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .folio:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 5px 12px rgba(52,32,12,0.14);
+    }
+    .folio-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      border-bottom: 1px dashed rgba(92,67,43,0.28);
+      padding-bottom: 5px;
+    }
+    .folio-num {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.7rem;
+      color: var(--sepia);
+      letter-spacing: 0.04em;
+    }
+    .folio-yr {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--wax);
+    }
+    .folio h3 {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1rem;
+      margin: 2px 0 0;
+      color: #21150c;
+      line-height: 1.25;
+    }
+    .folio-group {
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--sepia);
+    }
+    .folio-meta {
+      font-size: 0.88rem;
+      color: var(--ink);
+      margin: 2px 0;
+    }
+    .folio-meta strong { color: #2b1d12; }
+    .stamp {
+      display: inline-block;
+      margin-top: auto;
+      padding: 3px 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.67rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: 1.5px solid var(--wax);
+      color: var(--wax);
+      border-radius: 2px;
+      width: fit-content;
+      transform: rotate(-1.2deg);
+      background: rgba(139,32,32,0.05);
+    }
+    .stamp.sage {
+      border-color: var(--verdigris);
+      color: var(--verdigris);
+      background: rgba(44,94,79,0.06);
+      transform: rotate(0.8deg);
+    }
+    .stamp.gold {
+      border-color: var(--gold);
+      color: #6b4e16;
+      background: rgba(154,116,40,0.08);
+    }
+    .folio-link {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+      color: var(--sepia);
+      text-decoration: underline;
+      margin-top: 6px;
+      display: inline-block;
+    }
+
+    /* Sonar plate cards inside Iron & Steam chapter */
+    .sonar-plate {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      background: #0a1026;
+      border: 2px solid #5c432b;
+      border-radius: 2px;
+      margin: 6px 0 4px;
+    }
+
+    /* Red-team struck-through ledger */
+    .ledger-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      background: rgba(255,251,240,0.5);
+      border: 1px solid rgba(92,67,43,0.32);
+    }
+    .ledger-table th {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1.5px solid rgba(92,67,43,0.42);
+      color: var(--ink-soft);
+      background: rgba(92,67,43,0.09);
+    }
+    .ledger-table td {
+      padding: 8px 10px;
+      border-bottom: 1px dashed rgba(92,67,43,0.24);
+      vertical-align: top;
+    }
+    .struck {
+      text-decoration: line-through;
+      text-decoration-color: var(--wax);
+      color: #6f563e;
+    }
+
+    .colophon {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px double var(--rule);
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-style: italic;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .book-frame { background: none; padding: 0; box-shadow: none; border: none; }
+      .parchment-page { box-shadow: none; background: #fffdf7; }
+      .controls, .top-bar { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="book-frame">
+    <main class="parchment-page">
+      <div class="inner">
+        <div class="top-bar">
+          <a class="back-link" href="index.html#pre-1914">&larr; Return to Pelagos v33.0 Portal</a>
+          <div class="dl-group">
+            <a class="back-link" href="data/pelagos_age_of_sail_watchlist.json" download>Galleons JSON</a>
+            <a class="back-link" href="data/pelagos_pre1914_pilot_targets.json" download>Iron &amp; Steam JSON</a>
+            <button class="back-link" type="button" onclick="window.print()" style="cursor:pointer;">Print Logbook</button>
+          </div>
+        </div>
+
+        <header class="log-header">
+          <div>
+            <div class="log-kicker">Pelagos Maritime Forensics &middot; Separate Historical Ledger</div>
+            <h1>The Captain&rsquo;s Logbook</h1>
+            <p class="log-sub">A living archive of unlocated galleons, bullion ships, East Indiamen, Spanish Armada losses, and pre-1914 iron steamers &mdash; charted strictly from public hydrographic &amp; archival records for heritage stewardship.</p>
+            <div class="seal-row">
+              <span class="wax-seal">Sealed &middot; UNESCO 2001</span>
+              <span class="ledger-badge">gufm1 (1590&ndash;1900) &amp; IGRF-14 (1900&ndash;1913)</span>
+              <span class="ledger-badge">Research by Michael Sechrest</span>
+            </div>
+          </div>
+          <svg class="compass-crest" viewBox="0 0 120 120" role="img" aria-label="Hand-drawn compass rose emblem">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="#5c432b" stroke-width="1.4"/>
+            <circle cx="60" cy="60" r="47" fill="none" stroke="#7c5832" stroke-width="0.8" stroke-dasharray="3 3"/>
+            <circle cx="60" cy="60" r="22" fill="none" stroke="#5c432b" stroke-width="0.9"/>
+            <!-- N/S/E/W star -->
+            <polygon points="60,10 66,54 60,60 54,54" fill="#8b2020"/>
+            <polygon points="60,110 66,66 60,60 54,66" fill="#2b1d12"/>
+            <polygon points="110,60 66,66 60,60 66,54" fill="#2b1d12"/>
+            <polygon points="10,60 54,66 60,60 54,54" fill="#5c432b"/>
+            <!-- Diagonals -->
+            <polygon points="24,24 57,53 60,60 53,57" fill="#7c5832" opacity="0.7"/>
+            <polygon points="96,24 67,57 60,60 63,53" fill="#7c5832" opacity="0.7"/>
+            <polygon points="96,96 63,67 60,60 67,63" fill="#7c5832" opacity="0.7"/>
+            <polygon points="24,96 53,63 60,60 57,67" fill="#7c5832" opacity="0.7"/>
+            <circle cx="60" cy="60" r="4.5" fill="#f3e6c9" stroke="#2b1d12" stroke-width="1.4"/>
+            <text x="60" y="9" text-anchor="middle" font-family="Cinzel, serif" font-size="9" font-weight="700" fill="#8b2020">N</text>
+            <text x="60" y="118" text-anchor="middle" font-family="Cinzel, serif" font-size="8" fill="#5c432b">S</text>
+            <text x="116" y="63" text-anchor="middle" font-family="Cinzel, serif" font-size="8" fill="#5c432b">E</text>
+            <text x="4" y="63" text-anchor="middle" font-family="Cinzel, serif" font-size="8" fill="#5c432b">W</text>
+          </svg>
+        </header>
+
+        <div class="tally-strip">
+          <div class="tally"><div class="num" id="t-galleons">23</div><div class="lbl">Unlocated Galleon / VOC / EIC / Armada Leads</div></div>
+          <div class="tally"><div class="num" id="t-steam">133</div><div class="lbl">Untouched INFOMAR Wrecks (&ge;35 m)</div></div>
+          <div class="tally"><div class="num" id="t-rej">7</div><div class="lbl">Red-Team Chart Corrections</div></div>
+          <div class="tally"><div class="num" id="t-anox">4</div><div class="lbl">Anoxic / Cold-Water Controls</div></div>
+        </div>
+
+        <div class="controls">
+          <div class="chapter-tabs" role="tablist" aria-label="Logbook chapters">
+            <button class="tab-btn active" type="button" data-ch="all">All Chapters</button>
+            <button class="tab-btn" type="button" data-ch="galleons">I. Galleons &amp; Bullion</button>
+            <button class="tab-btn" type="button" data-ch="steam">II. Iron &amp; Steam</button>
+            <button class="tab-btn" type="button" data-ch="redteam">III. Chart Corrections</button>
+            <button class="tab-btn" type="button" data-ch="anoxic">IV. Anoxic Controls</button>
+          </div>
+          <input class="search-box" id="log-search" type="search" placeholder="Search folio, vessel, sea, or year..." aria-label="Search captain's logbook" />
+        </div>
+
+        <section data-chapter="galleons">
+          <h2 class="chapter-title">
+            <span>Chapter I &middot; Unlocated Galleons, Carracks, Armada, VOC &amp; EIC</span>
+            <small id="ch1-count">Loading folios...</small>
+          </h2>
+          <p style="margin:0 0 14px;color:var(--ink-soft);font-size:0.95rem;">
+            <em>Field note:</em> Bronze cannon and silver bullion are non-ferrous and invisible to marine magnetometers. Detection relies on iron anchors, fasteners, cast-iron guns, and stone ballast mounds.
+          </p>
+          <div class="folio-grid" id="galleon-folios"></div>
+        </section>
+
+        <section data-chapter="steam">
+          <h2 class="chapter-title">
+            <span>Chapter II &middot; Iron &amp; Steam Multibeam Pilot (1850&ndash;1913)</span>
+            <small id="ch2-count">Irish Waters &middot; GSI/INFOMAR</small>
+          </h2>
+          <div class="folio-grid" id="steam-folios" style="margin-bottom:18px;"></div>
+          <details style="background:rgba(255,251,240,0.5);border:1px solid rgba(92,67,43,0.34);border-radius:3px;padding:12px 15px;">
+            <summary class="display" style="cursor:pointer;font-size:0.84rem;font-weight:600;color:#21150c;">
+              Open Baseline Chart &mdash; 19 Named INFOMAR Pre-1914 Controls (1797&ndash;1903)
+            </summary>
+            <div style="overflow-x:auto;margin-top:10px;">
+              <table class="ledger-table" id="ctrl-table">
+                <thead>
+                  <tr><th>Date</th><th>Vessel</th><th>Type</th><th>Length</th><th>Depth</th><th>Coords</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </details>
+        </section>
+
+        <section data-chapter="redteam">
+          <h2 class="chapter-title">
+            <span>Chapter III &middot; Red-Team Chart Corrections (Struck from &ldquo;Unlocated&rdquo;)</span>
+            <small id="ch3-count">7 Verified Corrections</small>
+          </h2>
+          <div style="overflow-x:auto;">
+            <table class="ledger-table" id="redteam-table">
+              <thead>
+                <tr><th>Vessel / Hypothesis</th><th>Audit Finding</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section data-chapter="anoxic">
+          <h2 class="chapter-title">
+            <span>Chapter IV &middot; Anoxic &amp; Cold-Brackish Preservation Controls</span>
+            <small id="ch4-count">4 Intact Wooden-Hull Benchmarks</small>
+          </h2>
+          <div class="folio-grid" id="anoxic-folios"></div>
+        </section>
+
+        <footer class="colophon">
+          <span>Kept separately from Pelagos v33.0&rsquo;s reconciled wartime totals (245 registry entries &middot; 838 rejections &middot; 31 regions).</span>
+          <span>Research by Michael Sechrest &middot; Heritage &amp; Public Hydrography Only</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <script>
+  (function(){
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    let activeChapter = 'all';
+    let query = '';
+    let sailData = null;
+    let steamData = null;
+
+    function matchQ(str) {
+      if (!query) return true;
+      return String(str || '').toLowerCase().includes(query);
+    }
+
+    function renderAll() {
+      document.querySelectorAll('[data-chapter]').forEach(sec => {
+        const ch = sec.getAttribute('data-chapter');
+        sec.style.display = (activeChapter === 'all' || activeChapter === ch) ? '' : 'none';
+      });
+
+      if (sailData) {
+        const targets = (sailData.unlocated_targets || []).filter(t =>
+          matchQ(`${t.vessel} ${t.year} ${t.group} ${t.basin} ${t.cargo_notes} ${t.status}`)
+        );
+        document.getElementById('ch1-count').textContent = `${targets.length} of ${sailData.unlocated_targets.length} folios`;
+        document.getElementById('galleon-folios').innerHTML = targets.map((t, i) => `
+          <article class="folio">
+            <div class="folio-top">
+              <span class="folio-num">FOLIO I.${String(i+1).padStart(2,'0')}</span>
+              <span class="folio-yr">${esc(t.year)}</span>
+            </div>
+            <h3>${esc(t.vessel)}</h3>
+            <div class="folio-group">${esc(t.group)}</div>
+            <div class="folio-meta"><strong>Waters:</strong> ${esc(t.basin)}</div>
+            <div class="folio-meta"><strong>Manifest:</strong> ${esc(t.cargo_notes)}</div>
+            <div class="folio-meta"><strong>Instruments:</strong> ${esc(t.sensor)}</div>
+            <span class="stamp">${esc(t.status)}</span>
+            <a class="folio-link" href="${esc(t.url)}" target="_blank" rel="noopener">Archival Source &nearr;</a>
+          </article>`).join('') || '<p><em>No matching folios in this chapter.</em></p>';
+
+        const rejs = (sailData.red_team_reclassifications || []).filter(r => matchQ(`${r.vessel} ${r.finding}`));
+        document.getElementById('ch3-count').textContent = `${rejs.length} corrections`;
+        document.querySelector('#redteam-table tbody').innerHTML = rejs.map(r => `
+          <tr>
+            <td class="struck"><strong>${esc(r.vessel)}</strong></td>
+            <td>${esc(r.finding)}</td>
+          </tr>`).join('') || '<tr><td colspan="2"><em>No matching corrections.</em></td></tr>';
+
+        const anox = (sailData.anoxic_and_cold_preservation_controls || []).filter(a => matchQ(`${a.site} ${a.span} ${a.depth} ${a.note}`));
+        document.getElementById('ch4-count').textContent = `${anox.length} benchmarks`;
+        document.getElementById('anoxic-folios').innerHTML = anox.map((a, i) => `
+          <article class="folio">
+            <div class="folio-top">
+              <span class="folio-num">FOLIO IV.${String(i+1).padStart(2,'0')}</span>
+              <span class="folio-yr">${esc(a.span)}</span>
+            </div>
+            <h3>${esc(a.site)}</h3>
+            <div class="folio-meta"><strong>Depth / Basin:</strong> ${esc(a.depth)}</div>
+            <div class="folio-meta">${esc(a.note)}</div>
+            <span class="stamp sage">Preservation Control</span>
+          </article>`).join('') || '<p><em>No matching controls.</em></p>';
+      }
+
+      if (steamData) {
+        const st = (steamData.screened_targets || []).filter(t =>
+          matchQ(`${t.id} ${t.survey_id} ${t.screening_status} ${t.notes}`)
+        );
+        document.getElementById('ch2-count').textContent = `${st.length} screened multibeam targets · ${steamData.infomar_delta_summary.untouched_unknown_ge_35m_vs_master_and_rejections} untouched ≥35 m`;
+        document.getElementById('steam-folios').innerHTML = st.map((t, i) => `
+          <article class="folio">
+            <div class="folio-top">
+              <span class="folio-num">FOLIO II.${String(i+1).padStart(2,'0')} &middot; ${esc(t.survey_id)}</span>
+              <span class="folio-yr">${esc(t.length_m)} m</span>
+            </div>
+            <h3>${esc(t.id)}</h3>
+            ${t.url_image ? `<a href="${esc(t.url_image)}" target="_blank" rel="noopener"><img class="sonar-plate" src="${esc(t.url_image)}" alt="${esc(t.id)} sonar image" loading="lazy"/></a>` : ''}
+            <div class="folio-meta mono" style="font-size:0.78rem;">${esc(t.length_m)} &times; ${esc(t.width_m)} m &middot; ${esc(t.depth_m)} m depth &middot; ${Number(t.lat).toFixed(4)}&deg;N, ${Math.abs(Number(t.lon)).toFixed(4)}&deg;W</div>
+            <div class="folio-meta">${esc(t.notes)}</div>
+            <span class="stamp ${t.screening_status.includes('Deprioritized') ? '' : 'gold'}">${esc(t.screening_status)}</span>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              ${t.url_image ? `<a class="folio-link" href="${esc(t.url_image)}" target="_blank" rel="noopener">Full Sonar &nearr;</a>` : ''}
+              ${t.url_3d ? `<a class="folio-link" href="${esc(t.url_3d)}" target="_blank" rel="noopener">3D Model &nearr;</a>` : ''}
+              <a class="folio-link" href="https://www.google.com/maps?q=${esc(t.lat)},${esc(t.lon)}" target="_blank" rel="noopener">Maps &nearr;</a>
+            </div>
+          </article>`).join('') || '<p><em>No matching multibeam targets.</em></p>';
+
+        const ctrls = (steamData.named_pre1914_controls || []).filter(c =>
+          matchQ(`${c.name} ${c.date_loss} ${c.vessel_type}`)
+        );
+        document.querySelector('#ctrl-table tbody').innerHTML = ctrls.map(c => `
+          <tr>
+            <td class="mono">${esc(c.date_loss)}</td>
+            <td><strong>${esc(c.name)}</strong></td>
+            <td>${esc(c.vessel_type || '—')}</td>
+            <td class="mono">${c.length_m != null ? Number(c.length_m).toFixed(1) + ' m' : '—'}</td>
+            <td class="mono">${c.depth_m != null ? Number(c.depth_m).toFixed(1) + ' m' : '—'}</td>
+            <td class="mono" style="font-size:0.74rem;">${Number(c.lat).toFixed(3)}, ${Number(c.lon).toFixed(3)}</td>
+          </tr>`).join('');
+      }
+    }
+
+    document.querySelectorAll('.tab-btn[data-ch]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn[data-ch]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeChapter = btn.getAttribute('data-ch');
+        renderAll();
+      });
+    });
+    document.getElementById('log-search').addEventListener('input', e => {
+      query = e.target.value.trim().toLowerCase();
+      renderAll();
+    });
+
+    Promise.all([
+      fetch('data/pelagos_age_of_sail_watchlist.json').then(r => r.json()),
+      fetch('data/pelagos_pre1914_pilot_targets.json').then(r => r.json())
+    ]).then(([s, st]) => {
+      sailData = s;
+      steamData = st;
+      document.getElementById('t-galleons').textContent = s.unlocated_targets.length;
+      document.getElementById('t-steam').textContent = st.infomar_delta_summary.untouched_unknown_ge_35m_vs_master_and_rejections;
+      document.getElementById('t-rej').textContent = s.red_team_reclassifications.length;
+      document.getElementById('t-anox').textContent = s.anoxic_and_cold_preservation_controls.length;
+      renderAll();
+    }).catch(() => {
+      document.getElementById('galleon-folios').innerHTML = '<p><em>Could not load logbook JSON data. Please serve this page over HTTP/GitHub Pages.</em></p>';
+    });
+  })();
+  </script>
+</body>
+</html>
