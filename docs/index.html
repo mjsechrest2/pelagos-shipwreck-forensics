@@ -1917,13 +1917,20 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
   <!-- SECTION 7B: PRE-1914 ("IRON & STEAM", 1850-1913) EXPLORATORY TRACK -->
   <section id="pre-1914">
     <div class="container">
-      <div class="kicker">Exploratory Pilot Track &middot; Separate from v33.0 Reconciled Totals</div>
-      <h2>Pre-1914 &ldquo;Iron &amp; Steam&rdquo; Registry (1850&ndash;1913)</h2>
+      <div class="kicker">Exploratory Historical Eras Hub &middot; Separate from v33.0 Reconciled Totals</div>
+      <h2>Pre-1914 &ldquo;Iron &amp; Steam&rdquo; &amp; Age of Sail Hub (1500&ndash;1913)</h2>
+      <div class="btn-group" id="hist-era-tabs" role="tablist" aria-label="Historical era tracks" style="margin:12px 0 18px;">
+        <button class="pill-btn active" type="button" data-hist-tab="all">All Historical Eras</button>
+        <button class="pill-btn" type="button" data-hist-tab="steam">Track A: Iron &amp; Steam (1850&ndash;1913)</button>
+        <button class="pill-btn" type="button" data-hist-tab="sail">Track B: Galleons &amp; Bullion (1500&ndash;1849)</button>
+      </div>
       <p style="max-width:74ch;color:#57534e;font-size:0.94rem;line-height:1.6;margin-bottom:20px;">
         Pelagos v33.0 covers wartime losses (<strong>245</strong> registry entries &amp; <strong>838</strong> rejections across 31 ocean regions).
         This separate research track audits untouched offshore multibeam targets against digitized 1850&ndash;1913 Board of Trade and Lloyd&rsquo;s loss records using historical geomagnetic declination correction (<strong>gufm1</strong> for 1590&ndash;1899; <strong>IGRF-14</strong> for 1900&ndash;1913), while red-teaming against WW1/WW2 candidates so no wartime wreck is forced into an older era.
       </p>
 
+      <div id="hist-track-a">
+      <h3 style="margin:0 0 12px;font-size:1.05rem;color:#1c1917;">Track A &middot; Iron &amp; Steam Multibeam Pilot (1850&ndash;1913)</h3>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:24px;">
         <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
           <div class="mono" style="font-size:1.55rem;font-weight:700;color:#1c1917;">133</div>
@@ -2063,6 +2070,57 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
           </table>
         </div>
       </details>
+      </div>
+
+      <div id="hist-track-b" style="margin-top:34px;padding-top:26px;border-top:1px solid #e6e2d8;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+          <h3 style="margin:0;font-size:1.05rem;color:#1c1917;">Track B &middot; Age of Sail, Galleons &amp; Bullion (1500&ndash;1849)</h3>
+          <a class="dl-link" href="data/pelagos_age_of_sail_watchlist.json" download>Download Watchlist JSON</a>
+        </div>
+        <p style="max-width:74ch;color:#57534e;font-size:0.88rem;line-height:1.55;margin:0 0 16px;">
+          Wooden hulls in oxygenated water break down over decades, leaving <strong>stone ballast mounds</strong>, <strong>cannon/anchor scatters</strong>, or compact magnetometer clusters rather than crisp steel silhouettes (intact wooden hulls survive mainly in deep cold water or anoxic basins like the Baltic and Black Sea). Historical compass declination is modeled back to <strong>1590</strong> via <a href="https://geomag.colorado.edu/gufm1" target="_blank" rel="noopener" style="color:#8c6a2b;">gufm1</a>. Public records only &mdash; strictly for maritime heritage agencies and UNESCO 2001 Convention stewardship.
+        </p>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-bottom:18px;">
+          <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+            <div class="mono" style="font-size:1.3rem;font-weight:700;color:#8c6a2b;">~28&ndash;33</div>
+            <div style="font-size:0.8rem;font-weight:600;color:#1c1917;margin-top:2px;">Spanish Armada Losses (1588, Ireland)</div>
+            <div style="font-size:0.78rem;color:#57534e;margin-top:4px;">Magnetometer baseline at Streedagh: <em>La Juliana</em> (165&times;40 m) &amp; <em>La Lavia</em> cluster (270&times;72 m). Protected under National Monuments Acts.</div>
+          </div>
+          <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+            <div class="mono" style="font-size:1.3rem;font-weight:700;color:#2c5e4f;">~247</div>
+            <div style="font-size:0.8rem;font-weight:600;color:#1c1917;margin-top:2px;">Dutch East India Company / VOC (1595&ndash;1795)</div>
+            <div style="font-size:0.78rem;color:#57534e;margin-top:4px;">Open archival voyage &amp; loss records via Nationaal Archief, Dutch Asiatic Shipping CSV, and RCE worldwide Dutch wreck database.</div>
+          </div>
+          <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+            <div class="mono" style="font-size:1.3rem;font-weight:700;color:#1c1917;">1590&ndash;1900</div>
+            <div style="font-size:0.8rem;font-weight:600;color:#1c1917;margin-top:2px;">gufm1 Declination Coverage</div>
+            <div style="font-size:0.78rem;color:#57534e;margin-top:4px;">Jackson, Jonkers &amp; Walker (2000) spherical harmonic model covering Armada, Flota de Indias, and East Indiaman eras.</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;overflow-x:auto;">
+          <div style="font-weight:600;font-size:0.88rem;color:#1c1917;margin-bottom:10px;">Unlocated Bullion &amp; Galleon Watchlist (Archival / Dual-Sensor Priority)</div>
+          <table style="width:100%;border-collapse:collapse;font-size:0.81rem;">
+            <thead>
+              <tr style="border-bottom:1px solid #e6e2d8;text-align:left;color:#78716c;font-size:0.73rem;text-transform:uppercase;letter-spacing:0.04em;">
+                <th style="padding:7px 8px;">Year</th>
+                <th style="padding:7px 8px;">Vessel / Fleet</th>
+                <th style="padding:7px 8px;">Class</th>
+                <th style="padding:7px 8px;">Basin / Corridor</th>
+                <th style="padding:7px 8px;">Sensor Suitability</th>
+                <th style="padding:7px 8px;">Current Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">1641</td><td><strong>Merchant Royal</strong></td><td>English merchantman / bullion carrier</td><td>Cornwall / Western Approaches (UKHO corridor)</td><td>High (dual-sensor: multibeam + magnetometer)</td><td>Hull unlocated; anchor attributed to vessel snagged by trawler in 2019</td></tr>
+              <tr><td class="mono">—</td><td><strong>Las Cinque Chagas</strong></td><td>Portuguese carrack (East Indiaman)</td><td>Azores (deep North Atlantic)</td><td>Low-Moderate (deep-water AUV / ROV + magnetometer)</td><td>Hull unlocated; sunk by English privateers in deep water</td></tr>
+              <tr><td class="mono">1511</td><td><strong>Flor de la Mar</strong></td><td>Portuguese carrack</td><td>Sumatra coast / Strait of Malacca</td><td>Low (heavy estuarine silt; sub-bottom profiler + mag required)</td><td>Unlocated; broke up near Sumatran coast</td></tr>
+              <tr><td class="mono">1715</td><td><strong>1715 Treasure Fleet (remaining scatters)</strong></td><td>Spanish Flota de Indias (hurricane losses)</td><td>Florida Atlantic coast (near Vero Beach)</td><td>Moderate (shallow coastal sand burial; magnetometer)</td><td>Partially recovered; scattered fleet debris corridors documented</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2846,5 +2904,25 @@ document.addEventListener('keydown', e => {
 })();
 </script>
 
+<script>
+(function(){
+  const tabs = document.querySelectorAll('#hist-era-tabs [data-hist-tab]');
+  const ta = document.getElementById('hist-track-a');
+  const tb = document.getElementById('hist-track-b');
+  if (!tabs.length || !ta || !tb) return;
+  tabs.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabs.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const mode = btn.getAttribute('data-hist-tab');
+      ta.style.display = (mode === 'sail') ? 'none' : '';
+      tb.style.display = (mode === 'steam') ? 'none' : '';
+      tb.style.marginTop = (mode === 'sail') ? '0' : '34px';
+      tb.style.paddingTop = (mode === 'sail') ? '0' : '26px';
+      tb.style.borderTop = (mode === 'sail') ? 'none' : '1px solid #e6e2d8';
+    });
+  });
+})();
+</script>
 </body>
 </html>

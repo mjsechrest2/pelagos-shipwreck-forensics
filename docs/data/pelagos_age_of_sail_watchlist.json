@@ -1,0 +1,79 @@
+{
+  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849)",
+  "status": "Exploratory archival & dual-sensor watchlist (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
+  "updated_utc": "2026-12-17T04:50:16Z",
+  "author": "Research by Michael Sechrest",
+  "heritage_policy": "Public hydrographic and archival research only for maritime heritage agencies, historians, and UNESCO 2001 Convention stewardship. Never intended to encourage salvage or disturbance.",
+  "geomagnetic_model": {
+    "name": "gufm1",
+    "coverage_years": "1590-1900",
+    "citation": "Jackson, A., Jonkers, A. R. T., & Walker, M. R. (2000). Four centuries of geomagnetic secular variation from historical records. Phil. Trans. R. Soc. A, 358, 957-990.",
+    "url": "https://geomag.colorado.edu/gufm1"
+  },
+  "open_archives": [
+    {
+      "name": "Dutch East India Company (VOC, 1595-1795)",
+      "estimated_losses": "~247 vessels",
+      "sources": "Nationaal Archief (Netherlands), Dutch Asiatic Shipping CSV export (Huygens Institute), RCE worldwide Dutch wrecks database",
+      "url": "https://collections.museum.wa.gov.au/collection/southern-collections-global-connections/more-resources"
+    },
+    {
+      "name": "Spanish Armada (1588, Ireland)",
+      "estimated_losses": "~28-33 vessels lost on Irish coast",
+      "sources": "Irish National Monuments Service / Streedagh Armada Wrecksite archival & magnetometer baselines",
+      "url": "https://en.wikipedia.org/wiki/Streedagh_Armada_wrecksite"
+    }
+  ],
+  "magnetometer_controls": [
+    {
+      "site": "Streedagh Site 1 \u2014 La Juliana (1588)",
+      "region": "Co. Sligo, Ireland",
+      "depth_m": "3.8-5.2 m",
+      "signature": "Magnetometer footprint 165 x 40 m (bronze guns & scattered artifacts); protected monument"
+    },
+    {
+      "site": "Streedagh Site 3 \u2014 La Lavia / Santa Maria de Vison (1588)",
+      "region": "Co. Sligo, Ireland",
+      "depth_m": "3.5-5.0 m",
+      "signature": "Magnetometer cluster 270 x 72 m sheltered in sand; Site 2 partial cluster 15 x 10 m"
+    }
+  ],
+  "bullion_and_galleon_watchlist": [
+    {
+      "vessel": "Merchant Royal",
+      "year_lost": 1641,
+      "class": "English merchantman / bullion carrier",
+      "basin": "Cornwall / Western Approaches (UKHO corridor)",
+      "sensor_suitability": "High (dual-sensor: multibeam + magnetometer)",
+      "status": "Hull unlocated; anchor attributed to vessel snagged by trawler in 2019",
+      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+    },
+    {
+      "vessel": "Las Cinque Chagas",
+      "year_lost": null,
+      "class": "Portuguese carrack (East Indiaman)",
+      "basin": "Azores (deep North Atlantic)",
+      "sensor_suitability": "Low-Moderate (deep-water AUV / ROV + magnetometer)",
+      "status": "Hull unlocated; sunk by English privateers in deep water",
+      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+    },
+    {
+      "vessel": "Flor de la Mar",
+      "year_lost": 1511,
+      "class": "Portuguese carrack",
+      "basin": "Sumatra coast / Strait of Malacca",
+      "sensor_suitability": "Low (heavy estuarine silt; sub-bottom profiler + mag required)",
+      "status": "Unlocated; broke up near Sumatran coast",
+      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+    },
+    {
+      "vessel": "1715 Treasure Fleet (remaining scatters)",
+      "year_lost": 1715,
+      "class": "Spanish Flota de Indias (hurricane losses)",
+      "basin": "Florida Atlantic coast (near Vero Beach)",
+      "sensor_suitability": "Moderate (shallow coastal sand burial; magnetometer)",
+      "status": "Partially recovered; scattered fleet debris corridors documented",
+      "source_url": "https://vocal.media/history/sunken-gold-the-greatest-treasure-ever-lost-in-the-ocean"
+    }
+  ]
+}
