@@ -839,6 +839,7 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
       <a class="pelagos-hide-sm" href="index.html#map">Map</a>
       <a class="pelagos-hide-sm" href="index.html#catalog">Catalog</a>
       <a class="pelagos-hide-sm" href="index.html#audit">838 Rejections</a>
+      <a class="pelagos-hide-sm" href="index.html#pre-1914">Pre-1914</a>
       <details class="pelagos-dropdown">
         <summary>Regions (31) ▾</summary>
         <div class="pelagos-dropdown-menu">
@@ -1913,8 +1914,160 @@ th.sortable.active .sort-ind { opacity: 1; color: #8c6a2b; }
     </div>
   </section>
 
+  <!-- SECTION 7B: PRE-1914 ("IRON & STEAM", 1850-1913) EXPLORATORY TRACK -->
+  <section id="pre-1914">
+    <div class="container">
+      <div class="kicker">Exploratory Pilot Track &middot; Separate from v33.0 Reconciled Totals</div>
+      <h2>Pre-1914 &ldquo;Iron &amp; Steam&rdquo; Registry (1850&ndash;1913)</h2>
+      <p style="max-width:74ch;color:#57534e;font-size:0.94rem;line-height:1.6;margin-bottom:20px;">
+        Pelagos v33.0 covers wartime losses (<strong>245</strong> registry entries &amp; <strong>838</strong> rejections across 31 ocean regions).
+        This separate research track audits untouched offshore multibeam targets against digitized 1850&ndash;1913 Board of Trade and Lloyd&rsquo;s loss records using historical geomagnetic declination correction (<strong>gufm1</strong> for 1590&ndash;1899; <strong>IGRF-14</strong> for 1900&ndash;1913), while red-teaming against WW1/WW2 candidates so no wartime wreck is forced into an older era.
+      </p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:24px;">
+        <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+          <div class="mono" style="font-size:1.55rem;font-weight:700;color:#1c1917;">133</div>
+          <div style="font-size:0.8rem;color:#57534e;margin-top:2px;">Untouched INFOMAR &ldquo;Unknown&rdquo; (&ge;35 m)</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+          <div class="mono" style="font-size:1.55rem;font-weight:700;color:#8c6a2b;">24</div>
+          <div style="font-size:0.8rem;color:#57534e;margin-top:2px;">New 2024&ndash;2025 Surveys (TC24 / TC25 / MAL24)</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+          <div class="mono" style="font-size:1.55rem;font-weight:700;color:#2c5e4f;">28</div>
+          <div style="font-size:0.8rem;color:#57534e;margin-top:2px;">Shelf-Depth Targets (35&ndash;95 m, Imaged)</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+          <div class="mono" style="font-size:1.55rem;font-weight:700;color:#1c1917;">19</div>
+          <div style="font-size:0.8rem;color:#57534e;margin-top:2px;">Named Pre-1914 Controls (17 shallow &lt;35 m)</div>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+        <h3 style="margin:0;font-size:1.05rem;color:#1c1917;">First Visually Screened Targets (Irish Waters Pilot)</h3>
+        <a class="dl-link" href="data/pelagos_pre1914_pilot_targets.json" download>Download Pre-1914 Pilot JSON</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-bottom:16px;">
+        
+        <article style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;">
+          <a href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC25_03_Wk8_GSI673_UNKNOWN.jpg" target="_blank" rel="noopener" style="display:block;background:#0a1026;aspect-ratio:16/10;overflow:hidden;">
+            <img src="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC25_03_Wk8_GSI673_UNKNOWN.jpg" alt="GSI_673 INFOMAR multibeam sonar image" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+          </a>
+          <div style="padding:14px 16px;display:flex;flex-direction:column;gap:7px;flex:1;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+              <span class="mono" style="font-weight:700;font-size:0.92rem;color:#1c1917;">GSI_673</span>
+              <span class="mono" style="font-size:0.72rem;padding:2px 7px;border-radius:999px;background:#f5f5f4;color:#57534e;border:1px solid #e7e5e4;">TC25_03</span>
+            </div>
+            <div style="font-size:0.74rem;font-weight:600;padding:3px 8px;border-radius:6px;background:#f4efe4;color:#8c6a2b;width:fit-content;">Pending Dual-Era Audit (Pre-1914 vs. WW1/WW2)</div>
+            <div class="mono" style="font-size:0.78rem;color:#44403c;">
+              169.3 &times; 20.75 m &middot; 114.0 m depth<br/>
+              49.6712&deg;N, 9.9448&deg;W
+            </div>
+            <p style="font-size:0.82rem;color:#57534e;line-height:1.45;margin:2px 0 6px;flex:1;">Massive upright/slightly listed hull (~555 ft) with detached bow section; ocean-liner / large passenger-cargo scale. Red-team pass must test both pre-1914 and wartime losses.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;">
+              <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC25_03_Wk8_GSI673_UNKNOWN.jpg" target="_blank" rel="noopener">Full Sonar</a> <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://www.google.com/maps?q=49.6712,-9.9448" target="_blank" rel="noopener">Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;">
+          <a href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC24_04_Wk3_GSI628_UNKNOWN.jpg" target="_blank" rel="noopener" style="display:block;background:#0a1026;aspect-ratio:16/10;overflow:hidden;">
+            <img src="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC24_04_Wk3_GSI628_UNKNOWN.jpg" alt="GSI_628 INFOMAR multibeam sonar image" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+          </a>
+          <div style="padding:14px 16px;display:flex;flex-direction:column;gap:7px;flex:1;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+              <span class="mono" style="font-weight:700;font-size:0.92rem;color:#1c1917;">GSI_628</span>
+              <span class="mono" style="font-size:0.72rem;padding:2px 7px;border-radius:999px;background:#f5f5f4;color:#57534e;border:1px solid #e7e5e4;">TC24_04</span>
+            </div>
+            <div style="font-size:0.74rem;font-weight:600;padding:3px 8px;border-radius:6px;background:#f4efe4;color:#8c6a2b;width:fit-content;">Pending Dual-Era Audit (Pre-1914 vs. WW1/WW2)</div>
+            <div class="mono" style="font-size:0.78rem;color:#44403c;">
+              122.2 &times; 15.0 m &middot; 129.8 m depth<br/>
+              49.9777&deg;N, 9.3331&deg;W
+            </div>
+            <p style="font-size:0.82rem;color:#57534e;line-height:1.45;margin:2px 0 6px;flex:1;">Classic steamer silhouette with intact midships structure, detached end section, and deep seabed scour moat.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;">
+              <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC24_04_Wk3_GSI628_UNKNOWN.jpg" target="_blank" rel="noopener">Full Sonar</a> <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;border-color:#2c5e4f;color:#2c5e4f;" href="https://sketchfab.com/3d-models/unknown-shipwreck-628-584871201bcb4968b592fd7e05e89b19" target="_blank" rel="noopener">3D Model ↗</a> <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://www.google.com/maps?q=49.9777,-9.3331" target="_blank" rel="noopener">Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;">
+          <a href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_330.jpg" target="_blank" rel="noopener" style="display:block;background:#0a1026;aspect-ratio:16/10;overflow:hidden;">
+            <img src="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_330.jpg" alt="GSI_330 INFOMAR multibeam sonar image" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+          </a>
+          <div style="padding:14px 16px;display:flex;flex-direction:column;gap:7px;flex:1;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+              <span class="mono" style="font-weight:700;font-size:0.92rem;color:#1c1917;">GSI_330</span>
+              <span class="mono" style="font-size:0.72rem;padding:2px 7px;border-radius:999px;background:#f5f5f4;color:#57534e;border:1px solid #e7e5e4;">CV12_03</span>
+            </div>
+            <div style="font-size:0.74rem;font-weight:600;padding:3px 8px;border-radius:6px;background:#e8f0ed;color:#2c5e4f;width:fit-content;">Priority Shelf Screening (Off Cork / Kinsale)</div>
+            <div class="mono" style="font-size:0.78rem;color:#44403c;">
+              90.8 &times; 12.6 m &middot; 67.95 m depth<br/>
+              51.6496&deg;N, 8.0813&deg;W
+            </div>
+            <p style="font-size:0.82rem;color:#57534e;line-height:1.45;margin:2px 0 6px;flex:1;">Sharp, straight steel hull resting on flat shelf seabed south of Cork/Kinsale with public 3D Sketchfab mesh.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;">
+              <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_330.jpg" target="_blank" rel="noopener">Full Sonar</a> <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;border-color:#2c5e4f;color:#2c5e4f;" href="https://sketchfab.com/models/aefa3a91101f425b99306c6f22f31090/embed" target="_blank" rel="noopener">3D Model ↗</a> <a class="dl-link" style="font-size:0.74rem;padding:4px 9px;" href="https://www.google.com/maps?q=51.6496,-8.0813" target="_blank" rel="noopener">Maps ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e6e2d8;border-left:3px solid #a8a29e;border-radius:6px;padding:11px 14px;font-size:0.82rem;color:#57534e;margin-bottom:18px;">
+        <strong>Deprioritized Target:</strong> <span class="mono">GSI_273</span> (98.5 &times; 12.0 m, 53.9 m depth, 52.0229&deg;N, 6.5793&deg;W, <span class="mono">CV09_03</span>) &mdash; heavily buried and disarticulated in sand waves off Wexford/Tuskar; low diagnostic silhouette for visual matching.
+        <a href="https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_273.jpg" target="_blank" rel="noopener" style="color:#8c6a2b;margin-left:6px;">View sonar &nearr;</a>
+      </div>
+
+      <details style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:14px 16px;">
+        <summary style="cursor:pointer;font-weight:600;font-size:0.9rem;color:#1c1917;">
+          Show All 19 Named INFOMAR Pre-1914 Baseline Controls (1797&ndash;1903) &mdash; Shallow vs. Deep Identification Gap
+        </summary>
+        <p style="font-size:0.82rem;color:#57534e;margin:10px 0 12px;line-height:1.5;">
+          Of 608 total live INFOMAR shipwreck records, only 19 carry a pre-1914 loss date. Seventeen lie shallower than 35 m; only <strong>HMS Vanguard</strong> (1875, 45.0 m) and <strong>FV Hibernia</strong> (1902, 100.3 m) are identified offshore.
+        </p>
+        <div style="overflow-x:auto;">
+          <table style="width:100%;border-collapse:collapse;font-size:0.82rem;">
+            <thead>
+              <tr style="border-bottom:1px solid #e6e2d8;text-align:left;color:#78716c;font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em;">
+                <th style="padding:7px 8px;">Date Lost</th>
+                <th style="padding:7px 8px;">Vessel</th>
+                <th style="padding:7px 8px;">Type</th>
+                <th style="padding:7px 8px;">Length</th>
+                <th style="padding:7px 8px;">Depth</th>
+                <th style="padding:7px 8px;">Zone</th>
+                <th style="padding:7px 8px;">Coords</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">1797-01-02</td><td><strong>La Surveillante</strong></td><td>Gun Frigate</td><td class="mono">43.5 m</td><td class="mono">26.4 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">51.704, -9.541</td></tr>
+              <tr><td class="mono">1853-02-15</td><td><strong>Queen Victoria</strong></td><td>Passenger Ship</td><td class="mono">17.5 m</td><td class="mono">16.0 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.360, -6.051</td></tr>
+              <tr><td class="mono">1854-01-21</td><td><strong>Tayleur</strong></td><td>Barque</td><td class="mono">71.0 m</td><td class="mono">10.1 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.493, -5.998</td></tr>
+              <tr><td class="mono">1857-11-19</td><td><strong>Sir Charles Napier</strong></td><td>Barque</td><td class="mono">30.0 m</td><td class="mono">7.9 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.262, -5.925</td></tr>
+              <tr><td class="mono">1869-01-01</td><td><strong>Glenorchy</strong></td><td>Sailing Vessel</td><td class="mono">69.0 m</td><td class="mono">6.8 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.281, -5.933</td></tr>
+              <tr><td class="mono">1869-09-15</td><td><strong>Hellenis</strong></td><td>Steamship</td><td class="mono">66.9 m</td><td class="mono">8.8 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.764, -5.964</td></tr>
+              <tr><td class="mono">1870-01-01</td><td><strong>SS Harvard</strong></td><td>Steamship</td><td class="mono">61.0 m</td><td class="mono">18.2 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.260, -7.101</td></tr>
+              <tr><td class="mono">1875-09-01</td><td><strong>HMS Vanguard</strong></td><td>Battleship</td><td class="mono">104.0 m</td><td class="mono">45.0 m</td><td style="color:#2c5e4f;font-weight:600;font-size:0.78rem;">Offshore (≥35 m)</td><td class="mono" style="font-size:0.76rem;">53.213, -5.772</td></tr>
+              <tr><td class="mono">1875-01-13</td><td><strong>City of London</strong></td><td>Cargo Vessel</td><td class="mono">60.0 m</td><td class="mono">0.9 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.190, -6.455</td></tr>
+              <tr><td class="mono">1876-01-13</td><td><strong>SS Vesper</strong></td><td>Cargo Vessel</td><td class="mono">54.8 m</td><td class="mono">8.7 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.268, -5.929</td></tr>
+              <tr><td class="mono">1878-06-01</td><td><strong>SS Idaho</strong></td><td>Passenger Ship</td><td class="mono">110.0 m</td><td class="mono">33.5 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.087, -6.605</td></tr>
+              <tr><td class="mono">1882-01-15</td><td><strong>SS Lanarkshire</strong></td><td>Cargo Vessel</td><td class="mono">62.0 m</td><td class="mono">10.6 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.106, -5.860</td></tr>
+              <tr><td class="mono">1890-01-01</td><td><strong>Flying Dart</strong></td><td>Paddle Tug</td><td class="mono">28.0 m</td><td class="mono">27.9 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.347, -6.011</td></tr>
+              <tr><td class="mono">1891-12-28</td><td><strong>SS Topaz</strong></td><td>Steamship</td><td class="mono">50.0 m</td><td class="mono">16.8 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.870, -6.176</td></tr>
+              <tr><td class="mono">1892-01-01</td><td><strong>Crusader</strong></td><td>Barque</td><td class="mono">113.0 m</td><td class="mono">34.5 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.954, -5.921</td></tr>
+              <tr><td class="mono">1898-11-26</td><td><strong>SS Premier</strong></td><td>Steam Coaster</td><td class="mono">53.4 m</td><td class="mono">21.6 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.592, -9.641</td></tr>
+              <tr><td class="mono">1902-12-06</td><td><strong>FV Hibernia</strong></td><td>Fishing Vessel</td><td class="mono">54.0 m</td><td class="mono">100.3 m</td><td style="color:#2c5e4f;font-weight:600;font-size:0.78rem;">Offshore (≥35 m)</td><td class="mono" style="font-size:0.76rem;">53.124, -5.603</td></tr>
+              <tr><td class="mono">1902-12-16</td><td><strong>Marlay</strong></td><td>Steam Collier</td><td class="mono">61.0 m</td><td class="mono">18.4 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">53.388, -5.977</td></tr>
+              <tr><td class="mono">1903-01-15</td><td><strong>SS Manchester Merchant</strong></td><td>Cargo Vessel</td><td class="mono">157.0 m</td><td class="mono">11.3 m</td><td style="color:#78716c;font-weight:600;font-size:0.78rem;">Shallow (&lt;35 m)</td><td class="mono" style="font-size:0.76rem;">52.095, -10.033</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
   <!-- SECTION 8: ETHICS, WAR GRAVES & LIMITATIONS -->
-  <section id="ethics">
+  <section id="ethics" class="alt">
     <div class="container">
       <div class="kicker">Stewardship &amp; Limitations</div>
       <h2>Maritime Heritage, War Graves &amp; Open Review</h2>
