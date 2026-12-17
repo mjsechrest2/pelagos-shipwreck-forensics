@@ -1,7 +1,7 @@
 {
   "track": "Pre-1914 (Iron & Steam, 1850-1913) Pilot Sweep \u2014 Irish Waters (GSI/INFOMAR)",
   "status": "Exploratory pilot track (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
-  "updated_utc": "2026-12-17T04:22:57Z",
+  "updated_utc": "2026-12-17T05:12:16Z",
   "author": "Research by Michael Sechrest",
   "geomagnetic_models": {
     "1590-1899": "gufm1",
@@ -27,8 +27,8 @@
       "lat": 49.6712,
       "lon": -9.9448,
       "survey_id": "TC25_03",
-      "screening_status": "Pending Dual-Era Audit (Pre-1914 vs. WW1/WW2)",
-      "notes": "Massive upright/slightly listed hull (~555 ft) with detached bow section; ocean-liner / large passenger-cargo scale. Red-team pass must test both pre-1914 and wartime losses.",
+      "screening_status": "Open \u2014 No Pre-1914 or WW1 Liner Match",
+      "notes": "169.3 x 20.75 m (~555 x 68 ft). Every >10,000 GRT WW1 liner near corridor is already located (e.g., Carpathia GSI_624, Hesperian GSI_542, Minnehaha GSI_366). Screen WW2 10-14k GRT tankers/cargo liners next.",
       "url_image": "https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC25_03_Wk8_GSI673_UNKNOWN.jpg",
       "url_3d": null
     },
@@ -41,8 +41,8 @@
       "lat": 49.9777,
       "lon": -9.3331,
       "survey_id": "TC24_04",
-      "screening_status": "Pending Dual-Era Audit (Pre-1914 vs. WW1/WW2)",
-      "notes": "Classic steamer silhouette with intact midships structure, detached end section, and deep seabed scour moat.",
+      "screening_status": "Conditional WW1 Lead: SS Parthenia (1901)",
+      "notes": "122.2 x 15.0 m (~401 x 49 ft). Closest wartime loss: SS Parthenia (5,160 GRT, ~127.7 m / 419 ft, sunk 6 Jun 1917 by U-69, ~30 nm S). Verify 1901 Lloyd's LBP/beam before promotion.",
       "url_image": "https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/TC24_04_Wk3_GSI628_UNKNOWN.jpg",
       "url_3d": "https://sketchfab.com/3d-models/unknown-shipwreck-628-584871201bcb4968b592fd7e05e89b19"
     },

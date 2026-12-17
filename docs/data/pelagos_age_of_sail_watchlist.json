@@ -1,7 +1,7 @@
 {
-  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 Waves 1 & 2 Archival Swarm",
+  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 Waves 1-3 Archival Swarm",
   "status": "Exploratory archival & dual-sensor registry (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
-  "updated_utc": "2026-12-17T05:05:34Z",
+  "updated_utc": "2026-12-17T05:12:16Z",
   "author": "Research by Michael Sechrest",
   "heritage_policy": "Public hydrographic and archival research only for maritime heritage agencies, historians, and UNESCO 2001 Convention stewardship. Never intended to encourage salvage or disturbance.",
   "geomagnetic_model": {
@@ -11,11 +11,12 @@
     "url": "https://geomag.colorado.edu/gufm1"
   },
   "swarm_summary": {
-    "agents_deployed": 10,
+    "agents_deployed": 13,
     "basins_audited": 6,
     "unlocated_priority_targets": 37,
-    "located_or_salvaged_reclassifications": 16,
-    "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12\u2030 salinity)."
+    "located_or_salvaged_reclassifications": 21,
+    "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12\u2030 salinity).",
+    "angra_bay_note": "Angra A, C, D ruled out for 1555-1556; Angra B (16th c. Biscay/Spanish), E, F, and G (~50 m, Indian Ocean cowrie shells) remain unattributed."
   },
   "unlocated_targets": [
     {
@@ -453,6 +454,26 @@
     {
       "vessel": "SS/RMS Royal Charter (1859, Anglesey)",
       "finding": "Iron & Steam gold control: 79,000 oz bullion (\u00a3322k insured), ~\u00a3300k lifted post-wreck (4-5 m depth)."
+    },
+    {
+      "vessel": "Angra A, C & D (Terceira, Azores)",
+      "finding": "Ruled out as 1555-1556 Portuguese Carreira da \u00cdndia losses (19th c. copper-fastened; late 17th c. Dutch; early-mid 17th c. Spanish mercury cargo)."
+    },
+    {
+      "vessel": "Huis te Warmelo (1715, Baltic Sea)",
+      "finding": "Reclassified: LOCATED 2005 (62-64 m, Gulf of Finland), identified 2016; warship (no confirmed bullion manifest in MaSS/Finnish records)."
+    },
+    {
+      "vessel": "Vrouw Maria (1771), Kronan (1676), Resande Man (1660), Sankt Mikhail (1747), Gribshunden (1495), Solen (1627)",
+      "finding": "All 6 Baltic royal/diplomatic/specie wooden hulls are LOCATED & protected controls."
+    },
+    {
+      "vessel": "HMS Lutine (1799, North Sea)",
+      "finding": "Located/partially salvaged control (buried under shifting sands, >80% unrecovered despite 1800-1938 dredging)."
+    },
+    {
+      "vessel": "SS Prince (1854) & Romanov Champagne Wreck (~1856-57)",
+      "finding": "Post-1850 exclusions; SS Prince unloaded money cargo in Istanbul before Crimea."
     }
   ],
   "anoxic_and_cold_preservation_controls": [
@@ -479,6 +500,24 @@
       "span": "1628",
       "depth": "32 m, Stockholm harbor",
       "note": "Low-salinity oxygen-depleted harbor preserved oak hull for 333 yrs."
+    },
+    {
+      "site": "Angra G (Monte Brasil, Azores)",
+      "span": "16th-17th c.",
+      "depth": "~50 m, volcanic bay",
+      "note": "Two anchors + Indian Ocean cowrie shells (cauris); best thematic lead for India/Africa-route vessel among Angra A-G."
+    },
+    {
+      "site": "Gribshunden (1495) & Kronan (1676)",
+      "span": "1495 / 1676",
+      "depth": "~10 m / ~26 m, Baltic Sea",
+      "note": "Royal flagship & 1st-rate wreck; Danish silver coins & 6,246+ Swedish silver coins (2005 chest)."
+    },
+    {
+      "site": "Vrouw Maria (1771) & Sankt Mikhail (1747)",
+      "span": "1771 / 1747",
+      "depth": "~40+ m / ~40 m, Archipelago Sea",
+      "note": "Intact upright wooden hulls with standing masts; Catherine the Great Dutch art cargo / Peter I gold roubles."
     }
   ]
 }
