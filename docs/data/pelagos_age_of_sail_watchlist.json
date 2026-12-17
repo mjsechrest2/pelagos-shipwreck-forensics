@@ -1,7 +1,7 @@
 {
-  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 6-Agent Swarm Audit",
+  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 Waves 1 & 2 Archival Swarm",
   "status": "Exploratory archival & dual-sensor registry (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
-  "updated_utc": "2026-12-17T04:54:54Z",
+  "updated_utc": "2026-12-17T05:05:34Z",
   "author": "Research by Michael Sechrest",
   "heritage_policy": "Public hydrographic and archival research only for maritime heritage agencies, historians, and UNESCO 2001 Convention stewardship. Never intended to encourage salvage or disturbance.",
   "geomagnetic_model": {
@@ -11,10 +11,10 @@
     "url": "https://geomag.colorado.edu/gufm1"
   },
   "swarm_summary": {
-    "agents_deployed": 6,
+    "agents_deployed": 10,
     "basins_audited": 6,
-    "unlocated_priority_targets": 23,
-    "located_or_salvaged_reclassifications": 7,
+    "unlocated_priority_targets": 37,
+    "located_or_salvaged_reclassifications": 16,
     "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12\u2030 salinity)."
   },
   "unlocated_targets": [
@@ -247,6 +247,146 @@
       "sensor": "Sub-bottom profiler + mag (500 yrs estuarine silt burial)",
       "status": "Unlocated",
       "url": "https://en.wikipedia.org/wiki/Flor_de_la_Mar"
+    },
+    {
+      "vessel": "Santa Mar\u00eda de Yciar (41WY26)",
+      "year": "1554",
+      "group": "1554 Padre Island Flota",
+      "basin": "Mansfield Cut / Willacy County, Texas, USA",
+      "cargo_notes": "Part of 1554 New Spain fleet (~1M ducats total; ~41% recovered 1554); stray anchor & sword hilt recovered",
+      "sensor": "High-density gradiometer/mag + sub-bottom (outside dredged prism)",
+      "status": "Unlocated / presumed disturbed by 1950s dredging (2020-21 NPS/THC survey)",
+      "url": "https://thc.texas.gov/learn/archeological-spotlight/1554-spanish-plate-fleet"
+    },
+    {
+      "vessel": "Nuestra Se\u00f1ora de Atocha \u2014 Stern Castle",
+      "year": "1622",
+      "group": "1622 Tierra Firme Flota (missing section)",
+      "basin": "Quicksands / Marquesas Keys, FL, USA",
+      "cargo_notes": "Est. ~300 silver bars, 8 bronze guns & bulk of 60-70 lb Muzo/Chivor emeralds still missing",
+      "sensor": "High-sensitivity mag + sub-bottom + scatter-line vectoring (bronze non-ferrous)",
+      "status": "Missing stern section (FKNMS permit #FKNMS-2020-052-A5)",
+      "url": "https://www.melfisher.com/Research_Archives/Atocha-Margarita%202024%20Report-Renewal%20for%20FKNMSv2025-01-29.pdf"
+    },
+    {
+      "vessel": "Santa Cruz",
+      "year": "1592",
+      "group": "Carreira da \u00cdndia (800 t nau)",
+      "basin": "Coast of Corvo Island, Azores",
+      "cargo_notes": "Burned fleeing Battle of Flores; cargo partly burned / English salvage",
+      "sensor": "High-res MBES + SSS + marine mag (steep volcanic shelf)",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Flores_(1592)"
+    },
+    {
+      "vessel": "S\u00e3o Francisco",
+      "year": "1597",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "S\u00e3o Miguel Island, Azores",
+      "cargo_notes": "Homeward India \u2192 Brazil \u2192 PR \u2192 Lisbon; burned fleeing English privateers",
+      "sensor": "Shallow MBES/SSS + tow-mag (volcanic basalt)",
+      "status": "Unlocated",
+      "url": "https://www.wrecksite.eu/wreck.aspx?216753"
+    },
+    {
+      "vessel": "Nossa Senhora da Assun\u00e7\u00e3o",
+      "year": "1556",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "Angra Bay, Terceira Island, Azores",
+      "cargo_notes": "Lost same storm/day (6 Aug 1556) as N.S. da Vit\u00f3ria; manifest unverified",
+      "sensor": "Sheltered volcanic bay SBP + dense mag + coring",
+      "status": "Unlocated / unattributed (check Angra C/D)",
+      "url": "https://pt.wikipedia.org/wiki/Ba%C3%ADa_de_Angra_do_Hero%C3%ADsmo"
+    },
+    {
+      "vessel": "Nossa Senhora da Vit\u00f3ria",
+      "year": "1556",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "Angra Bay, Terceira Island, Azores",
+      "cargo_notes": "Lost 6 Aug 1556 in Angra Bay; manifest unverified",
+      "sensor": "Sheltered volcanic bay SBP + dense mag",
+      "status": "Unlocated / unattributed",
+      "url": "https://pt.wikipedia.org/wiki/Ba%C3%ADa_de_Angra_do_Hero%C3%ADsmo"
+    },
+    {
+      "vessel": "Algarvia Velha",
+      "year": "1555",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "Angra Bay, Terceira Island, Azores",
+      "cargo_notes": "Homeward return from India; cargo unverified",
+      "sensor": "Sheltered volcanic bay SBP + mag",
+      "status": "Unlocated / unattributed",
+      "url": "https://www.wrecksite.eu/wreck.aspx?216156"
+    },
+    {
+      "vessel": "Unnamed 300-ton nau",
+      "year": "1566",
+      "group": "Carreira da \u00cdndia / Atlantic Crown",
+      "basin": "Azores ('mares dos A\u00e7ores')",
+      "cargo_notes": "Archival listing records ~60,000 cruzados aboard",
+      "sensor": "Needs ANTT / AHU archival pinning before MBES/AUV tasking",
+      "status": "Unlocated",
+      "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
+    },
+    {
+      "vessel": "S\u00e3o Jacinto",
+      "year": "1606",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "Terceira / Azores (conflicted vs. Tagus arrival)",
+      "cargo_notes": "Needs Casa da \u00cdndia primary log verification",
+      "sensor": "Archival reconciliation required before survey",
+      "status": "Unlocated / conflicted record",
+      "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
+    },
+    {
+      "vessel": "Santo Ant\u00f3nio",
+      "year": "1634",
+      "group": "Carreira da \u00cdndia (caravel)",
+      "basin": "Off Santa Maria Island, Azores",
+      "cargo_notes": "Dispatch/cargo vessel; manifest unverified",
+      "sensor": "Exposed volcanic shelf tow-mag + MBES",
+      "status": "Unlocated",
+      "url": "https://pt.wikipedia.org/wiki/Lista_de_naufr%C3%A1gios_ocorridos_nos_mares_dos_A%C3%A7ores"
+    },
+    {
+      "vessel": "Nossa Senhora da Concei\u00e7\u00e3o",
+      "year": "1621",
+      "group": "Carreira da \u00cdndia (nau)",
+      "basin": "Off Ericeira, Iberian coast, Portugal",
+      "cargo_notes": "Attacked by Algerian corsairs; survivor account by Mascarenhas",
+      "sensor": "Shelf MBES + SSS + marine mag (verify sank vs. towed)",
+      "status": "Unlocated",
+      "url": "https://www.scielo.br/j/his/a/pZttyLLsngNqRW7fTRPwMFF/?lang=en"
+    },
+    {
+      "vessel": "San Pablo",
+      "year": "1568",
+      "group": "Manila Galleon (400 t prototype)",
+      "basin": "SW Guam / Cocos Island coral spur",
+      "cargo_notes": "400+ quintals (~40,440 lb) Philippine cinnamon + gold/porcelain samples",
+      "sensor": "Reef apron iron ordnance & stone ballast survey",
+      "status": "Genuinely unlocated",
+      "url": "https://www.guampedia.com/galleon-san-pablo/"
+    },
+    {
+      "vessel": "San Antonio",
+      "year": "1603",
+      "group": "Manila Galleon",
+      "basin": "Open Pacific (Manila \u2192 Acapulco)",
+      "cargo_notes": "Morga (1609): 'most richly laden'; rotten timbers reported",
+      "sensor": "Open-Pacific disappearance; unconstrained search box",
+      "status": "Genuinely unlocated",
+      "url": "https://mucain.com/en/collection/the-manila-galleon/"
+    },
+    {
+      "vessel": "HMS Hussar (disputed gold legend)",
+      "year": "1780",
+      "group": "Royal Navy 28-gun frigate",
+      "basin": "Hell Gate / East River, New York (16 fathoms at loss)",
+      "cargo_notes": "Archive: court-martial omits payroll/gold. Myth: \u00a3600k-\u00a3960k/$1M-$5M gold",
+      "sensor": "Severe 1850s-1885 Corps of Engineers blasting / landfill disruption",
+      "status": "Unlocated / disputed treasure myth",
+      "url": "https://en.wikipedia.org/wiki/HMS_Hussar_(1763)"
     }
   ],
   "red_team_reclassifications": [
@@ -277,6 +417,42 @@
     {
       "vessel": "Pelsaert Group (Houtman Abrolhos)",
       "finding": "2014 aerial mag survey (5,267 line-km) + 2022 Zeewijk 3D photogrammetry cleared second-wreck hypothesis."
+    },
+    {
+      "vessel": "San Andr\u00e9s (1554, Padre Island Flota)",
+      "finding": "Survived April 1554 storm, reached Havana, scrapped; NOT a Texas shipwreck."
+    },
+    {
+      "vessel": "San Esteban (41KN10) & Esp\u00edritu Santo (41WY3, 1554)",
+      "finding": "Located/excavated controls protected under Antiquities Code of Texas (1969)."
+    },
+    {
+      "vessel": "Santa Margarita (1622) & N.S. del Rosario (1622, 2 ships)",
+      "finding": "All located controls (Quicksands FL, Dry Tortugas shallows FOJE-UW-9, and 394-406 m deep nav\u00edo)."
+    },
+    {
+      "vessel": "N.S. da Luz (1615), N.S. dos M\u00e1rtires (1606), S\u00e3o Bento (1554), Santiago (1585)",
+      "finding": "All located/excavated (or reef-looted) Portuguese Carreira da \u00cdndia controls."
+    },
+    {
+      "vessel": "S\u00e3o Filipe (1587) & Madre de Deus (1592)",
+      "finding": "Captured prizes taken to England \u2014 NOT sunken seafloor wrecks."
+    },
+    {
+      "vessel": "N.S. del Pilar de Zaragoza (1690, Guam)",
+      "finding": "Located & commercially worked reef site (Cocos Reef, Guam); salvaged 1690-1700 & modern era."
+    },
+    {
+      "vessel": "San Agust\u00edn (1595) & San Juanillo (1578)",
+      "finding": "Dispersed/shore scatter confirmed (Drakes Bay CA & Baja CA); no intact hull located."
+    },
+    {
+      "vessel": "1733 Treasure Fleet, HMS Feversham (1711), Le Chameau (1725)",
+      "finding": "All located/salvaged controls (Florida Keys, Cape Breton, Louisbourg NS)."
+    },
+    {
+      "vessel": "SS/RMS Royal Charter (1859, Anglesey)",
+      "finding": "Iron & Steam gold control: 79,000 oz bullion (\u00a3322k insured), ~\u00a3300k lifted post-wreck (4-5 m depth)."
     }
   ],
   "anoxic_and_cold_preservation_controls": [
