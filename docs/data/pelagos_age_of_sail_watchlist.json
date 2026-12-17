@@ -1,7 +1,7 @@
 {
-  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849)",
-  "status": "Exploratory archival & dual-sensor watchlist (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
-  "updated_utc": "2026-12-17T04:50:16Z",
+  "track": "Track B \u2014 Age of Sail, Galleons & Bullion (1500-1849) \u00b7 6-Agent Swarm Audit",
+  "status": "Exploratory archival & dual-sensor registry (excluded from Pelagos v33.0 reconciled totals of 245 entries and 838 rejections)",
+  "updated_utc": "2026-12-17T04:54:54Z",
   "author": "Research by Michael Sechrest",
   "heritage_policy": "Public hydrographic and archival research only for maritime heritage agencies, historians, and UNESCO 2001 Convention stewardship. Never intended to encourage salvage or disturbance.",
   "geomagnetic_model": {
@@ -10,70 +10,299 @@
     "citation": "Jackson, A., Jonkers, A. R. T., & Walker, M. R. (2000). Four centuries of geomagnetic secular variation from historical records. Phil. Trans. R. Soc. A, 358, 957-990.",
     "url": "https://geomag.colorado.edu/gufm1"
   },
-  "open_archives": [
-    {
-      "name": "Dutch East India Company (VOC, 1595-1795)",
-      "estimated_losses": "~247 vessels",
-      "sources": "Nationaal Archief (Netherlands), Dutch Asiatic Shipping CSV export (Huygens Institute), RCE worldwide Dutch wrecks database",
-      "url": "https://collections.museum.wa.gov.au/collection/southern-collections-global-connections/more-resources"
-    },
-    {
-      "name": "Spanish Armada (1588, Ireland)",
-      "estimated_losses": "~28-33 vessels lost on Irish coast",
-      "sources": "Irish National Monuments Service / Streedagh Armada Wrecksite archival & magnetometer baselines",
-      "url": "https://en.wikipedia.org/wiki/Streedagh_Armada_wrecksite"
-    }
-  ],
-  "magnetometer_controls": [
-    {
-      "site": "Streedagh Site 1 \u2014 La Juliana (1588)",
-      "region": "Co. Sligo, Ireland",
-      "depth_m": "3.8-5.2 m",
-      "signature": "Magnetometer footprint 165 x 40 m (bronze guns & scattered artifacts); protected monument"
-    },
-    {
-      "site": "Streedagh Site 3 \u2014 La Lavia / Santa Maria de Vison (1588)",
-      "region": "Co. Sligo, Ireland",
-      "depth_m": "3.5-5.0 m",
-      "signature": "Magnetometer cluster 270 x 72 m sheltered in sand; Site 2 partial cluster 15 x 10 m"
-    }
-  ],
-  "bullion_and_galleon_watchlist": [
+  "swarm_summary": {
+    "agents_deployed": 6,
+    "basins_audited": 6,
+    "unlocated_priority_targets": 23,
+    "located_or_salvaged_reclassifications": 7,
+    "sensor_physics_key_finding": "Bronze cannon & silver bullion are non-ferrous (magnetometer-invisible); detection relies on iron anchors, fasteners, and cast-iron ordnance, or deep/anoxic preservation (Black Sea below ~150 m, Baltic <12\u2030 salinity)."
+  },
+  "unlocated_targets": [
     {
       "vessel": "Merchant Royal",
-      "year_lost": 1641,
-      "class": "English merchantman / bullion carrier",
-      "basin": "Cornwall / Western Approaches (UKHO corridor)",
-      "sensor_suitability": "High (dual-sensor: multibeam + magnetometer)",
-      "status": "Hull unlocated; anchor attributed to vessel snagged by trawler in 2019",
-      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+      "year": "1641",
+      "group": "English Galleon",
+      "basin": "Cornwall / Western Approaches (~10 leagues from Land's End)",
+      "cargo_notes": "State Papers (Sep 1641): \u00a3400,000+ loss incl. \u00a3300,000 Antwerp bullion",
+      "sensor": "MBES + marine magnetometer (HMS Victory 1744 control: 35-gamma anomaly)",
+      "status": "Unlocated (2019 Spirited Lady anchor unconfirmed/likely later Dutch)",
+      "url": "https://en.wikipedia.org/wiki/Royal_Merchant"
     },
     {
-      "vessel": "Las Cinque Chagas",
-      "year_lost": null,
-      "class": "Portuguese carrack (East Indiaman)",
-      "basin": "Azores (deep North Atlantic)",
-      "sensor_suitability": "Low-Moderate (deep-water AUV / ROV + magnetometer)",
-      "status": "Hull unlocated; sunk by English privateers in deep water",
-      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+      "vessel": "Cinco Chagas (Las Cinque Chagas)",
+      "year": "1594",
+      "group": "Portuguese Carrack",
+      "basin": "Azores (~18 mi S of Faial\u2013Pico channel, >1,600 m)",
+      "cargo_notes": "East Indies cargo + salvaged jewels/passengers (primary valuations debated)",
+      "sensor": "Deep-water AUV (MBES, side-scan, optical/mag)",
+      "status": "Unlocated; Portugal UNESCO 2001 & Azores Charter protected",
+      "url": "https://en.wikipedia.org/wiki/Cinco_Chagas"
+    },
+    {
+      "vessel": "Nuestra Se\u00f1ora del Juncal & Santa Teresa",
+      "year": "1631",
+      "group": "Spanish Flota de Nueva Espa\u00f1a",
+      "basin": "Campeche Bank, Gulf of Mexico (~8 leagues N of Bajo de las \u00c1reas)",
+      "cargo_notes": "19-ship fleet: 3,644,198 pesos bullion + cochineal/indigo (Juncal est. up to 2.46M pesos)",
+      "sensor": "Marine magnetometer + sub-bottom profiler (storm-buried shelf)",
+      "status": "Unlocated (INAH/UNAM/Spain joint searches ongoing; UNESCO 2001)",
+      "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_del_Juncal"
+    },
+    {
+      "vessel": "1605 Tierra Firme Fleet (4 galleons)",
+      "year": "1605",
+      "group": "Spanish Galleons",
+      "basin": "Western Caribbean (disputed: Serranilla Bank vs. Swan Islands)",
+      "cargo_notes": "New World silver & bronze cannon (manifests fragmented)",
+      "sensor": "Shallow-reef magnetometer + ROV/visual",
+      "status": "Unlocated & location-disputed",
+      "url": "https://en.wikipedia.org/wiki/List_of_Atlantic_hurricanes_in_the_17th_century"
+    },
+    {
+      "vessel": "1715 Treasure Fleet remainders (San Miguel, La Francesa, etc.)",
+      "year": "1715",
+      "group": "Spanish Flota de Indias",
+      "basin": "Florida Treasure Coast (surf zone to shelf)",
+      "cargo_notes": "Fleet ~7-14M pesos (~80% accessible bullion salvaged 1715-1716)",
+      "sensor": "Shallow coastal sand magnetometer + sub-bottom",
+      "status": "Unlocated / unconfirmed names; Urca de Lima preserved control",
+      "url": "https://en.wikipedia.org/wiki/1715_Treasure_Fleet"
+    },
+    {
+      "vessel": "La Rata Santa Mar\u00eda Encoronada",
+      "year": "1588",
+      "group": "Spanish Armada (Levant)",
+      "basin": "Blacksod / Tullaghan Bay, Co. Mayo, Ireland",
+      "cargo_notes": "820 tons, 35 guns (grounded & burned)",
+      "sensor": "Coastal mag + sub-bottom (bronze ordnance note)",
+      "status": "Unlocated (2018-2020 Blacksod surveys found no wreck)",
+      "url": "https://historyireland.com/spanish-armada-wrecks-on-the-irish-coast/"
+    },
+    {
+      "vessel": "El Gran Grin",
+      "year": "1588",
+      "group": "Spanish Armada (Biscay)",
+      "basin": "SW tip of Clare Island, Clew Bay, Co. Mayo, Ireland",
+      "cargo_notes": "1,160 tons, 28 guns (vice-flagship)",
+      "sensor": "Shallow reef mag + MBES",
+      "status": "Unlocated / unconfirmed",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armada_in_Ireland"
+    },
+    {
+      "vessel": "San Marcos (S\u00e3o Marcos)",
+      "year": "1588",
+      "group": "Spanish Armada (Portugal)",
+      "basin": "Lurga Point / Mattle Island\u2013Curragh Shoal, Co. Clare, Ireland",
+      "cargo_notes": "790 tons, 33 bronze guns",
+      "sensor": "MBES ballast mound + mag (iron anchors/fasteners only)",
+      "status": "Unlocated (2014 search launched)",
+      "url": "https://english.elpais.com/elpais/2014/07/08/inenglish/1404815624_351049.html"
+    },
+    {
+      "vessel": "Duquesa Santa Ana",
+      "year": "1588",
+      "group": "Spanish Armada (Andalusia)",
+      "basin": "Loughros Mor Bay, Co. Donegal, Ireland",
+      "cargo_notes": "900 tons, 23 guns",
+      "sensor": "Shallow bay mag + sub-bottom",
+      "status": "Unlocated",
+      "url": "https://historyireland.com/spanish-armada-wrecks-on-the-irish-coast/"
+    },
+    {
+      "vessel": "Falc\u00f3n Blanco Mediano",
+      "year": "1588",
+      "group": "Spanish Armada (Urcas)",
+      "basin": "Disputed: Barna (Galway Bay) vs. Inishbofin, Co. Galway",
+      "cargo_notes": "~300 tons, 16 guns",
+      "sensor": "Shallow reef mag + MBES",
+      "status": "Unlocated / location-disputed",
+      "url": "http://www.irishwrecksonline.net/Lists/GalwayListA.htm"
+    },
+    {
+      "vessel": "San Nicol\u00e1s Prodaneli",
+      "year": "1588",
+      "group": "Spanish Armada (Levant)",
+      "basin": "Possibly Broadhaven Bay, Co. Mayo, Ireland",
+      "cargo_notes": "834 tons, 26 guns",
+      "sensor": "Coastal mag + MBES",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/List_of_ships_of_the_Spanish_Armada"
+    },
+    {
+      "vessel": "La Concepci\u00f3n de Juanes del Cano",
+      "year": "1588",
+      "group": "Spanish Armada (Biscay)",
+      "basin": "Carna, Co. Galway, Ireland",
+      "cargo_notes": "418 tons, 18 guns",
+      "sensor": "Shallow coastal mag",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armada_in_Ireland"
+    },
+    {
+      "vessel": "La Trinidad (Valentia)",
+      "year": "1588",
+      "group": "Spanish Armada",
+      "basin": "Off Valentia Island, Co. Kerry, Ireland",
+      "cargo_notes": "~800 tons, ~13 guns (flag uncertainty vs. La Trinidad Valencera)",
+      "sensor": "Coastal MBES + mag",
+      "status": "Unlocated (no survivors)",
+      "url": "https://historyireland.com/spanish-armada-wrecks-on-the-irish-coast/"
+    },
+    {
+      "vessel": "Fortuyn (Fortuin)",
+      "year": "1724",
+      "group": "VOC (DAS 2555.1)",
+      "basin": "Indian Ocean (13\u00b020'S wreckage; Christmas Is. / Cocos links)",
+      "cargo_notes": "Verified: 200,000 guilders in silver bars & coins",
+      "sensor": "Reef mag (shallow) / deep MBES (offshore)",
+      "status": "Unlocated (Pelsaert Group cleared 2014)",
+      "url": "https://mass.cultureelerfgoed.nl/fortuin-1722"
+    },
+    {
+      "vessel": "Aagtekerke",
+      "year": "1726",
+      "group": "VOC (DAS 2622.1)",
+      "basin": "Cape \u2192 Batavia corridor (Indian Ocean)",
+      "cargo_notes": "Verified: 200,000 guilders in silver bars & gold; probable ivory",
+      "sensor": "Deep MBES/SAS or coastal reef mag",
+      "status": "Unlocated (2014 aerial mag cleared Pelsaert Group)",
+      "url": "https://mass.cultureelerfgoed.nl/aagtekerke-1724"
+    },
+    {
+      "vessel": "Ridderschap van Holland",
+      "year": "1694",
+      "group": "VOC (DAS 1671.5)",
+      "basin": "Indian Ocean (wreckage reports near S Madagascar / \u00cele Sainte-Marie)",
+      "cargo_notes": "WAM lists 'General' cargo (no verified bullion manifest)",
+      "sensor": "Deep AUV or Madagascar margin mag",
+      "status": "Unlocated",
+      "url": "https://mass.cultureelerfgoed.nl/ridderschap-van-holland"
+    },
+    {
+      "vessel": "Slot ter Hoge (2nd ship)",
+      "year": "1790",
+      "group": "VOC (DAS 8287.3)",
+      "basin": "Indian Ocean (homeward Batavia \u2192 Cape)",
+      "cargo_notes": "Homeward return cargo expected (not itemized in MaSS snippet)",
+      "sensor": "Deep wide-area bathymetry (search box currently too broad)",
+      "status": "Unlocated (distinct from located 1724 Porto Santo wreck)",
+      "url": "https://mass.cultureelerfgoed.nl/slot-ter-hoge-1776"
+    },
+    {
+      "vessel": "Vrouwe Everhardina",
+      "year": "1784",
+      "group": "VOC (DAS 4422.2)",
+      "basin": "South China Sea / Chinese coast (Batavia \u2192 Japan storm)",
+      "cargo_notes": "Cargo not itemized in MaSS snippet",
+      "sensor": "Shelf MBES / side-scan + mag",
+      "status": "Unlocated",
+      "url": "https://mass.cultureelerfgoed.nl/vrouwe-everhardina"
+    },
+    {
+      "vessel": "True Briton",
+      "year": "1809",
+      "group": "English EIC",
+      "basin": "South China Sea (parted convoy 19 Oct 1809)",
+      "cargo_notes": "Parliamentary record: \u00a322,000 cargo loss (specie not itemized)",
+      "sensor": "Needs logbook pinning before AUV/SAS sweep",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/True_Briton_(1790_EIC_ship)"
+    },
+    {
+      "vessel": "Prince of Wales",
+      "year": "1804",
+      "group": "English EIC",
+      "basin": "Atlantic Ocean, N of St Helena (last seen 8 Jun 1804)",
+      "cargo_notes": "EIC-valued cargo loss \u00a328,860 (specie not itemized)",
+      "sensor": "Needs HMS Courageaux convoy logs before AUV/SAS sweep",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_(1803_EIC_ship)"
+    },
+    {
+      "vessel": "Santo Cristo de Burgos ('Beeswax Wreck')",
+      "year": "1693",
+      "group": "Manila Galleon",
+      "basin": "Manzanita / Nehalem Bay, Oregon coast, USA",
+      "cargo_notes": "27 hardwood timbers + beeswax + 1680-1700 porcelain recovered",
+      "sensor": "High-energy surf/tsunami dispersed; no intact hull found",
+      "status": "Main hull unlocated",
+      "url": "https://en.wikipedia.org/wiki/Beeswax_wreck"
+    },
+    {
+      "vessel": "San Francisco Xavier",
+      "year": "1705",
+      "group": "Manila Galleon",
+      "basin": "Manila\u2013Acapulco Pacific corridor",
+      "cargo_notes": "Overdue situado (1706); ruled out as Oregon Beeswax Wreck",
+      "sensor": "Wide Pacific corridor; unpinned",
+      "status": "Unlocated (1705/1707 accounts differ)",
+      "url": "https://www.alaskaanthropology.org/wp-content/uploads/2021/02/AJA_v15_2017-Williams.pdf"
     },
     {
       "vessel": "Flor de la Mar",
-      "year_lost": 1511,
-      "class": "Portuguese carrack",
-      "basin": "Sumatra coast / Strait of Malacca",
-      "sensor_suitability": "Low (heavy estuarine silt; sub-bottom profiler + mag required)",
-      "status": "Unlocated; broke up near Sumatran coast",
-      "source_url": "https://www.bluewateryachting.com/news/hoping-to-strike-it-rich-one-day-and-buy-your-own-yacht-1659"
+      "year": "1511",
+      "group": "Portuguese Carrack",
+      "basin": "NE Sumatra / Strait of Malacca approach",
+      "cargo_notes": "400-ton carrack returning from Malacca",
+      "sensor": "Sub-bottom profiler + mag (500 yrs estuarine silt burial)",
+      "status": "Unlocated",
+      "url": "https://en.wikipedia.org/wiki/Flor_de_la_Mar"
+    }
+  ],
+  "red_team_reclassifications": [
+    {
+      "vessel": "Ravesteyn (1726, VOC)",
+      "finding": "Located 9 Feb 1997 in Ari Atoll, Maldives; largely salvaged in 1726 (buried under up to 3 m coral)."
     },
     {
-      "vessel": "1715 Treasure Fleet (remaining scatters)",
-      "year_lost": 1715,
-      "class": "Spanish Flota de Indias (hurricane losses)",
-      "basin": "Florida Atlantic coast (near Vero Beach)",
-      "sensor_suitability": "Moderate (shallow coastal sand burial; magnetometer)",
-      "status": "Partially recovered; scattered fleet debris corridors documented",
-      "source_url": "https://vocal.media/history/sunken-gold-the-greatest-treasure-ever-lost-in-the-ocean"
+      "vessel": "Santa Mar\u00eda de la Rosa (1588, Armada)",
+      "finding": "Located 1968 in Blasket Sound, Co. Kerry (35-40 m); stern & guns remain unfound."
+    },
+    {
+      "vessel": "Sussex (1738, EIC)",
+      "finding": "Located 1987 by DRASSM at Bassas da India atoll (reef scatter, no intact hull)."
+    },
+    {
+      "vessel": "HMS Blenheim (1807)",
+      "finding": "Royal Navy 74-gun razee flagship \u2014 NOT an EIC East Indiaman; no EIC bullion manifest."
+    },
+    {
+      "vessel": "Santa Margarita (1601) & San Jos\u00e9 (1694)",
+      "finding": "Both Manila Galleons already located (Rota, N. Marianas & Lubang Island, Philippines)."
+    },
+    {
+      "vessel": "San Felipe (1596, Manila Galleon)",
+      "finding": "Stranded/towed into Urado Bay, Japan and confiscated \u2014 not a sunken open-ocean hull."
+    },
+    {
+      "vessel": "Pelsaert Group (Houtman Abrolhos)",
+      "finding": "2014 aerial mag survey (5,267 line-km) + 2022 Zeewijk 3D photogrammetry cleared second-wreck hypothesis."
+    }
+  ],
+  "anoxic_and_cold_preservation_controls": [
+    {
+      "site": "Black Sea MAP (2015-2019)",
+      "span": "4th c. BC \u2013 19th c. AD",
+      "depth": "40-2,200 m (anoxic <~150 m)",
+      "note": "65 shipwrecks mapped; intact masts & rigging survive on multibeam/photogrammetry."
+    },
+    {
+      "site": "Mars (Makal\u00f6s)",
+      "span": "1564",
+      "depth": "75 m, Baltic Sea",
+      "note": "Brackish (~6\u2030) shipworm-free water; intact hull sides + 500 m debris field."
+    },
+    {
+      "site": "Sv\u00e4rdet",
+      "span": "1676",
+      "depth": "~70 m, Baltic Sea",
+      "note": "Cold brackish Baltic; standing deck structures & bronze ordnance."
+    },
+    {
+      "site": "Vasa",
+      "span": "1628",
+      "depth": "32 m, Stockholm harbor",
+      "note": "Low-salinity oxygen-depleted harbor preserved oak hull for 333 yrs."
     }
   ]
 }
